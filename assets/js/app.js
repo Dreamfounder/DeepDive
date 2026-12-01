@@ -137,7 +137,7 @@
       if (fresh.length >= want) pool = fresh;
     }
 
-    shuffle(pool);
+    if (!(qids && qids.length)) shuffle(pool);
     let picked;
     if (balanced && lecs.length > 1 && !(qids && qids.length) && want >= lecs.length) {
       const per = Math.floor(want / lecs.length);
@@ -214,7 +214,7 @@
     const rec = {
       id: session.id, ts: Date.now(), mode: session.mode,
       lectures: session.lectures, types: session.types,
-      count: g.total, correct: g.correct,
+      count: g.total, correct: g.correct, limitSec: session.limitSec || 0,
       durationSec: Math.round((Date.now() - session.startedAt) / 1000),
       auto: !!auto, items: g.items
     };
@@ -226,6 +226,18 @@
     session = null;
     location.hash = '#/result/' + rec.id;
     toast(auto ? '时间到，已自动交卷' : '已交卷');
+  }
+
+  function redoRecord(rec) {
+    if (!rec || !Array.isArray(rec.items) || !rec.items.length) return;
+    const qids = rec.items.map(x => x.qid).filter(id => BY_ID.has(id));
+    if (!qids.length) { toast('这套题已经不在题库里了'); return; }
+    const minutes = rec.limitSec ? Math.round(rec.limitSec / 60) : 0;
+    const s = newSession({ lectures: [], types: [], difficulty: 'mixed', count: qids.length, mode: rec.mode, minutes, qids });
+    if (!s.items.length) return;
+    session = s; saveSession();
+    location.hash = '#/quiz';
+    toast('已按原题重开一套');
   }
 
   function stopTimer() { if (timerHandle) { clearInterval(timerHandle); timerHandle = null; } }
@@ -429,10 +441,13 @@
         <label class="row" style="margin-top:8px"><input type="checkbox" id="shuffleOpt" ${Store.settings.shuffleOptions ? 'checked' : ''}> 打乱选项顺序</label>
         <label class="row"><input type="checkbox" id="balancedOpt" ${mode === 'exam' ? 'checked' : ''}> 按讲平均分配（选了多讲时，每讲出题数尽量相同）</label>
         <label class="row"><input type="checkbox" id="avoidOpt" checked> 避开最近 3 次做过的题（题池足够时生效）</label>
+        <p class="tiny muted" style="margin:2px 0 0 12px">想再刷最近做过的题：取消勾选，或到「历史记录」点「重做」按原题重开一套。</p>
       </div>
 
       <div class="card flex">
-        <span class="muted small" id="hint"></span><span class="spacer"></span>
+        <span class="muted small" id="hint"></span>
+        ${Store.attempts.length ? `<button class="btn ghost sm" id="redoLast">重做最近一次（${Store.attempts[0].count} 题）</button>` : ''}
+        <span class="spacer"></span>
         <button class="btn primary" id="startBtn">开始${mode === 'practice' ? '练习' : '考试'}</button>
       </div>`;
 
@@ -458,6 +473,8 @@
     app.querySelectorAll('.lec').forEach(x => x.onchange = hint);
     hint();
 
+    const rl = document.getElementById('redoLast');
+    if (rl) rl.onclick = () => redoRecord(Store.attempts[0]);
     document.getElementById('startBtn').onclick = () => {
       const lecs = [...app.querySelectorAll('.lec:checked')].map(x => x.value);
       const typs = [...app.querySelectorAll('.typ:checked')].map(x => x.value);
@@ -729,6 +746,7 @@
             <p class="muted">答对 ${rec.correct} / ${rec.count} 题${rec.auto ? '（自动交卷）' : ''}</p>
             <div class="flex" style="margin-top:12px">
               <a class="btn primary" href="#/setup">再来一套</a>
+              <button class="btn" id="redoSet">重做本套</button>
               ${wrongItems.length ? `<button class="btn" id="redoWrong">重练错题（${wrongItems.length}）</button>` : ''}
               <a class="btn ghost" href="#/history">历史记录</a>
             </div>
@@ -817,6 +835,8 @@
       if (!s2.items.length) return;
       session = s2; saveSession(); location.hash = '#/quiz';
     };
+    const rs = document.getElementById('redoSet');
+    if (rs) rs.onclick = () => redoRecord(rec);
     const rw = document.getElementById('redoWrong');
     if (rw) rw.onclick = () => {
       const s = newSession({ lectures: [], types: [], difficulty: 'mixed', count: 9999, mode: 'practice', minutes: 0, qids: wrongItems.map(x => x.qid) });
@@ -865,6 +885,7 @@
             <td><span class="chip ${g.g === 'F' ? 'bad' : (g.g === 'C' || g.g === 'D') ? 'warn' : 'ok'}">${g.g}</span></td>
             <td class="small">${fmtDur(r.durationSec)}</td>
             <td class="right"><a class="btn sm" href="#/result/${r.id}">查看</a>
+              <button class="btn sm" data-redo="${r.id}">重做</button>
               <button class="btn sm danger" data-del="${r.id}">删除</button></td></tr>`;
         }).join('')}</tbody></table></div>`
         : `<div class="empty">没有符合筛选条件的记录。</div>`)
@@ -876,6 +897,10 @@
     const fMode = document.getElementById('fMode');
     if (fMode) fMode.onchange = () => { historyFilter.mode = fMode.value; viewHistory(); };
 
+    app.querySelectorAll('[data-redo]').forEach(b => b.onclick = () => {
+      const rec = Store.attempts.find(x => x.id === b.dataset.redo);
+      redoRecord(rec);
+    });
     app.querySelectorAll('[data-del]').forEach(b => b.onclick = () => {
       if (!confirmBox('删除这条记录？')) return;
       Store.deleteAttempt(b.dataset.del); viewHistory();
