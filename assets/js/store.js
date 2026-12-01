@@ -1,7 +1,9 @@
 /* 本地数据存储（localStorage）：作答记录、错题本、设置 */
 const Store = (function () {
-  const KEY = 'wix1003_selftest_v1';
-  const SESSION_KEY = 'wix1003_session_v1';
+  const KEY = 'deepdive_v1';
+  const SESSION_KEY = 'deepdive_session_v1';
+  const LEGACY_KEY = 'wix1003_selftest_v1';
+  const LEGACY_SESSION = 'wix1003_session_v1';
   const DEFAULTS = () => ({
     attempts: [],
     wrong: {},          // qid -> {n, last, ok, mastered}
@@ -14,8 +16,14 @@ const Store = (function () {
   });
 
   let data;
-  try { data = JSON.parse(localStorage.getItem(KEY)) || DEFAULTS(); }
-  catch (e) { data = DEFAULTS(); }
+  try {
+    let raw = localStorage.getItem(KEY);
+    if (raw === null) {
+      const old = localStorage.getItem(LEGACY_KEY);
+      if (old !== null) { raw = old; localStorage.setItem(KEY, old); }
+    }
+    data = raw ? JSON.parse(raw) : DEFAULTS();
+  } catch (e) { data = DEFAULTS(); }
   if (!data.attempts) data.attempts = [];
   if (!data.wrong) data.wrong = {};
   if (!Array.isArray(data.custom)) data.custom = [];
@@ -82,7 +90,11 @@ const Store = (function () {
       } catch (e) {}
     },
     loadSession() {
-      try { return JSON.parse(localStorage.getItem(SESSION_KEY)); } catch (e) { return null; }
+      try {
+        let raw = localStorage.getItem(SESSION_KEY);
+        if (raw === null) raw = localStorage.getItem(LEGACY_SESSION);
+        return raw ? JSON.parse(raw) : null;
+      } catch (e) { return null; }
     },
 
     setSetting(k, v) { data.settings[k] = v; save(); },

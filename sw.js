@@ -1,9 +1,9 @@
-/* DeepDive service worker：离线缓存 */
-const CACHE = 'deepdive-v1';
+/* DeepDive service worker：网络优先，离线回退（v2） */
+const CACHE = 'deepdive-v3';
 const ASSETS = [
   './', './index.html',
-  './assets/css/style.css', './assets/js/app.js', './assets/js/store.js',
-  './data/questions.js', './data/terms.js',
+  './assets/css/style.css?v=3', './assets/js/app.js?v=3', './assets/js/store.js?v=3',
+  './data/questions.js?v=3', './data/terms.js?v=3',
   './manifest.webmanifest', './assets/icon-192.png', './assets/icon-512.png'
 ];
 
@@ -21,15 +21,18 @@ self.addEventListener('activate', e => {
 
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET') return;
-  if (e.request.mode === 'navigate') {
-    e.respondWith(fetch(e.request).catch(() => caches.match('./index.html')));
-    return;
-  }
+  const url = new URL(e.request.url);
+  if (url.origin !== location.origin) return;
+
   e.respondWith(
-    caches.match(e.request).then(hit => hit || fetch(e.request).then(resp => {
-      const copy = resp.clone();
-      caches.open(CACHE).then(c => c.put(e.request, copy)).catch(() => {});
-      return resp;
-    }))
+    fetch(e.request)
+      .then(resp => {
+        const copy = resp.clone();
+        caches.open(CACHE).then(c => c.put(e.request, copy)).catch(() => {});
+        return resp;
+      })
+      .catch(() =>
+        caches.match(e.request).then(hit => hit || (e.request.mode === 'navigate' ? caches.match('./index.html') : undefined))
+      )
   );
 });

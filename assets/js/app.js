@@ -4,22 +4,32 @@
 
   const app = document.getElementById('app');
   const BUILTIN = Array.isArray(window.QUESTION_BANK) ? window.QUESTION_BANK.slice() : [];
-  const CUSTOM = (Store.custom || []).slice();
+  const CUSTOM = (Array.isArray(Store.custom) ? Store.custom : []).slice();
   const BANK = BUILTIN.concat(CUSTOM);
   const BY_ID = new Map(BANK.map(q => [q.id, q]));
   const TERMS = Array.isArray(window.TERMS) ? window.TERMS.slice() : [];
   const TERM_BY = new Map(TERMS.map(x => [x.t, x]));
 
-  const LECTURES = [
-    { id: 'L12', name: '第 1–2 讲 · 导论与基本结构' },
-    { id: 'L3', name: '第 3 讲 · 输入/输出单元' },
-    { id: 'L4', name: '第 4 讲 · 数字编码与表示' },
-    { id: 'L5', name: '第 5 讲 · 布尔代数' },
-    { id: 'L6', name: '第 6 讲 · 函数化简（一）' },
-    { id: 'L7', name: '第 7 讲 · 函数化简（二）与逻辑门' },
-    { id: 'L8', name: '第 8 讲 · 组合逻辑电路' },
-    { id: 'L9', name: '第 9–10 讲 · 触发器与锁存器' }
-  ];
+  const LECTURE_META = {
+    L12: '第 1–2 讲 · 导论与基本结构',
+    L3: '第 3 讲 · 输入/输出单元',
+    L4: '第 4 讲 · 数字编码与表示',
+    L5: '第 5 讲 · 布尔代数',
+    L6: '第 6 讲 · 函数化简（一）',
+    L7: '第 7 讲 · 函数化简（二）与逻辑门',
+    L8: '第 8 讲 · 组合逻辑电路',
+    L9: '第 9–10 讲 · 触发器与锁存器'
+  };
+  const LECTURE_ORDER = ['L12', 'L3', 'L4', 'L5', 'L6', 'L7', 'L8', 'L9'];
+  const LECTURES = (() => {
+    const ids = [];
+    BANK.forEach(q => { if (q.lecture && ids.indexOf(q.lecture) < 0) ids.push(q.lecture); });
+    ids.sort((x, y) => {
+      const ix = LECTURE_ORDER.indexOf(x), iy = LECTURE_ORDER.indexOf(y);
+      return (ix < 0 ? 99 : ix) - (iy < 0 ? 99 : iy) || String(x).localeCompare(String(y));
+    });
+    return ids.map(id => ({ id, name: LECTURE_META[id] || id }));
+  })();
   const TYPE_NAME = { mcq: '单选', tf: '判断', fill: '填空' };
   const DIFF_NAME = { 1: '基础', 2: '进阶', 3: '挑战' };
 
@@ -58,7 +68,7 @@
     if (!q.id || typeof q.id !== 'string') return '缺少 id';
     if (!q.stem || String(q.stem).trim().length < 6) return '题干过短';
     if (!['mcq', 'tf', 'fill'].includes(q.type)) return 'type 必须是 mcq/tf/fill';
-    if (!LECTURES.some(l => l.id === q.lecture)) return 'lecture 不在 L12/L3…L9 之内';
+    if (!q.lecture || !/^[A-Za-z0-9_-]{1,12}$/.test(q.lecture)) return 'lecture 必须是 1–12 位的字母/数字（如 L4、M1）';
     if (q.type === 'fill') {
       if (!Array.isArray(q.answers) || !q.answers.length) return '填空题缺 answers';
     } else {
@@ -274,7 +284,7 @@
       if (days >= 0) { examChip = '距考试 ' + days + ' 天'; target = Math.max(10, Math.min(60, Math.ceil(BANK.length / Math.max(1, days)))); }
       else examChip = '考试已过';
     }
-    const termsKnown = Store.knownTerms.length;
+    const termsKnown = (Store.knownTerms || []).length;
     const saved = Store.loadSession();
     const resume = saved && !saved.submitted && saved.items && saved.items.length
       ? `<div class="card" style="border-color:var(--line-strong)">
@@ -288,7 +298,7 @@
     app.innerHTML = `
       <section class="hero">
         <div class="hero-visual" aria-hidden="true"><span></span><span></span><span></span></div>
-        <span class="eyebrow">DeepDive · WIX1003</span>
+        <span class="eyebrow">DeepDive · 知识自测</span>
         <h1>潜入知识底层，<br><em>检索你的掌握程度</em></h1>
         <p class="lede">题库共 <b>${totalQ}</b> 题，覆盖 8 份课件（第 1–10 讲）。随机组卷、按讲练习、错题重练、历史记录与统计，都在这里。</p>
         <div class="cta">
@@ -556,7 +566,7 @@
           <span class="muted small">${esc(lectureName(q.lecture))}</span>
           <span class="spacer"></span>
           <button class="btn sm ${session.marks[it.qid] ? 'primary' : ''}" id="flagBtn">${session.marks[it.qid] ? '已标记' : '标记'}</button>
-          <button class="btn sm" id="starBtn">${Store.stars.includes(it.qid) ? '★ 已收藏' : '☆ 收藏'}</button>
+          <button class="btn sm" id="starBtn">${(Store.stars || []).includes(it.qid) ? '★ 已收藏' : '☆ 收藏'}</button>
           <button class="btn sm ghost" id="reportBtn" title="这题有问题？点一下记录下来">报错</button>
         </div>
         <div class="qstem">${esc(q.stem)}</div>
@@ -961,8 +971,8 @@
           <div class="list">${active.map(renderRow).join('')}</div></div>`
         : `<div class="empty">没有待消灭的错题。${mastered.length ? '已掌握的题在下面。' : '继续加油！'}</div>`}
       ${mastered.length ? `<div class="card"><b>已掌握（${mastered.length}）</b><div class="list">${mastered.map(renderRow).join('')}</div></div>` : ''}
-      ${Store.stars.length ? `<div class="card"><h2>收藏的题（${Store.stars.length}）</h2>
-        <div class="list">${Store.stars.map(id => BY_ID.get(id)).filter(Boolean).map(q => `<div class="item">
+      ${(Store.stars || []).length ? `<div class="card"><h2>收藏的题（${(Store.stars || []).length}）</h2>
+        <div class="list">${(Store.stars || []).map(id => BY_ID.get(id)).filter(Boolean).map(q => `<div class="item">
           <div class="l" style="flex:1"><b>${esc(q.stem).slice(0, 80)}${q.stem.length > 80 ? '…' : ''}</b>
           <span>${esc(lectureName(q.lecture))} · ${esc(q.ref || '')}</span></div>
           <div class="flex"><button class="btn sm" data-star-view="${q.id}">看解析</button>
@@ -1124,8 +1134,8 @@
       </div>
 
       <div class="card"><h2>术语卡</h2>
-        <p class="muted small">已掌握 ${Store.knownTerms.length} / ${TERMS.length} 个术语（${TERMS.length ? Math.round(Store.knownTerms.length / TERMS.length * 100) : 0}%）。</p>
-        <div class="bar" style="margin:8px 0 12px"><i style="width:${TERMS.length ? Math.round(Store.knownTerms.length / TERMS.length * 100) : 0}%"></i></div>
+        <p class="muted small">已掌握 ${(Store.knownTerms || []).length} / ${TERMS.length} 个术语（${TERMS.length ? Math.round((Store.knownTerms || []).length / TERMS.length * 100) : 0}%）。</p>
+        <div class="bar" style="margin:8px 0 12px"><i style="width:${TERMS.length ? Math.round((Store.knownTerms || []).length / TERMS.length * 100) : 0}%"></i></div>
         <a class="btn sm" href="#/cards">去背术语</a>
       </div>
 
@@ -1133,9 +1143,10 @@
         <p class="muted small">所有数据只保存在当前浏览器。换电脑或清缓存前，建议先导出备份。</p>
         <div class="flex">
           <button class="btn" id="exportBtn">导出数据（JSON）</button>
-          ${Store.reports.length ? `<button class="btn" id="exportReports">导出问题题单（${Store.reports.length}）</button>` : ''}
+          ${(Store.reports || []).length ? `<button class="btn" id="exportReports">导出问题题单（${(Store.reports || []).length}）</button>` : ''}
           <label class="btn" style="cursor:pointer">导入数据<input type="file" id="importFile" accept="application/json" style="display:none"></label>
           <button class="btn danger" id="resetBtn">清空全部数据</button>
+          <button class="btn" id="hardRefresh">检查更新 / 清除缓存</button>
         </div>
         <hr style="border:0;border-top:1px solid var(--line);margin:16px 0">
         <p class="muted small">题目包：导入一个 JSON 数组即可扩充题库（会校验 id、题型、选项、答案与解析）。</p>
@@ -1229,6 +1240,18 @@
     const cb = document.getElementById('clearBank');
     if (cb) cb.onclick = () => {
       if (confirmBox('清空全部自定义题？（内置题库不受影响）')) { Store.clearCustom(); location.reload(); }
+    };
+    const hr = document.getElementById('hardRefresh');
+    if (hr) hr.onclick = () => {
+      const done = () => { location.reload(); };
+      try {
+        if ('serviceWorker' in navigator) {
+          navigator.serviceWorker.getRegistrations().then(rs => Promise.all(rs.map(r => r.unregister()))).catch(() => {});
+        }
+        if ('caches' in window) {
+          caches.keys().then(ks => Promise.all(ks.map(k => caches.delete(k)))).then(done).catch(done);
+        } else done();
+      } catch (e) { done(); }
     };
     document.getElementById('resetBtn').onclick = () => {
       if (confirmBox('确定清空全部历史、错题与统计吗？此操作不可恢复。')) { Store.resetAll(); toast('已清空'); viewHome(); }
@@ -1332,7 +1355,7 @@
 
   /* ---------- 视图：术语卡 ---------- */
   function buildCards() {
-    const known = new Set(Store.knownTerms);
+    const known = new Set(Store.knownTerms || []);
     const un = TERMS.filter(x => !known.has(x.t));
     const kn = TERMS.filter(x => known.has(x.t));
     shuffle(un); shuffle(kn);
@@ -1343,7 +1366,7 @@
   function viewCards() {
     if (!TERMS.length) { app.innerHTML = '<div class="empty">术语表没有加载（data/terms.js）。</div>'; return; }
     if (!cards.order.length) buildCards();
-    const known = new Set(Store.knownTerms);
+    const known = new Set(Store.knownTerms || []);
     const total = TERMS.length;
     const cur = TERM_BY.get(cards.order[cards.i]) || TERMS[0];
     const isZh = cards.mode === 'zh2en';

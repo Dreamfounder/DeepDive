@@ -1,7 +1,7 @@
 {
   "name": "深度检索 · DeepDive",
   "short_name": "DeepDive",
-  "description": "WIX1003 计算机系统与组织自测：随机组卷、错题本、术语卡、统计",
+  "description": "深度检索：知识自测站，随机组卷、错题本、术语卡、统计",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
