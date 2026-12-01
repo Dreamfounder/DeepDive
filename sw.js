@@ -1,9 +1,9 @@
 /* DeepDive service worker：网络优先，离线回退（v2） */
-const CACHE = 'deepdive-v3';
+const CACHE = 'deepdive-v4';
 const ASSETS = [
   './', './index.html',
-  './assets/css/style.css?v=3', './assets/js/app.js?v=3', './assets/js/store.js?v=3',
-  './data/questions.js?v=3', './data/terms.js?v=3',
+  './assets/css/style.css?v=4', './assets/js/app.js?v=4', './assets/js/store.js?v=4',
+  './data/questions.js?v=4', './data/terms.js?v=4',
   './manifest.webmanifest', './assets/icon-192.png', './assets/icon-512.png'
 ];
 

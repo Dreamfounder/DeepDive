@@ -1,4 +1,4 @@
-/* 题库：由 368 页双语手册整理，355 题 */
+/* 题库：由 368 页双语手册整理，435 题（中英双语） */
 window.QUESTION_BANK = [
  {
   "id": "L12-001",
@@ -15,7 +15,15 @@ window.QUESTION_BANK = [
    "真空管（vacuum tube）",
    "微处理器（microprocessor）"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "Which item provided the basic elements and circuits of the CPU in first-generation computers (1940-1956)?",
+  "options_en": [
+   "Transistor",
+   "Integrated circuit (IC)",
+   "Vacuum tube",
+   "Microprocessor"
+  ],
+  "explain_en": "The first generation used vacuum tubes as the basic elements and circuits of the CPU; transistors belong to the second generation, ICs to the third and microprocessors to the fourth."
  },
  {
   "id": "L12-002",
@@ -30,7 +38,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Besides vacuum tubes, the key components of first-generation computers also included punch cards and magnetic drums/tape.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "The first-generation slides list three key components: vacuum tubes, punch cards and magnetic drums/tape, along with machine-language programming and batch processing."
  },
  {
   "id": "L12-003",
@@ -47,7 +61,15 @@ window.QUESTION_BANK = [
    "集成电路（IC）",
    "量子比特（qubit）"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Which key component replaced vacuum tubes in second-generation computers?",
+  "options_en": [
+   "Transistor",
+   "Vacuum tube",
+   "Integrated circuit (IC)",
+   "Qubit"
+  ],
+  "explain_en": "The second generation was built around the transistor and also introduced magnetic-core memory and printed circuits, making it smaller and more reliable than vacuum tubes."
  },
  {
   "id": "L12-004",
@@ -64,7 +86,15 @@ window.QUESTION_BANK = [
    "第四代（微处理器）",
    "第五代（人工智能）"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "The phrase \"multiple transistors on a single silicon chip\" describes the core technology of which computer generation?",
+  "options_en": [
+   "First generation (vacuum tubes)",
+   "Third generation (integrated circuits)",
+   "Fourth generation (microprocessors)",
+   "Fifth generation (artificial intelligence)"
+  ],
+  "explain_en": "The third generation (1964-1971) was built around the integrated circuit (IC); the phrase is precisely the definitional statement of an IC, and it came with semiconductor memory, operating systems and time-sharing."
  },
  {
   "id": "L12-005",
@@ -73,7 +103,7 @@ window.QUESTION_BANK = [
   "type": "mcq",
   "difficulty": 2,
   "stem": "下列哪一项是第四代计算机（4th Generation）的标志？",
-  "explain": "第四代以微处理器（单芯片 CPU，VLSI/ULSI）与 GUI、大批量生产的 PC、网络化为标志；A 属第五代，B 属第一代，C 尚属实验性技术。",
+  "explain": "第四代标志：微处理器（单芯片 CPU，VLSI/ULSI）、GUI、大批量生产的 PC、网络化；AI 专家系统属第五代，穿孔卡片与磁鼓属第一代，量子芯片尚属实验性技术。",
   "ref": "L1-2 p023",
   "options": [
    "AI 驱动的专家系统",
@@ -81,7 +111,15 @@ window.QUESTION_BANK = [
    "量子计算芯片",
    "单芯片 CPU 与图形用户界面"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "Which of the following marks the fourth generation of computers?",
+  "options_en": [
+   "AI-driven expert systems",
+   "Punch cards and magnetic drums",
+   "Quantum computing chips",
+   "Single-chip CPU and graphical user interface"
+  ],
+  "explain_en": "The fourth generation is marked by microprocessors (single-chip CPU, VLSI/ULSI), GUIs, mass-produced PCs and networking; AI expert systems belong to the fifth generation, punch cards and magnetic drums to the first, and quantum chips are still experimental."
  },
  {
   "id": "L12-006",
@@ -96,7 +134,13 @@ window.QUESTION_BANK = [
    "微处理器",
    "microprocessor",
    "microprocessors"
-  ]
+  ],
+  "stem_en": "The key component of fourth-generation computers is the ______ (a single-chip CPU implemented in VLSI/ULSI).",
+  "answers_en": [
+   "microprocessor",
+   "microprocessors"
+  ],
+  "explain_en": "The key component and technology of the fourth generation is the microprocessor (VLSI/ULSI), which came with personal computers and graphical user interfaces."
  },
  {
   "id": "L12-007",
@@ -113,7 +157,15 @@ window.QUESTION_BANK = [
    "它第一次采用集成电路",
    "它第一次支持分时（time-sharing）"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Compared with the first four generations, what is most distinctive about the way the fifth generation is defined?",
+  "options_en": [
+   "It was the first generation to use an operating system",
+   "It is not defined by a single hardware shift but is characterised by a set of AI technologies",
+   "It was the first generation to use integrated circuits",
+   "It was the first generation to support time-sharing"
+  ],
+  "explain_en": "The fifth generation is \"not defined by a single hardware shift\" but by a set of AI technologies such as parallel processing, logic programming, knowledge bases, NLP and expert systems, whereas the previous four are classified by their components."
  },
  {
   "id": "L12-008",
@@ -128,7 +180,14 @@ window.QUESTION_BANK = [
    "Loihi 2",
    "Loihi2",
    "Loihi II"
-  ]
+  ],
+  "stem_en": "Intel's neuromorphic chip is called ______ (its neuromorphic cores support up to 1,312 synapses).",
+  "answers_en": [
+   "Loihi 2",
+   "Loihi2",
+   "Loihi II"
+  ],
+  "explain_en": "The frontier-technology page for the sixth generation (still forming) names Loihi 2; its neuromorphic cores use programmable neuron models and programmable learning, with up to 1,312 synapses."
  },
  {
   "id": "L12-009",
@@ -145,7 +204,15 @@ window.QUESTION_BANK = [
    "Blaise Pascal",
    "Ray Tomlinson"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Who designed the Analytical Engine proposed in 1833?",
+  "options_en": [
+   "Charles Babbage",
+   "Gottfried Leibniz",
+   "Blaise Pascal",
+   "Ray Tomlinson"
+  ],
+  "explain_en": "The Analytical Engine was designed by Charles Babbage as a mechanical computing device and is regarded as the forerunner of today's computers; Leibniz improved Pascal's machine, and Tomlinson invented email."
  },
  {
   "id": "L12-010",
@@ -162,7 +229,15 @@ window.QUESTION_BANK = [
    "无存储器（no memory storage）",
    "可用汇编语言编程"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "Which of the following is NOT a characteristic of the mechanical computing devices of the Pre-Generation?",
+  "options_en": [
+   "Manual operation",
+   "No programmability",
+   "No memory storage",
+   "Programmable in assembly language"
+  ],
+  "explain_en": "The three characteristics of the pre-generation are manual operation, no programmability and no memory storage; assembly language only appeared in the second generation."
  },
  {
   "id": "L12-011",
@@ -171,7 +246,7 @@ window.QUESTION_BANK = [
   "type": "mcq",
   "difficulty": 3,
   "stem": "下列哪项特征属于第一代计算机？",
-  "explain": "第一代用机器语言编程、采用批处理，且体积巨大、发热量高；A 是第三代，C 是第二代，D 是第四代。",
+  "explain": "第一代用机器语言编程、采用批处理，体积巨大、发热量高。其余三项分别是：分时与高级语言（第三代）、汇编与早期高级语言 FORTRAN（第二代）、图形用户界面与网络化（第四代）。",
   "ref": "L1-2 p014",
   "options": [
    "分时（time-sharing）且高级语言占主导",
@@ -179,7 +254,15 @@ window.QUESTION_BANK = [
    "使用汇编语言与早期高级语言 FORTRAN",
    "图形用户界面与网络化"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Which characteristic belongs to first-generation computers?",
+  "options_en": [
+   "Time-sharing, with high-level languages dominant",
+   "Machine-language programming and batch processing",
+   "Assembly language and the early high-level language FORTRAN",
+   "Graphical user interface and networking"
+  ],
+  "explain_en": "The first generation used machine-language programming and batch processing, and its machines were huge and generated a great deal of heat. The other options are: time-sharing and high-level languages (third generation), assembly and the early high-level language FORTRAN (second generation), GUI and networking (fourth generation)."
  },
  {
   "id": "L12-012",
@@ -196,7 +279,15 @@ window.QUESTION_BANK = [
    "M",
    "R"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Von Neumann divided a computing system into six subsystems. Which abbreviation corresponds to the \"central control part\"?",
+  "options_en": [
+   "CA",
+   "CC",
+   "M",
+   "R"
+  ],
+  "explain_en": "The six subsystem abbreviations are CA (central arithmetic part), CC (central control part), M (memory), I (input), O (output) and R (slow external storage)."
  },
  {
   "id": "L12-013",
@@ -209,7 +300,12 @@ window.QUESTION_BANK = [
   "ref": "L1-2 p024",
   "answers": [
    "CA"
-  ]
+  ],
+  "stem_en": "Among the six subsystems defined by von Neumann, the abbreviation for the central arithmetic part is ______.",
+  "answers_en": [
+   "CA"
+  ],
+  "explain_en": "CA = central arithmetic part, which directly performs addition, subtraction, multiplication, division and square root; logarithms and trigonometric functions are obtained by table lookup with interpolation."
  },
  {
   "id": "L12-014",
@@ -218,7 +314,7 @@ window.QUESTION_BANK = [
   "type": "mcq",
   "difficulty": 2,
   "stem": "冯·诺依曼体系结构中「存储程序（stored program）」思想的含义是什么？",
-  "explain": "冯·诺依曼结构只有一个存储器，指令与数据同放其中，这正是存储程序思想，也是其瓶颈的根源；C 描述的是哈佛结构。",
+  "explain": "冯·诺依曼结构只有一个存储器，指令与数据同放其中，即“存储程序”思想，也是瓶颈的根源；指令与数据分放两套存储器的是哈佛结构。",
   "ref": "L1-2 p025",
   "options": [
    "指令固化在 ROM 中，运行时不可修改",
@@ -226,7 +322,15 @@ window.QUESTION_BANK = [
    "指令与数据分别存放在两个独立的存储器中",
    "程序只能存放在穿孔卡片等外部介质中"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "What does the \"stored program\" idea in the von Neumann architecture mean?",
+  "options_en": [
+   "Instructions are fixed in ROM and cannot be modified during execution",
+   "Instructions and data are both held in the same memory",
+   "Instructions and data are held in two separate memories",
+   "Programs can only be kept on external media such as punch cards"
+  ],
+  "explain_en": "The von Neumann architecture has a single memory holding both instructions and data - the \"stored program\" idea, which is also the root of the bottleneck; holding instructions and data in two separate memories is the Harvard architecture."
  },
  {
   "id": "L12-015",
@@ -241,7 +345,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "In the von Neumann architecture there is only one memory and one bus between the CPU and memory, so instruction fetch and data fetch cannot take place at the same time.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "This is exactly the \"von Neumann bottleneck\"; only the Harvard architecture, with separate instruction and data memories each having its own bus, can fetch instructions and data simultaneously."
  },
  {
   "id": "L12-016",
@@ -258,7 +368,15 @@ window.QUESTION_BANK = [
    "冯·诺依曼灵活性高，存储器由指令与数据共享、各自份额可随任务浮动",
    "两者灵活性相同，区别只在速度"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "Regarding flexibility, which statement correctly compares the von Neumann and Harvard architectures?",
+  "options_en": [
+   "Von Neumann has limited flexibility because memory capacity is fixed and instructions and data cannot be reallocated to each other",
+   "Harvard is highly flexible because the space taken by instructions and data can vary with the task",
+   "Von Neumann is highly flexible because memory is shared by instructions and data, and each one's share can vary with the task",
+   "Both have the same flexibility; they differ only in speed"
+  ],
+  "explain_en": "In the manual's comparison table, von Neumann memory is shared between instructions and data and is therefore highly flexible, whereas Harvard memory has a fixed capacity, one part for data and one part for instructions, and is therefore of limited flexibility."
  },
  {
   "id": "L12-017",
@@ -275,7 +393,15 @@ window.QUESTION_BANK = [
    "大型云计算数据中心",
    "量子计算机"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Which type of application is most typical of the Harvard architecture?",
+  "options_en": [
+   "General purpose computers",
+   "Embedded systems such as washing machines and burglar alarms",
+   "Large cloud computing data centres",
+   "Quantum computers"
+  ],
+  "explain_en": "With two memories and two buses, the Harvard architecture can fetch instructions and data at the same time and so shorten execution time, which makes it typical for embedded systems; general-purpose computers are the classic von Neumann example."
  },
  {
   "id": "L12-018",
@@ -292,7 +418,15 @@ window.QUESTION_BANK = [
    "2^30 字节",
    "2^40 字节"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "Using the computer's binary convention, 1 GB equals how many bytes?",
+  "options_en": [
+   "2^10 bytes",
+   "2^20 bytes",
+   "2^30 bytes",
+   "2^40 bytes"
+  ],
+  "explain_en": "The powers of two for K/M/G/T are 10/20/30/40 respectively, so 1 GB = 2^30 bytes."
  },
  {
   "id": "L12-019",
@@ -306,7 +440,13 @@ window.QUESTION_BANK = [
   "answers": [
    "1073741824",
    "1,073,741,824"
-  ]
+  ],
+  "stem_en": "Using the binary convention, 1 GB = ______ bytes (give the exact decimal value).",
+  "answers_en": [
+   "1073741824",
+   "1,073,741,824"
+  ],
+  "explain_en": "1 GB = 2^30 = 1,073,741,824 bytes; the slide mistakenly prints the value of 2^40, 1,099,511,627,776, at this point, but 2^30 is authoritative."
  },
  {
   "id": "L12-020",
@@ -315,7 +455,7 @@ window.QUESTION_BANK = [
   "type": "mcq",
   "difficulty": 2,
   "stem": "1 MB 的二进制值（2^20）等于多少字节？",
-  "explain": "1 MB = 2^20 = 1,048,576 字节；A 是 1 KB，C 是 1 GB，D 是 2^40。",
+  "explain": "1 MB = 2^20 = 1,048,576 字节；1 KB = 2^10 = 1,024，1 GB = 2^30 = 1,073,741,824，2^40 = 1,099,511,627,776（即 1 TB）。只有 1,048,576 对应 2^20。",
   "ref": "L1-2 p029",
   "options": [
    "1,024",
@@ -323,7 +463,15 @@ window.QUESTION_BANK = [
    "1,073,741,824",
    "1,099,511,627,776"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "What is the binary value of 1 MB (2^20) in bytes?",
+  "options_en": [
+   "1,024",
+   "1,048,576",
+   "1,073,741,824",
+   "1,099,511,627,776"
+  ],
+  "explain_en": "1 MB = 2^20 = 1,048,576 bytes; 1 KB = 2^10 = 1,024, 1 GB = 2^30 = 1,073,741,824, and 2^40 = 1,099,511,627,776 (that is, 1 TB). Only 1,048,576 corresponds to 2^20."
  },
  {
   "id": "L12-021",
@@ -338,7 +486,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Under the computer's binary convention, 1 KB equals 1000 bytes.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "In the course's convention 1 KB = 2^10 = 1024 bytes; 1000 is the decimal convention used by hard-disk manufacturers, which is also why a 500 GB drive appears to be \"smaller\"."
  },
  {
   "id": "L12-022",
@@ -355,7 +509,15 @@ window.QUESTION_BANK = [
    "数据总线宽度",
    "磁盘每分钟的转数"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "What does the hertz (Hz) measure in a computer?",
+  "options_en": [
+   "Data storage capacity",
+   "The number of clock cycles per second",
+   "Data bus width",
+   "The number of disk revolutions per minute"
+  ],
+  "explain_en": "Hz is a unit of frequency equal to the number of clock cycles per second, and processor speed is expressed in MHz/GHz; capacity is measured in bytes and rotational speed in RPM."
  },
  {
   "id": "L12-023",
@@ -372,7 +534,15 @@ window.QUESTION_BANK = [
    "50 到 70 微秒",
    "1 到 2 秒"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "What is the typical order of magnitude of main memory access time?",
+  "options_en": [
+   "10 to 20 milliseconds",
+   "50 to 70 nanoseconds",
+   "50 to 70 microseconds",
+   "1 to 2 seconds"
+  ],
+  "explain_en": "The slides give main memory access at 50-70 ns and hard-disk access at 10-20 ms, so a hard disk is more than a hundred thousand times slower than memory."
  },
  {
   "id": "L12-024",
@@ -388,7 +558,14 @@ window.QUESTION_BANK = [
    "纳秒",
    "nanosecond",
    "nanoseconds"
-  ]
+  ],
+  "stem_en": "Main memory access time is typically 50 to 70 ______ (give the unit symbol).",
+  "answers_en": [
+   "ns",
+   "nanosecond",
+   "nanoseconds"
+  ],
+  "explain_en": "One nanosecond is one billionth of a second; main memory takes 50-70 ns while a hard disk takes 10-20 ms, a difference of more than a hundred thousand times."
  },
  {
   "id": "L12-025",
@@ -397,7 +574,7 @@ window.QUESTION_BANK = [
   "type": "mcq",
   "difficulty": 3,
   "stem": "下列时间单位换算哪一项是正确的？",
-  "explain": "m = 10^-3、μ = 10^-6、n = 10^-9、p = 10^-12，只有 D 正确；其余三项都把指数写错了一档。",
+  "explain": "m = 10^-3、μ = 10^-6、n = 10^-9、p = 10^-12；故 1 ps = 10^-12 s 正确，其余三项各差一档。",
   "ref": "L1-2 p030",
   "options": [
    "1 ms = 10^-6 s",
@@ -405,7 +582,15 @@ window.QUESTION_BANK = [
    "1 ns = 10^-6 s",
    "1 ps = 10^-12 s"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "Which time-unit conversion is correct?",
+  "options_en": [
+   "1 ms = 10^-6 s",
+   "1 μs = 10^-3 s",
+   "1 ns = 10^-6 s",
+   "1 ps = 10^-12 s"
+  ],
+  "explain_en": "m = 10^-3, μ = 10^-6, n = 10^-9 and p = 10^-12, so 1 ps = 10^-12 s is correct, while each of the other three is off by one order of magnitude."
  },
  {
   "id": "L12-026",
@@ -422,7 +607,15 @@ window.QUESTION_BANK = [
    "硬盘缓存的容量",
    "硬盘接口的传输速率"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "On a specification sheet, what does \"7200 RPM\" for a hard disk mean?",
+  "options_en": [
+   "The hard disk has a capacity of 7200 MB",
+   "The rotational speed of the disk (revolutions per minute)",
+   "The capacity of the hard disk cache",
+   "The transfer rate of the hard disk interface"
+  ],
+  "explain_en": "RPM stands for revolutions per minute and is the rotational speed of the disk; in general, the faster it spins, the faster data is delivered to RAM, although other factors are also involved."
  },
  {
   "id": "L12-027",
@@ -439,7 +632,15 @@ window.QUESTION_BANK = [
    "10",
    "12"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "A specification sheet lists 4 USB ports, 1 serial port, 1 parallel port and 4 PCI expansion slots. Following the course's convention, how many ports does this machine have in total?",
+  "options_en": [
+   "8",
+   "9",
+   "10",
+   "12"
+  ],
+  "explain_en": "4 + 1 + 1 + 4 = 10, and the slide annotation explicitly states \"This system has ten ports\"; ports let data flow between the system and external devices."
  },
  {
   "id": "L12-028",
@@ -456,7 +657,15 @@ window.QUESTION_BANK = [
    "缓存的层级划分",
    "显示器的点距标准"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "What does ATA (advanced technology attachment) in a hard-disk specification describe?",
+  "options_en": [
+   "The way the hard disk interfaces and connects with the other parts of the system",
+   "The number of disk revolutions per minute",
+   "The hierarchy of cache levels",
+   "The dot-pitch standard of a monitor"
+  ],
+  "explain_en": "ATA describes how a hard disk interfaces (connects) with the other parts of the system; rotational speed is RPM, cache is divided into L1/L2, and dot pitch is a monitor parameter."
  },
  {
   "id": "L12-029",
@@ -473,7 +682,15 @@ window.QUESTION_BANK = [
    "刷新率以毫米（mm）为单位",
    "点距指每秒重绘图像的次数"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Which statement about a monitor's dot pitch and refresh rate is correct?",
+  "options_en": [
+   "The larger the dot pitch, the sharper the image",
+   "Refresh rate is the number of times the image is redrawn per second",
+   "Refresh rate is measured in millimetres (mm)",
+   "Dot pitch is the number of times the image is redrawn per second"
+  ],
+  "explain_en": "Refresh rate is the number of times the image is redrawn per second (75 Hz on that machine), while dot pitch reflects image sharpness and the smaller it is the sharper the image (0.24 mm on that machine)."
  },
  {
   "id": "L12-030",
@@ -490,7 +707,15 @@ window.QUESTION_BANK = [
    "Level 2 Machine Level",
    "Level 3 System Software"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "In the computer system hierarchy (Level 0-6), at which level does the instruction set architecture (ISA) sit?",
+  "options_en": [
+   "Level 0 Digital Logic",
+   "Level 1 Control Unit",
+   "Level 2 Machine Level",
+   "Level 3 System Software"
+  ],
+  "explain_en": "Level 2 is the Machine Level, whose content is the ISA; the Level 1 control unit can be implemented by microprogram or hardwiring, and Level 0 is circuits and gates."
  },
  {
   "id": "L12-031",
@@ -507,7 +732,15 @@ window.QUESTION_BANK = [
    "50% 与 50%",
    "60% 与 40%"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "In this course's assessment scheme, what proportions do Continuous Assessment and the Final Exam each carry?",
+  "options_en": [
+   "30% and 70%",
+   "40% and 60%",
+   "50% and 50%",
+   "60% and 40%"
+  ],
+  "explain_en": "Continuous assessment is 50% (lab assignments 20% + tutorials 10% + mid-term quiz 20%) and the final exam is 50%, scheduled in weeks W19-W20."
  },
  {
   "id": "L12-032",
@@ -524,7 +757,15 @@ window.QUESTION_BANK = [
    "CPU 为 4–8 个核心、低延迟、擅长串行；GPU 为数百至数千个核心、高吞吐、擅长并行",
    "传统程序默认就是为 GPU 并行执行而编写的"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "Which comparison between the CPU and the GPU is correct?",
+  "options_en": [
+   "A CPU has hundreds to thousands of cores, while a GPU has only 4-8 cores",
+   "A CPU has high throughput and excels at parallelism, while a GPU has low latency and excels at serial work",
+   "A CPU has 4-8 cores, low latency and excels at serial work, while a GPU has hundreds to thousands of cores, high throughput and excels at parallelism",
+   "Conventional programs are by default written for parallel execution on the GPU"
+  ],
+  "explain_en": "The comparison table sets up three contrasts: 4-8 versus hundreds/thousands of cores, low latency versus high throughput, and serial versus parallel; conventional programs are written for sequential execution on the CPU."
  },
  {
   "id": "L12-033",
@@ -539,7 +780,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Conventional programs are written for sequential execution on the CPU, and running them in parallel on a GPU requires extra software to convert CPU functions into GPU functions.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "The manual states explicitly that GPU programming is not automatic and needs extra software such as CUDA to rewrite the code for parallelism; conventional programs target sequential CPU execution by default."
  },
  {
   "id": "L12-034",
@@ -556,7 +803,15 @@ window.QUESTION_BANK = [
    "100–500 倍",
    "基本相同"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "At the same power consumption, roughly how many times the AI-compute performance of a comparable GPU does a dedicated NPU deliver?",
+  "options_en": [
+   "2-3 times",
+   "10-50 times",
+   "100-500 times",
+   "Roughly the same"
+  ],
+  "explain_en": "The energy-efficiency entry gives 10-50 times, because an NPU needs only one or a few instructions per neuron, whereas a GPU needs thousands."
  },
  {
   "id": "L12-035",
@@ -565,7 +820,7 @@ window.QUESTION_BANK = [
   "type": "mcq",
   "difficulty": 3,
   "stem": "关于 TPU（Tensor Processing Unit）的描述，哪一项符合课件？",
-  "explain": "TPU 是 Google 自研 AI 加速器，为 TensorFlow 与超大规模神经网络调优，用于云端；A 描述的是 NPU，C 描述的是 FPGA。",
+  "explain": "TPU 是 Google 自研 AI 加速器，为 TensorFlow 与云规模大模型调优；端侧神经网络芯片是 NPU，可现场编程门阵列是 FPGA。",
   "ref": "L1-2 p043",
   "options": [
    "它是嵌入手机与 IoT 设备的端侧神经网络芯片",
@@ -573,7 +828,15 @@ window.QUESTION_BANK = [
    "它是可现场编程的门阵列，性价比高",
    "它就是通用 CPU 的另一种叫法"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Which description of the TPU (Tensor Processing Unit) matches the slides?",
+  "options_en": [
+   "It is an edge neural-network chip embedded in phones and IoT devices",
+   "It is Google's in-house AI accelerator, tuned for TensorFlow and cloud-scale large models",
+   "It is a field-programmable gate array with a high performance/cost ratio",
+   "It is just another name for a general-purpose CPU"
+  ],
+  "explain_en": "The TPU is Google's in-house AI accelerator, tuned for TensorFlow and cloud-scale large models; edge neural-network chips are NPUs, and field-programmable gate arrays are FPGAs."
  },
  {
   "id": "L12-036",
@@ -588,7 +851,14 @@ window.QUESTION_BANK = [
    "FPGA",
    "现场可编程门阵列",
    "Field Programmable Gate Array"
-  ]
+  ],
+  "stem_en": "Among the CPU, GPU, NPU, TPU and FPGA, the one described as \"field-programmable\", suited to large datasets and compute-intensive applications, and offering a high performance/cost ratio is the ______.",
+  "answers_en": [
+   "FPGA",
+   "Field Programmable Gate Array",
+   "field-programmable gate array"
+  ],
+  "explain_en": "The FPGA is field-programmable, targets large datasets and compute-intensive applications, and is characterised by a high performance/cost ratio."
  },
  {
   "id": "L12-037",
@@ -605,7 +875,15 @@ window.QUESTION_BANK = [
    "两者都是高赫兹、高 FLOPS",
    "两者都是低赫兹、低 FLOPS"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Which performance profile of the CPU and the GPU is correct?",
+  "options_en": [
+   "CPU high Hz, low FLOPS; GPU low Hz, high FLOPS",
+   "CPU low Hz, high FLOPS; GPU high Hz, low FLOPS",
+   "Both are high Hz and high FLOPS",
+   "Both are low Hz and low FLOPS"
+  ],
+  "explain_en": "The slides summarise CPU = high Hz + low FLOPS and GPU = low Hz + high FLOPS, the reason being the GPU's massive parallelism."
  },
  {
   "id": "L12-038",
@@ -619,7 +897,13 @@ window.QUESTION_BANK = [
   "answers": [
    "4500",
    "4,500"
-  ]
+  ],
+  "stem_en": "On a chip of the same size, the 8-bit microprocessor of the 1970s had about ______ transistors.",
+  "answers_en": [
+   "4500",
+   "4,500"
+  ],
+  "explain_en": "The transistor milestones are 1 (1950s) -> 16 -> 4500 -> 275,000 -> 3,100,000 -> 592 million -> 8 billion -> 92 billion (2020s)."
  },
  {
   "id": "L12-039",
@@ -636,7 +920,15 @@ window.QUESTION_BANK = [
    "它规定晶体管数每 18 个月翻一番，且不可偏离",
    "它指芯片价格每两年下降一半，与晶体管数无关"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Which statement about Moore's Law is correct?",
+  "options_en": [
+   "It is a law of physics, and the transistor count must strictly double every two years",
+   "It is an empirical regularity: the number of transistors on a microchip roughly doubles every two years",
+   "It stipulates that the transistor count doubles every 18 months and that this cannot deviate",
+   "It says that chip prices halve every two years, regardless of transistor count"
+  ],
+  "explain_en": "Moore's Law is an empirical regularity rather than a law of physics and can be deviated from; the 18-month figure is an early Intel statement, not the wording on this slide."
  },
  {
   "id": "L12-040",
@@ -651,7 +943,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Moore's Law is a law of physics, so the growth rate of transistor counts can never deviate from \"doubling every two years\".",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "It describes an empirical regularity, not a law of physics, so it can deviate; the rapid advance of AI chip makers such as Nvidia and Google has already challenged traditional chip scaling."
  },
  {
   "id": "L12-041",
@@ -666,7 +964,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Data in secondary storage can be accessed directly by the CPU.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "Secondary-storage data cannot be accessed directly by the CPU and must first be copied into main memory; only main memory is accessed directly by the CPU over the data bus, while secondary storage goes through I/O channels."
  },
  {
   "id": "L12-042",
@@ -681,7 +985,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Main memory can be either non-volatile or volatile, whereas secondary storage is always non-volatile.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "Main memory includes both RAM (volatile) and ROM (non-volatile), so both kinds exist; secondary storage is described as \"always non-volatile\"."
  },
  {
   "id": "L12-043",
@@ -696,7 +1006,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "An SSD (solid-state drive) is magnetic storage and an HDD (hard disk drive) is solid-state storage.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "It is the other way round: an HDD stores data using two directions of magnetisation and is magnetic storage, while SSDs, USB flash drives and SD cards store data as two circuit states and are solid-state storage."
  },
  {
   "id": "L12-044",
@@ -713,7 +1029,15 @@ window.QUESTION_BANK = [
    "主存 DRAM → Cache → 寄存器 → 辅存",
    "寄存器 → 主存 DRAM → Cache → 辅存"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Which ordering of the memory hierarchy from fastest to slowest is correct?",
+  "options_en": [
+   "Registers -> Cache -> Main memory DRAM -> Secondary storage (SSD/HDD)",
+   "Cache -> Registers -> Main memory DRAM -> Secondary storage",
+   "Main memory DRAM -> Cache -> Registers -> Secondary storage",
+   "Registers -> Main memory DRAM -> Cache -> Secondary storage"
+  ],
+  "explain_en": "Going down the hierarchy, capacity increases, speed decreases and cost per unit drops: registers -> cache (L1/L2/L3) -> main memory -> secondary storage."
  },
  {
   "id": "L12-045",
@@ -726,7 +1050,12 @@ window.QUESTION_BANK = [
   "ref": "L1-2 p062",
   "answers": [
    "1.1"
-  ]
+  ],
+  "stem_en": "In the quantitative memory-hierarchy table, the latency of the L1 cache is about ______ ns.",
+  "answers_en": [
+   "1.1"
+  ],
+  "explain_en": "The latency sequence is registers 0.3 ns, L1 1.1 ns, L2 3.3 ns, L3 12.8 ns, L4 42.4 ns and main memory 62.9 ns."
  },
  {
   "id": "L12-046",
@@ -740,7 +1069,13 @@ window.QUESTION_BANK = [
   "answers": [
    "1.2",
    "1.2V"
-  ]
+  ],
+  "stem_en": "The nominal operating voltage of DDR4 SDRAM is ______ V.",
+  "answers_en": [
+   "1.2",
+   "1.2V"
+  ],
+  "explain_en": "The voltage falls generation by generation: 3.3 -> 2.5/2.6 -> 1.8 -> 1.35/1.5 -> 1.2 V; DDR4 has a data rate of 2133-3200 MT/s and 8n prefetch."
  },
  {
   "id": "L12-047",
@@ -757,7 +1092,15 @@ window.QUESTION_BANK = [
    "数据总线单向，地址总线与控制总线双向",
    "控制总线单向，地址总线与数据总线双向"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Which statement about the directions of the three system buses is correct?",
+  "options_en": [
+   "The address bus, the data bus and the control bus are all unidirectional",
+   "The address bus is unidirectional (the CPU outputs addresses), while the data bus and the control bus are bidirectional",
+   "The data bus is unidirectional, while the address bus and the control bus are bidirectional",
+   "The control bus is unidirectional, while the address bus and the data bus are bidirectional"
+  ],
+  "explain_en": "The address bus only carries addresses outwards from the CPU and is unidirectional; the data bus moves data and the control bus carries commands and read/write signals, and both of these are bidirectional."
  },
  {
   "id": "L12-048",
@@ -772,7 +1115,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "The address bus is unidirectional: addresses are output by the CPU and sent to memory or to the various I/O controllers.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "In the figure only the CPU drives the address bus (with an upward arrow), while main memory and the controllers are receivers, so it is unidirectional; only the data and control buses are bidirectional."
  },
  {
   "id": "L12-049",
@@ -788,7 +1137,13 @@ window.QUESTION_BANK = [
    "地址总线",
    "address",
    "address bus"
-  ]
+  ],
+  "stem_en": "When the CPU reads the variable X from RAM, the first step is to put the address of X on the ______ bus.",
+  "answers_en": [
+   "address",
+   "address bus"
+  ],
+  "explain_en": "The order of bus operations is fixed: the address is issued first (address bus), then the read/write control signal (control bus), and finally the data is transferred over the data bus."
  },
  {
   "id": "L12-050",
@@ -803,7 +1158,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Laser printers and scanners can both act as input devices and as output devices.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "In the Venn diagram the laser printer falls only inside the output circle (pure output) and the scanner only inside the input circle (pure input); the seven bidirectional devices include touch screens, USB flash drives and digital cameras."
  },
  {
   "id": "L12-051",
@@ -820,7 +1181,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 2,
   "explain": "RAM 是临时存储、易失（volatile），计算机关闭时内容被重置；ROM 永久、非易失（non-volatile），其典型用途就是存放 BIOS。",
-  "ref": "L1-2 p056"
+  "ref": "L1-2 p056",
+  "stem_en": "Which statement about RAM and ROM is correct?",
+  "options_en": [
+   "RAM keeps its contents after power-off, while ROM loses its contents",
+   "The BIOS is stored in RAM because it has to be read quickly at start-up",
+   "RAM is volatile and its contents are reset when the computer is switched off, whereas ROM is non-volatile and the BIOS is stored in ROM",
+   "Both ROM and RAM are volatile; ROM simply cannot be read"
+  ],
+  "explain_en": "RAM is temporary, volatile storage and its contents are reset when the computer is switched off; ROM is permanent and non-volatile, and its typical use is to hold the BIOS."
  },
  {
   "id": "L12-052",
@@ -837,7 +1206,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "延迟依次为寄存器 0.3 ns、L1 1.1 ns、L2 3.3 ns、L3 12.8 ns、L4 42.4 ns、主存 62.9 ns、SSD 约 1 ms、磁盘约 3 ms；42.4 ns 属 L4，主存是 62.9 ns。",
-  "ref": "L1-2 p062"
+  "ref": "L1-2 p062",
+  "stem_en": "In the quantitative memory-hierarchy table, which level-latency pairing is correct?",
+  "options_en": [
+   "Registers 0.3 ns, L3 cache 12.8 ns",
+   "Registers 3.3 ns, L1 cache 0.3 ns",
+   "Main memory 42.4 ns, SSD about 3 ms",
+   "Disk about 1 ms, SSD about 3 ms"
+  ],
+  "explain_en": "The latencies are registers 0.3 ns, L1 1.1 ns, L2 3.3 ns, L3 12.8 ns, L4 42.4 ns, main memory 62.9 ns, SSD about 1 ms and disk about 3 ms; 42.4 ns belongs to L4 while main memory is 62.9 ns."
  },
  {
   "id": "L12-053",
@@ -854,7 +1231,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "DDR4 为 2133–3200 MT/s、17–21.3 GB/s、1.2 V、预取 8n；因为上升沿和下降沿都传数据，数据率 = 总线时钟 × 2。1066–1600 MT/s 与 8.5–14.9 GB/s 是 DDR3 的数字。",
-  "ref": "L1-2 p058"
+  "ref": "L1-2 p058",
+  "stem_en": "Which statement about DDR4 SDRAM and the meaning of \"Double Data Rate\" is correct?",
+  "options_en": [
+   "DDR4 has a data rate of 2133-3200 MT/s and a transfer rate of 17-21.3 GB/s with prefetch still 8n; DDR transfers data on both the rising and the falling clock edge",
+   "DDR4 has a data rate of 1066-1600 MT/s, a transfer rate of 8.5-14.9 GB/s and 4n prefetch",
+   "DDR4 operates at 1.5 V with a data rate of 2133-3200 MT/s and 16n prefetch",
+   "\"Double\" means the data rate is half the bus clock, that is, 133-200 MHz corresponds to 266-400 MT/s"
+  ],
+  "explain_en": "DDR4 is 2133-3200 MT/s, 17-21.3 GB/s, 1.2 V with 8n prefetch; because data is transferred on both the rising and the falling edge, the data rate is twice the bus clock. The figures 1066-1600 MT/s and 8.5-14.9 GB/s are those of DDR3."
  },
  {
   "id": "L12-054",
@@ -871,7 +1256,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "正幂 Zetta/Yotta/Peta 与负幂 Zepto/Yocto/Femto 名字相似、符号大小写相反；厂商按 10 进制标称容量，操作系统按 2 进制（1 GB = 2^30 字节）换算，故 500 GB 硬盘显示出来会变小。",
-  "ref": "L1-2 p028-p030"
+  "ref": "L1-2 p028-p030",
+  "stem_en": "Which statement about capacity and time prefixes is correct?",
+  "options_en": [
+   "Zetta- (Z) = 10^21 and Zepto- (z) = 10^-21",
+   "Yotta- (Y) = 10^-24 and Yocto- (y) = 10^24",
+   "Peta- (P) = 10^-15 and Femto- (f) = 10^15",
+   "A 500 GB hard disk is shown as larger than 500 GB by an operating system that uses base 2"
+  ],
+  "explain_en": "The positive-power prefixes Zetta/Yotta/Peta and the negative-power ones Zepto/Yocto/Femto have similar names but opposite symbol case; manufacturers rate capacity in base 10 while operating systems convert in base 2 (1 GB = 2^30 bytes), which is why a 500 GB drive appears smaller."
  },
  {
   "id": "L12-055",
@@ -888,7 +1281,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 1,
   "explain": "图注原文为 black lines indicate data flow, red indicate control flow；CPU 内含 Control Unit 与 Processor（其中有 Registers 和 Combinational Logic），Control Unit 接收 Instructions。",
-  "ref": "L1-2 p044"
+  "ref": "L1-2 p044",
+  "stem_en": "In the basic CPU block diagram, which statement about the meaning of the lines and the placement of the components is correct?",
+  "options_en": [
+   "Black lines indicate control flow and red lines indicate data flow",
+   "Black lines indicate data flow and red lines indicate control flow; the Control Unit, the Registers and the Combinational Logic are all inside the CPU",
+   "The registers and the combinational logic sit in main memory, and the Control Unit sits outside the CPU",
+   "Red lines indicate power and black lines indicate the clock"
+  ],
+  "explain_en": "The original caption reads \"black lines indicate data flow, red indicate control flow\"; the CPU contains the Control Unit and a Processor (which holds the Registers and Combinational Logic), and the Control Unit receives Instructions."
  },
  {
   "id": "L12-056",
@@ -905,7 +1306,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "对照表给出 CPU 主频高（3–5 GHz）、核心少（2–64），GPU 主频中等（1–2 GHz）、核心数千；TPU 与 NPU 的主频都记为中等。",
-  "ref": "L1-2 p048"
+  "ref": "L1-2 p048",
+  "stem_en": "According to the comparison table of the four processor types, which clock-frequency/core-count pairing is correct?",
+  "options_en": [
+   "CPU 3-5 GHz with 2-64 cores; GPU 1-2 GHz with thousands of cores",
+   "CPU 1-2 GHz with thousands of cores; GPU 3-5 GHz with 2-64 cores",
+   "CPU 3-5 GHz with thousands of cores; GPU 1-2 GHz with 2-64 cores",
+   "CPU 1-2 GHz with 2-64 cores; GPU 3-5 GHz with thousands of cores"
+  ],
+  "explain_en": "The comparison table gives the CPU a high clock (3-5 GHz) and few cores (2-64), and the GPU a medium clock (1-2 GHz) with thousands of cores; the clocks of the TPU and NPU are both listed as medium."
  },
  {
   "id": "L12-057",
@@ -922,7 +1331,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "p060：速度最快与每 GB 最贵都是 SSD，SSD 的可靠性短板正是可写入次数有限；HDD 有旋转盘片、容易损坏，容量最大（可大于 1 TB），光盘只是又薄又轻。",
-  "ref": "L1-2 p060"
+  "ref": "L1-2 p060",
+  "stem_en": "According to the six evaluation dimensions for secondary storage (durability, reliability, speed, portability, cost, capacity), which statement is entirely correct?",
+  "options_en": [
+   "SSDs are the fastest for reading and writing, but cost the most per GB and have a limited number of write cycles",
+   "HDDs have no moving parts and are therefore more shock-resistant than SSDs",
+   "Optical discs have the largest capacity per device and can exceed 1 TB",
+   "SSDs have the largest capacity per device and are the cheapest per GB"
+  ],
+  "explain_en": "On p060 the SSD is both the fastest and the most expensive per GB, and its reliability weakness is exactly its limited number of write cycles; the HDD has spinning platters and is easily damaged, has the largest capacity (possibly above 1 TB), while optical discs are merely thin and light."
  },
  {
   "id": "L12-058",
@@ -939,7 +1356,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "CPU 的关键词是「大脑」（执行指令、执行计算、协调其他硬件）；关键词为「临时（temporarily）」的是 RAM；负责散热的是 CPU cooler，采集视频的是网络摄像头（webcam），PSU 才是转换电能。",
-  "ref": "L1-2 p042"
+  "ref": "L1-2 p042",
+  "stem_en": "Among the 12 parts of a computer, which part-function keyword pairing is correct?",
+  "options_en": [
+   "PSU (power supply unit) - converts power from the supply into usable power for the components inside the case",
+   "CPU - temporarily stores data and program instructions for fast access by the current active task",
+   "RAM - dissipates the heat generated by the processor, preventing overheating and maintaining performance",
+   "CPU cooler - captures video (sometimes with audio) for video calls and recording"
+  ],
+  "explain_en": "The CPU's keyword is \"brain\" (executes instructions, performs calculations, coordinates other hardware); the part whose keyword is \"temporarily\" is RAM; cooling is the job of the CPU cooler, video capture is the webcam's, and it is the PSU that converts power."
  },
  {
   "id": "L12-059",
@@ -956,7 +1381,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "交集共 7 项：数码相机、U 盘、触摸屏、CD/DVD、摄像头、传真机、调制解调器；扫描仪、光笔、条码阅读器、键盘只是输入，激光/喷墨打印机、绘图仪、扬声器、耳机、屏幕只是输出。",
-  "ref": "L1-2 p054"
+  "ref": "L1-2 p054",
+  "stem_en": "In the input/output Venn diagram, the intersection of the two circles stands for devices that can both input and output. Which group consists entirely of such devices?",
+  "options_en": [
+   "Digital camera, USB flash drive, touch screen, CD/DVD",
+   "Scanner, light pen, barcode reader, keyboard",
+   "Laser printer, inkjet printer, plotter, speaker",
+   "Headphones, screen, joystick, modem"
+  ],
+  "explain_en": "The intersection holds seven items: digital camera, USB flash drive, touch screen, CD/DVD, webcam, fax machine and modem; scanners, light pens, barcode readers and keyboards are input only, while laser/inkjet printers, plotters, speakers, headphones and screens are output only."
  },
  {
   "id": "L12-060",
@@ -973,7 +1406,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "NPU 图中张量处理核心内含 MAC Array，向量处理单元内含 SIMD Unit，专用功能单元含激活函数加速器与池化运算加速器；分支预测与乱序执行是 CPU 独有，SM/共享内存/纹理缓存属 GPU，统一缓冲器与矩阵乘法单元属 TPU。",
-  "ref": "L1-2 p046"
+  "ref": "L1-2 p046",
+  "stem_en": "Which are the three key building blocks inside an NPU that carry out neural-network computation?",
+  "options_en": [
+   "MAC array (multiply-accumulate array), SIMD unit (single instruction multiple data unit), dedicated activation/pooling accelerators",
+   "Branch prediction unit, out-of-order execution unit, L3 cache",
+   "SM (streaming multiprocessor) array, shared memory, texture cache",
+   "Unified buffer, matrix multiplication unit, accumulator"
+  ],
+  "explain_en": "In the NPU diagram the tensor processing core contains the MAC array, the vector processing unit contains the SIMD unit, and the dedicated function units contain the activation-function accelerator and the pooling accelerator; branch prediction and out-of-order execution are unique to CPUs, SM/shared memory/texture cache belong to GPUs, and the unified buffer and matrix multiplication unit belong to TPUs."
  },
  {
   "id": "L12-061",
@@ -990,7 +1431,254 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "p062：寄存器约 1 KB（约 100 b/core，0.3 ns）、L1 共 256 KB（64 KB/core，1.1 ns）、L2 共 1 MB（256 KB/core，3.3 ns）；延迟由小到大是 0.3 → 1.1 → 3.3 ns。",
-  "ref": "L1-2 p062"
+  "ref": "L1-2 p062",
+  "stem_en": "According to the quantitative memory-hierarchy table, which per-core capacity-latency pairing is correct?",
+  "options_en": [
+   "Registers about 100 b/core; L1 64 KB/core with 1.1 ns latency; L2 256 KB/core with 3.3 ns latency",
+   "L1 256 KB/core with 3.3 ns latency; L2 64 KB/core with 1.1 ns latency",
+   "Registers about 1 KB/core with 1.1 ns latency; L1 64 KB/core with 0.3 ns latency",
+   "L2 256 KB/core with 1.1 ns latency; L1 64 KB/core with 3.3 ns latency"
+  ],
+  "explain_en": "On p062 the registers are about 1 KB (roughly 100 b/core, 0.3 ns), L1 totals 256 KB (64 KB/core, 1.1 ns) and L2 totals 1 MB (256 KB/core, 3.3 ns); the latency increases from 0.3 to 1.1 to 3.3 ns."
+ },
+ {
+  "id": "L12-062",
+  "lecture": "L12",
+  "topic": "系统层次结构",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "在计算机系统层次结构（Level 0–6）中，Level 3 这一层的名称是 ____，其内容包括操作系统与库代码（Operating System、Library Code）。",
+  "answers": [
+   "系统软件层",
+   "系统软件",
+   "System Software",
+   "系统软件（System Software）"
+  ],
+  "explain": "p041 的七层表自上而下为：Level 6 User（Executable Program）、Level 5 High Level Lang.（C++、Java）、Level 4 Assembly Lang.（汇编代码）、Level 3 System Software（Operating System、Library Code）、Level 2 Machine Level（ISA）、Level 1 Control Unit（微程序或硬布线）、Level 0 Digital Logic（电路、门电路）。",
+  "ref": "L1-2 p041",
+  "stem_en": "In the computer system level hierarchy (Level 0-6), the layer named Level 3 is ____, and it contains the operating system and library code.",
+  "answers_en": [
+   "System Software",
+   "system software",
+   "the System Software level"
+  ],
+  "explain_en": "The seven-level table on p041, from top to bottom: Level 6 User (executable program), Level 5 High Level Lang. (C++, Java), Level 4 Assembly Lang. (assembly code), Level 3 System Software (operating system, library code), Level 2 Machine Level (ISA), Level 1 Control Unit (microprogrammed or hardwired), Level 0 Digital Logic (circuits, gates)."
+ },
+ {
+  "id": "L12-063",
+  "lecture": "L12",
+  "topic": "RAM/ROM",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "关于「Types of Memory」的存储器分类，下列哪一项正确？",
+  "options": [
+   "Cache Memory 被画在 Secondary（辅存）分支之下",
+   "ROM 分为 Static 与 Dynamic 两类，RAM 下含 MROM、PROM、EPROM 等",
+   "RAM 分为 Static 与 Dynamic 两类，ROM 下含 MROM、PROM、EPROM、EEPROM 与 ROM Flash",
+   "Secondary 分支只包含 Hard Disk 与 Floppy Disk 两类"
+  ],
+  "answer": 2,
+  "explain": "p055 的分类树中，Primary 下的 RAM 分 Static/Dynamic，ROM 分 MROM、PROM、EPROM、EEPROM、ROM Flash；Cache Memory 用独立绿色框单列在 Primary 分支旁；Secondary 下列了软盘、磁带、CD ROM、DVD、硬盘、SSD、U 盘、SD 卡共 8 项。",
+  "ref": "L1-2 p055",
+  "stem_en": "Regarding the \"Types of Memory\" classification, which statement is correct?",
+  "options_en": [
+   "Cache Memory is drawn under the Secondary storage branch",
+   "ROM splits into Static and Dynamic, while RAM includes MROM, PROM, EPROM and so on",
+   "RAM splits into Static and Dynamic, while ROM includes MROM, PROM, EPROM, EEPROM and ROM Flash",
+   "The Secondary branch contains only Hard Disk and Floppy Disk"
+  ],
+  "explain_en": "In the tree on p055, under Primary, RAM splits into Static and Dynamic and ROM into MROM, PROM, EPROM, EEPROM and ROM Flash; Cache Memory is listed in its own green box beside the Primary branch; under Secondary there are eight items: floppy disk, magnetic tapes, CD ROMs, DVDs, hard disk, SSD, pen drives and SD cards."
+ },
+ {
+  "id": "L12-064",
+  "lecture": "L12",
+  "topic": "DDR4",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "关于 DDR SDRAM 各代的预取（prefetch）与工作电压，下列哪项正确？",
+  "options": [
+   "预取逐代翻倍，DDR4 达到 16n；电压逐代升高，DDR4 为 1.5 V",
+   "预取由 SDRAM 的 1n 升到 DDR 的 2n、DDR2 的 4n，DDR3 与 DDR4 均为 8n；电压逐代下降，到 DDR4 为 1.2 V",
+   "DDR3 与 DDR4 的预取都是 4n，工作电压都是 1.8 V",
+   "预取只在 DDR 一代为 2n，其后各代都退回 1n，靠提高电压来提速"
+  ],
+  "answer": 1,
+  "explain": "p058：预取 SDRAM 1n → DDR 2n → DDR2 4n → DDR3 8n → DDR4 仍为 8n（预取停在 8n）；电压 3.3 V → 2.5/2.6 V → 1.8 V → 1.35/1.5 V → 1.2 V，逐代降低以省电、降发热。",
+  "ref": "L1-2 p058",
+  "stem_en": "Which statement about the prefetch and operating voltage of successive DDR SDRAM generations is correct?",
+  "options_en": [
+   "Prefetch doubles every generation and reaches 16n in DDR4; the voltage rises generation by generation up to 1.5 V in DDR4",
+   "Prefetch rises from 1n in SDRAM to 2n in DDR and 4n in DDR2, and is 8n for both DDR3 and DDR4; the voltage falls generation by generation down to 1.2 V in DDR4",
+   "DDR3 and DDR4 both use 4n prefetch and both operate at 1.8 V",
+   "Only DDR used 2n prefetch; later generations went back to 1n and gained speed by raising the voltage"
+  ],
+  "explain_en": "p058: prefetch goes SDRAM 1n, DDR 2n, DDR2 4n, DDR3 8n, and DDR4 is still 8n (prefetch stops at 8n); the voltage goes 3.3 V, 2.5/2.6 V, 1.8 V, 1.35/1.5 V and finally 1.2 V, dropping each generation to save power and reduce heat."
+ },
+ {
+  "id": "L12-065",
+  "lecture": "L12",
+  "topic": "DDR4",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "关于 DDR 系列「内部频率（internal rate）」与「总线时钟（bus clock）」的关系，下列哪项正确？",
+  "options": [
+   "DDR4 的总线时钟与内部频率相同，均为 2133–3200 MHz",
+   "从 DDR 起内部频率逐代翻倍，DDR4 的内部频率已达 1066–1600 MHz",
+   "总线时钟各代保持不变，只有内部频率逐代提高",
+   "SDRAM 的内部频率是 100–166 MHz；从 DDR 起各代内部频率都保持 133–200 MHz，靠总线时钟逐代翻倍到 DDR4 的 1066–1600 MHz 来提速"
+  ],
+  "answer": 3,
+  "explain": "p058 的规律 2：SDRAM 内部频率为 100–166 MHz，DDR 起各代内部频率都是 133–200 MHz；总线时钟依次为 100–166、133–200、266–400、533–800、1066–1600 MHz；2133–3200 是 DDR4 的数据率（MT/s），不是频率。",
+  "ref": "L1-2 p058",
+  "stem_en": "Which statement about the relationship between the internal rate and the bus clock in the DDR family is correct?",
+  "options_en": [
+   "DDR4 has the same bus clock and internal rate, both 2133-3200 MHz",
+   "From DDR onwards the internal rate doubles every generation, and DDR4 already has an internal rate of 1066-1600 MHz",
+   "The bus clock stays the same in every generation and only the internal rate rises",
+   "SDRAM has an internal rate of 100-166 MHz; from DDR onwards every generation keeps an internal rate of 133-200 MHz and gains speed by doubling the bus clock, reaching 1066-1600 MHz in DDR4"
+  ],
+  "explain_en": "Rule 2 on p058: SDRAM has an internal rate of 100-166 MHz and from DDR onwards every generation keeps 133-200 MHz; the bus clock runs 100-166, 133-200, 266-400, 533-800 and finally 1066-1600 MHz; 2133-3200 is the DDR4 data rate in MT/s, not a frequency."
+ },
+ {
+  "id": "L12-066",
+  "lecture": "L12",
+  "topic": "容量前缀",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "按课件的容量前缀表，Peta-（P）与 Exa-（E）分别对应哪一组十进制幂与二进制幂？",
+  "options": [
+   "Peta = 10^18 与 2^50；Exa = 10^21 与 2^60",
+   "Peta = 10^12 与 2^40；Exa = 10^15 与 2^50",
+   "Peta = 10^15 与 2^50；Exa = 10^18 与 2^60",
+   "Peta = 10^15 与 2^60；Exa = 10^18 与 2^50"
+  ],
+  "answer": 2,
+  "explain": "p028 逐个给出两种幂：K 10^3/2^10、M 10^6/2^20、G 10^9/2^30、T 10^12/2^40、P 10^15/2^50、E 10^18/2^60、Z 10^21/2^70、Y 10^24/2^80；十进制指数与二进制指数都成对递增，2 的指数每次加 10。",
+  "ref": "L1-2 p028",
+  "stem_en": "According to the capacity-prefix table in the slides, which pair of decimal and binary powers corresponds to Peta- (P) and Exa- (E)?",
+  "options_en": [
+   "Peta = 10^18 and 2^50; Exa = 10^21 and 2^60",
+   "Peta = 10^12 and 2^40; Exa = 10^15 and 2^50",
+   "Peta = 10^15 and 2^50; Exa = 10^18 and 2^60",
+   "Peta = 10^15 and 2^60; Exa = 10^18 and 2^50"
+  ],
+  "explain_en": "p028 gives both powers for each prefix: K 10^3/2^10, M 10^6/2^20, G 10^9/2^30, T 10^12/2^40, P 10^15/2^50, E 10^18/2^60, Z 10^21/2^70, Y 10^24/2^80; the decimal and binary exponents rise in step, with the power of two adding 10 each time."
+ },
+ {
+  "id": "L12-067",
+  "lecture": "L12",
+  "topic": "容量前缀",
+  "type": "tf",
+  "difficulty": 2,
+  "stem": "按课件的小量级前缀表，Pico-（p）= 10^-12、Femto-（f）= 10^-15、Atto-（a）= 10^-18、Yocto-（y）= 10^-24。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": 0,
+  "explain": "p030 的负幂前缀依次为 Milli 10^-3、Micro 10^-6、Nano 10^-9、Pico 10^-12、Femto 10^-15、Atto 10^-18、Zepto 10^-21、Yocto 10^-24，每级都相差三个数量级，与正幂前缀（K/M/G/T…）一一对应。",
+  "ref": "L1-2 p030",
+  "stem_en": "According to the small-magnitude prefix table in the slides, Pico- (p) = 10^-12, Femto- (f) = 10^-15, Atto- (a) = 10^-18 and Yocto- (y) = 10^-24.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "The negative-power prefixes on p030 are Milli 10^-3, Micro 10^-6, Nano 10^-9, Pico 10^-12, Femto 10^-15, Atto 10^-18, Zepto 10^-21 and Yocto 10^-24; each step covers three orders of magnitude and matches the positive prefixes K/M/G/T one for one."
+ },
+ {
+  "id": "L12-068",
+  "lecture": "L12",
+  "topic": "CPU 框图",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "课件在第一颗商用 CPU（the 1st commercial CPU）的批注中给出的设计者是谁？",
+  "options": [
+   "Gordon Moore（戈登·摩尔）",
+   "Federico Faggin（费德里科·法金）",
+   "Ray Tomlinson（雷·汤姆林森）",
+   "Charles Babbage（查尔斯·巴贝奇）"
+  ],
+  "answer": 1,
+  "explain": "p044 的图注写「The 1st commercial CPU — Designer Federico Faggin」；Gordon Moore 与摩尔定律相关，Ray Tomlinson 于 1971 年发明 Email，Charles Babbage 于 1833 年设计分析机。",
+  "ref": "L1-2 p044",
+  "stem_en": "Who did the slides credit as the designer of the first commercial CPU?",
+  "options_en": [
+   "Gordon Moore",
+   "Federico Faggin",
+   "Ray Tomlinson",
+   "Charles Babbage"
+  ],
+  "explain_en": "The caption on p044 reads \"The 1st commercial CPU - Designer Federico Faggin\"; Gordon Moore is linked to Moore's Law, Ray Tomlinson invented email in 1971, and Charles Babbage designed the Analytical Engine in 1833."
+ },
+ {
+  "id": "L12-069",
+  "lecture": "L12",
+  "topic": "CPU 框图",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "在晶体管数量的演进时间轴上，1971 年推出的 4 位 CPU 4004 约有 ____ 个晶体管。",
+  "answers": [
+   "2300",
+   "2.3k",
+   "2,300",
+   "2300 个",
+   "2.3 千"
+  ],
+  "explain": "p044：4004（4 位，1971）2.3k → 8080（8 位，1974）6k → Zilog Z80（1976）8.5k → 80186/80188（1978）55k → 80286（1982）134k → 80386（1985）275k → 80486（1989）1,180,235 → Pentium（1993）310 万 → Pentium II（1997）750 万。",
+  "ref": "L1-2 p044",
+  "stem_en": "On the transistor-count timeline, the 4-bit CPU 4004 introduced in 1971 had about ____ transistors.",
+  "answers_en": [
+   "2.3k",
+   "2300",
+   "2,300"
+  ],
+  "explain_en": "p044: 4004 (4-bit, 1971) 2.3k, 8080 (8-bit, 1974) 6k, Zilog Z80 (1976) 8.5k, 80186/80188 (1978) 55k, 80286 (1982) 134k, 80386 (1985) 275k, 80486 (1989) 1,180,235, Pentium (1993) 3.1 million, Pentium II (1997) 7.5 million."
+ },
+ {
+  "id": "L12-070",
+  "lecture": "L12",
+  "topic": "处理器主频",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "按四类处理器对照表，TPU 与 NPU 在「主频（Clock Speed）」与「核心数（Cores）」两行上是怎样记的？",
+  "options": [
+   "TPU 核心数为 2–64，NPU 核心数为数千",
+   "两者的主频都记为高（3–5 GHz），核心数都记为数千（Thousands）",
+   "TPU 主频为高（3–5 GHz），NPU 主频为低（1–2 GHz）",
+   "两者的主频都记为中等（Moderate），核心数都记为 AI 优化电路（AI-optimized circuits）"
+  ],
+  "answer": 3,
+  "explain": "p048 对照表：主频一行 CPU 高（3–5 GHz）、GPU 中等（1–2 GHz）、TPU 与 NPU 均为中等（Moderate）；核心数一行 CPU 少（2–64）、GPU 数千、TPU 与 NPU 都写作 AI 优化电路。",
+  "ref": "L1-2 p048",
+  "stem_en": "According to the comparison table of the four processor types, how are the clock speed and the core count of the TPU and the NPU recorded?",
+  "options_en": [
+   "The TPU has 2-64 cores and the NPU has thousands of cores",
+   "Both have a high clock speed (3-5 GHz) and thousands of cores",
+   "The TPU has a high clock (3-5 GHz) and the NPU has a low clock (1-2 GHz)",
+   "Both have a moderate clock speed, and both list AI-optimized circuits instead of a core count"
+  ],
+  "explain_en": "Table on p048: in the clock-speed row the CPU is high (3-5 GHz), the GPU moderate (1-2 GHz), and both the TPU and the NPU are moderate; in the cores row the CPU is few (2-64), the GPU thousands, and both the TPU and the NPU are given as AI-optimized circuits."
+ },
+ {
+  "id": "L12-071",
+  "lecture": "L12",
+  "topic": "处理器主频",
+  "type": "tf",
+  "difficulty": 3,
+  "stem": "按四类处理器对照表，NPU 的灵活性记为 Low、TPU 记为 Limited（基于 TensorFlow），而 NPU 的能效记为 Very high、TPU 记为 High。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": 0,
+  "explain": "p048：灵活性一行 CPU Very high、GPU High、TPU Limited (TensorFlow-based)、NPU Low；能效一行 CPU Low、GPU Moderate、TPU High、NPU Very high；并行度则是 TPU Very high 而 NPU Moderate。",
+  "ref": "L1-2 p048",
+  "stem_en": "According to the comparison table of the four processor types, the NPU's flexibility is recorded as Low and the TPU's as Limited (TensorFlow-based), while the NPU's power efficiency is Very high and the TPU's is High.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "p048: in the flexibility row the CPU is Very high, the GPU High, the TPU Limited (TensorFlow-based) and the NPU Low; in the power-efficiency row the CPU is Low, the GPU Moderate, the TPU High and the NPU Very high; in parallelism the TPU is Very high while the NPU is Moderate."
  },
  {
   "id": "L3-001",
@@ -1007,7 +1695,15 @@ window.QUESTION_BANK = [
    "内核层的设备驱动程序",
    "硬件层的设备控制器"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "In the three-layer structure of I/O, to which layer does the stdio library provided by C/C++ belong?",
+  "options_en": [
+   "The device-independent I/O module at the kernel layer",
+   "User-level libraries (User Level Libraries)",
+   "The device driver at the kernel layer",
+   "The device controller at the hardware layer"
+  ],
+  "explain_en": "p003 divides I/O into three layers: user-level libraries, kernel-level modules, and hardware. stdio is a simple I/O interface that a language provides to user programs, so it belongs to the user layer. Device drivers and the device-independent I/O module are both at the kernel layer, and the device controller belongs to the hardware layer."
  },
  {
   "id": "L3-002",
@@ -1024,7 +1720,15 @@ window.QUESTION_BANK = [
    "用户层 I/O 库 → 设备无关 I/O 模块 → 设备驱动 → 设备控制器",
    "设备驱动 → 用户层 I/O 库 → 设备控制器 → 设备无关 I/O 模块"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "Which of the following orders of the I/O layers, from top to bottom (highest to lowest), is correct?",
+  "options_en": [
+   "User-level I/O libraries → device driver → device-independent I/O module → device controller",
+   "Device controller → device driver → device-independent I/O module → user-level I/O libraries",
+   "User-level I/O libraries → device-independent I/O module → device driver → device controller",
+   "Device driver → user-level I/O libraries → device controller → device-independent I/O module"
+  ],
+  "explain_en": "The layer diagram on p003, from top to bottom, is User I/O Libraries, Device Independent I/O, Device Driver, Device Controller, and only at the very bottom does it connect to a specific device. The driver (software) meets the controller (hardware), and the device-independent module sits above the driver."
  },
  {
   "id": "L3-003",
@@ -1041,7 +1745,15 @@ window.QUESTION_BANK = [
    "同步并控制外围设备、CPU 与存储器之间的数据传输",
    "提高 CPU 时钟频率以匹配设备速度"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "Which of the following is NOT a responsibility of an interface?",
+  "options_en": [
+   "Decode device address",
+   "Decode control signals",
+   "Synchronize and control data transfer between peripheral devices, the CPU, and memory",
+   "Raise the CPU clock frequency to match device speed"
+  ],
+  "explain_en": "p006 lists the four responsibilities of an interface: decoding the device address, decoding control signals, sending signals to the peripheral controller, and synchronizing and controlling data transfer between peripherals and the CPU/memory. An interface performs speed matching, buffering, and format conversion; it does not change the CPU clock frequency."
  },
  {
   "id": "L3-004",
@@ -1058,7 +1770,15 @@ window.QUESTION_BANK = [
    "I/O 设备的价格各不相同",
    "I/O 设备的存储容量各不相同"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "What is the fundamental technical reason a computer needs I/O interfaces and controllers?",
+  "options_en": [
+   "I/O devices have different speeds",
+   "I/O devices come from different brands",
+   "I/O devices have different prices",
+   "I/O devices have different storage capacities"
+  ],
+  "explain_en": "p010 and p011 point out that all peripherals have different speeds, and letting the CPU sit idle waiting for device input wastes time, so a device controller plus intelligent I/O control techniques are used to decouple them. Brand and price are not technical reasons."
  },
  {
   "id": "L3-005",
@@ -1075,7 +1795,15 @@ window.QUESTION_BANK = [
    "三条总线都只能是单向的",
    "数据总线单向，地址总线与控制总线双向"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Regarding the signal directions of the three buses that make up the system bus, which statement is correct?",
+  "options_en": [
+   "The address bus is bidirectional, the data bus is unidirectional, and the control bus is unidirectional",
+   "The address bus is unidirectional (the CPU indicates the location), and the data bus and control bus are bidirectional",
+   "All three buses can only be unidirectional",
+   "The data bus is unidirectional, and the address bus and control bus are bidirectional"
+  ],
+  "explain_en": "In the bus diagram of p005, each component connects to the address bus with an upward single arrow, and connects to the data bus and the control bus with bidirectional arrows. The address bus locates, the data bus carries data, and the control bus issues commands and controls the data flow."
  },
  {
   "id": "L3-006",
@@ -1092,7 +1820,15 @@ window.QUESTION_BANK = [
    "10 倍（480 Mbps → 4800 Mbps）",
    "100 倍（480 Mbps → 48 Gbps）"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "The nominal rate of USB 3.0 is about how many times that of USB 2.0?",
+  "options_en": [
+   "2 times (480 Mbps → 960 Mbps)",
+   "20 times (480 Mbps → 9.6 Gbps)",
+   "10 times (480 Mbps → 4800 Mbps)",
+   "100 times (480 Mbps → 48 Gbps)"
+  ],
+  "explain_en": "p008 and p013: USB 2.0 is 480 Mbps and USB 3.0 is 4800 Mbps (that is, 4.8 Gbps), exactly 10 times. In communication rates, K/M/G are converted in powers of 1000."
  },
  {
   "id": "L3-007",
@@ -1109,7 +1845,15 @@ window.QUESTION_BANK = [
    "FireWire 400 Mbps",
    "Telephone modem（电话调制解调器）56 Kbps"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "According to the port speed table on p008, which of the following interfaces has the lowest rate?",
+  "options_en": [
+   "Serial port, 115 Kbps",
+   "Parallel port, 500 Kbps",
+   "FireWire, 400 Mbps",
+   "Telephone modem, 56 Kbps"
+  ],
+  "explain_en": "On p008 the modem is 56 Kbps, lower than the serial port's 115 Kbps and the parallel port's 500 Kbps; FireWire at 400 Mbps is more than three orders of magnitude higher than these."
  },
  {
   "id": "L3-008",
@@ -1126,7 +1870,15 @@ window.QUESTION_BANK = [
    "USB-IF；RJ-45 接口",
    "IEEE 1394；25 针 D 型接口"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "What are the standard number and the signature connector shape of the FireWire port?",
+  "options_en": [
+   "IEEE 1394; a five-sided/hexagonal connector",
+   "IEEE 1394; a 9-pin D-type connector",
+   "USB-IF; an RJ-45 connector",
+   "IEEE 1394; a 25-pin D-type connector"
+  ],
+  "explain_en": "p015 notes that FireWire is also called 1394 (IEEE 1394), with up to 400/800 Mbps and 3.2 Gbps then under development, and specifically reminds you to recognize the five-sided hexagonal connector. The 9-pin D-type is the serial port and the 25-pin D-type is the parallel port; RJ-45 is the Ethernet connector."
  },
  {
   "id": "L3-009",
@@ -1143,7 +1895,15 @@ window.QUESTION_BANK = [
    "串口 9 针 D 型、500 Kbps；并口 25 针 D 型、115 Kbps",
    "串口与并口都是 9 针 D 型，且速率相同"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Regarding the legacy serial and parallel ports, which correspondence is entirely correct?",
+  "options_en": [
+   "Serial port: 25-pin D-type, 500 Kbps; parallel port: 9-pin D-type, 115 Kbps",
+   "Serial port: 9-pin D-type, 115 Kbps; parallel port: 25-pin D-type, 500 Kbps",
+   "Serial port: 9-pin D-type, 500 Kbps; parallel port: 25-pin D-type, 115 Kbps",
+   "Both the serial and the parallel port are 9-pin D-type and have the same rate"
+  ],
+  "explain_en": "p012 shows the serial port as a 9-pin D-sub and the parallel port as a 25-pin DB-25; p008 gives Serial 115 Kbps and Parallel 500 Kbps, and both are obsolete legacy ports. A serial port transfers bit by bit, while a parallel port transfers several bits at the same time."
  },
  {
   "id": "L3-010",
@@ -1160,7 +1920,15 @@ window.QUESTION_BANK = [
    "支持 10 M、100 M、1 G、10 G 四档速率，可向下兼容",
    "速率单位是 MB/s，即每秒 10 到 10000 兆字节"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "A network card's specification reads Ethernet 10/100/1000/10000 Mbps. What does this mean?",
+  "options_en": [
+   "The maximum rate is only 10 Mbps, and the other numbers indicate the number of ports",
+   "The card has 4 RJ-45 ports",
+   "It supports four rates of 10 M, 100 M, 1 G, and 10 G, and is backward compatible",
+   "The unit is MB/s, that is, 10 to 10000 megabytes per second"
+  ],
+  "explain_en": "p014: the newest Ethernet rate is 10,000 Mbps, and writing it as 10/100/1000/10000 Mbps in a specification table means four auto-negotiated rates. The unit is bit/s rather than Byte/s, and it has nothing to do with the number of ports."
  },
  {
   "id": "L3-011",
@@ -1177,7 +1945,15 @@ window.QUESTION_BANK = [
    "三者都只能传视频，音频必须另接",
    "HDMI 同时传输音频与视频，是连接电视与家庭影院设备的最新方式"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "Regarding the three video interfaces VGA, DVI, and HDMI, which statement is correct?",
+  "options_en": [
+   "DVI carries both audio and video, whereas HDMI carries only video",
+   "VGA is a purely digital interface, used for the newest 4K televisions",
+   "All three carry only video, so audio must be connected separately",
+   "HDMI carries both audio and video and is the newest way to connect televisions and home theater equipment"
+  ],
+  "explain_en": "p016: HDMI is the newest audio-video integrated approach; DVI carries only video, not audio; VGA is an analog interface used with CRTs and older LCDs. From newest to oldest the order is HDMI → DVI → VGA."
  },
  {
   "id": "L3-012",
@@ -1194,7 +1970,15 @@ window.QUESTION_BANK = [
    "INT 指令，通过中断向量表跳转",
    "DMA 请求信号，由控制器代为访问"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Which kind of instructions does Port-Mapped I/O use to access device registers?",
+  "options_en": [
+   "Dedicated IN / OUT instructions, together with a separate I/O address space",
+   "Ordinary LOAD / STORE instructions, sharing the address space with memory",
+   "INT instructions, jumping through the interrupt vector table",
+   "DMA request signals, with the controller accessing them on the CPU's behalf"
+  ],
+  "explain_en": "p017: port-mapped I/O originates from the practice of Intel processors; I/O has its own independent address space and requires extra IN and OUT control signals, with x86 as the typical implementation. LOAD/STORE is how memory-mapped I/O works."
  },
  {
   "id": "L3-013",
@@ -1211,7 +1995,15 @@ window.QUESTION_BANK = [
    "它不占用任何地址空间，因此绝不影响可用内存容量",
    "它的典型实现是 x86 架构的原始做法"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Regarding Memory-Mapped I/O, which statement is correct?",
+  "options_en": [
+   "Device registers sit in a separate I/O address space and require extra IN/OUT control signals",
+   "Device registers sit in the memory address space and are accessed with ordinary LOAD/STORE, which may reduce the available RAM",
+   "It occupies no address space at all, so it never affects the available memory capacity",
+   "Its typical implementation is the original approach of the x86 architecture"
+  ],
+  "explain_en": "The comparison table on p017: memory mapping places device registers in the memory space and accesses them with standard LOAD/STORE, at the cost of possibly reducing the available RAM, with 8051, ARM, and RISC-V as typical platforms; a separate I/O space plus IN/OUT is port mapping instead."
  },
  {
   "id": "L3-014",
@@ -1228,7 +2020,15 @@ window.QUESTION_BANK = [
    "端口映射 I/O（I/O-mapped I/O）",
    "中断向量映射"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "The I/O Registers reside in a separate I/O address space outside Program Memory and Data Memory. Which addressing model does this belong to?",
+  "options_en": [
+   "Memory-mapped I/O",
+   "DMA-mapped I/O",
+   "Port-mapped I/O (I/O-mapped I/O)",
+   "Interrupt vector mapping"
+  ],
+  "explain_en": "p018: I/O registers inside the same memory address space box as program and data storage means memory mapping; I/O registers occupying a separate address space box means I/O (port) mapping. The peripherals are exactly the same on both sides, and the only difference is how the address space is organized."
  },
  {
   "id": "L3-015",
@@ -1245,7 +2045,15 @@ window.QUESTION_BANK = [
    "程序控制（轮询）> DMA > 中断驱动",
    "程序控制（轮询）> 中断驱动 > DMA"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "Which ordering of the three I/O control techniques by CPU involvement, from highest to lowest, is correct?",
+  "options_en": [
+   "DMA > interrupt-driven > programmed control (polling)",
+   "Interrupt-driven > programmed control (polling) > DMA",
+   "Programmed control (polling) > DMA > interrupt-driven",
+   "Programmed control (polling) > interrupt-driven > DMA"
+  ],
+  "explain_en": "p019 and p030: CPU involvement is Programmed (extremely high) > Interrupt (medium) > DMA (extremely low), and the ordering by speed and by hardware complexity is exactly the reverse. p021 also labels HIGH / MODERATE / MINIMAL CPU usage."
  },
  {
   "id": "L3-016",
@@ -1262,7 +2070,15 @@ window.QUESTION_BANK = [
    "三者均为低延迟",
    "程序控制高、中断驱动中、DMA 低"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "According to the comparison table on p030, what are the latencies of the three I/O control techniques?",
+  "options_en": [
+   "Programmed control: low; interrupt-driven: medium; DMA: low",
+   "Programmed control: medium; interrupt-driven: low; DMA: high",
+   "All three are low latency",
+   "Programmed control: high; interrupt-driven: medium; DMA: low"
+  ],
+  "explain_en": "The latency row of p030 is the easiest one to misremember: both Programmed and DMA are Low latency, and only Interrupt-Driven is Medium latency, because it incurs an extra interrupt overhead."
  },
  {
   "id": "L3-017",
@@ -1279,7 +2095,15 @@ window.QUESTION_BANK = [
    "DMA",
    "三者都需要 DMA 控制器，复杂度相同"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Among the three I/O control techniques, which one has zero hardware complexity?",
+  "options_en": [
+   "Interrupt-driven I/O",
+   "Programmed I/O (polling)",
+   "DMA",
+   "All three need a DMA controller, so their complexity is the same"
+  ],
+  "explain_en": "p030: programmed I/O has zero hardware complexity, interrupt-driven is low, and DMA is high (it needs a DMA controller). Polling is the easiest to implement."
  },
  {
   "id": "L3-018",
@@ -1296,7 +2120,15 @@ window.QUESTION_BANK = [
    "状态寄存器（status register）",
    "DMA 地址计数器"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "In programmed I/O (polling), which register of the device does the CPU repeatedly read to decide whether data can be transferred?",
+  "options_en": [
+   "The data register",
+   "The interrupt vector table (IVT)",
+   "The status register",
+   "The DMA address counter"
+  ],
+  "explain_en": "p022: polling has the CPU keep reading the device's status register, going around the loop while it is not ready and transferring data only once it is ready, so CPU cycles are wasted during the wait."
  },
  {
   "id": "L3-019",
@@ -1313,7 +2145,15 @@ window.QUESTION_BANK = [
    "轮询—状态指示灯；中断驱动—硬盘数据传输；DMA—键盘按键",
    "轮询—状态指示灯；中断驱动—键盘按键；DMA—硬盘数据传输"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "Which correspondence between an I/O control technique and its typical application is correct?",
+  "options_en": [
+   "Polling—hard disk data transfer; interrupt-driven—keyboard keys; DMA—status indicator lights",
+   "Polling—keyboard keys; interrupt-driven—hard disk data transfer; DMA—status indicator lights",
+   "Polling—status indicator lights; interrupt-driven—hard disk data transfer; DMA—keyboard keys",
+   "Polling—status indicator lights; interrupt-driven—keyboard keys; DMA—hard disk data transfer"
+  ],
+  "explain_en": "p030 gives three example rows: Programmed I/O for status indicator lights, Interrupt-Driven for keys (interactive input devices such as keyboards and mice), and DMA for high-bandwidth devices such as hard disk data transfer."
  },
  {
   "id": "L3-020",
@@ -1330,7 +2170,15 @@ window.QUESTION_BANK = [
    "立刻把数据写入内存",
    "配置 DMA 控制器的传输参数"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "In interrupt-driven I/O, what must the CPU do immediately after receiving the interrupt raised by the device?",
+  "options_en": [
+   "Suspend the current task and save the context",
+   "Immediately reset the device controller",
+   "Immediately write the data into memory",
+   "Configure the transfer parameters of the DMA controller"
+  ],
+  "explain_en": "The six steps of p025 are: the CPU sends an I/O command to the device controller → the CPU goes on with other tasks → the device controller raises an interrupt → the CPU saves the context → the ISR runs → the context is restored and the original task continues. Writing to memory is an action inside the ISR, performed after the context is saved."
  },
  {
   "id": "L3-021",
@@ -1347,7 +2195,15 @@ window.QUESTION_BANK = [
    "向 DMA 控制器请求总线控制权，再交还总线",
    "轮询状态寄存器，直到数据就绪"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "According to the flowchart on p021, what are the two things to be done inside the interrupt service routine (ISR)?",
+  "options_en": [
+   "Save the context and restore the context",
+   "Read/write data and clear the interrupt",
+   "Request bus control from the DMA controller and then return the bus",
+   "Poll the status register until the data is ready"
+  ],
+  "explain_en": "In the interrupt column of p021: the UART raises an interrupt → the ISR handles it (READ/WRITE DATA, CLEAR INTERRUPT) → RETURN FROM ISR. Saving and restoring the context happen on entry to and exit from the ISR, not as business actions inside it."
  },
  {
   "id": "L3-022",
@@ -1364,7 +2220,15 @@ window.QUESTION_BANK = [
    "查出该中断对应处理程序的入口，并判断该先响应哪个中断",
    "检测设备当前是否处于就绪状态"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "In the six steps of interrupt handling, what is the direct purpose of the CPU reading the interrupt vector table (IVT)?",
+  "options_en": [
+   "To write the current work progress to disk for saving",
+   "To hand control of the system bus over to the DMA controller",
+   "To look up the entry point of the handler for that interrupt and decide which interrupt should be serviced first",
+   "To check whether the device is currently in the ready state"
+  ],
+  "explain_en": "The six steps of p032: interrupt request → finish the current work → save the context → read the IVT for arbitration → run all ISRs → restore the context and continue. The job of the IVT is exactly to find the interrupt handler entry point and decide which interrupt to service first."
  },
  {
   "id": "L3-023",
@@ -1379,7 +2243,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "A software interrupt is an asynchronous event, whereas a hardware interrupt is a synchronous event.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "The comparison table on p036 states exactly the opposite: a hardware interrupt is an asynchronous event and a software interrupt is a synchronous event."
  },
  {
   "id": "L3-024",
@@ -1394,7 +2264,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "A higher-priority interrupt can jump the queue, but priority only affects which ISR runs first.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "The two rules of p038: a higher-priority interrupt can jump the queue; priority only affects which ISR runs first and changes nothing else."
  },
  {
   "id": "L3-025",
@@ -1409,7 +2285,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "In the interrupt handling flow, the processor identifies the interrupt first and then saves the context.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "The order in the flowchart on p033 is: an interrupt occurs → save the context → identify the interrupt → execute the interrupt handler/ISR → restore the context → resume normal execution. Identifying the interrupt comes after saving the context."
  },
  {
   "id": "L3-026",
@@ -1424,7 +2306,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "With nested interrupts, after the high-priority ISR finishes executing, the CPU returns directly to the main program and continues.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "Step 6 of p039 is to return to ISR_low rather than to the main program; the full sequence is main → ISR_low → ISR_high → ISR_low → main, following last-in-first-out. This is the step most often gotten wrong in nested interrupts."
  },
  {
   "id": "L3-027",
@@ -1439,7 +2327,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "In the interrupt priority table, the non-maskable interrupt (NMI, such as a hardware failure) has the highest priority, and hardware reset (power button, reset button) is second only to the NMI.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "The table on p038, from highest to lowest priority, is: NMI > hardware reset > timer > external hardware > I/O devices > disk/storage > network, while software interrupts are listed separately as user-definable."
  },
  {
   "id": "L3-028",
@@ -1454,7 +2348,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "During a DMA transfer every byte must be moved by the CPU, which is why its CPU involvement is the lowest.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "p027 and p028: DMA lets the controller take over the data bus, so data travels directly between the device and RAM without passing through CPU registers; the CPU only configures the parameters at the start and receives a completion interrupt at the end."
  },
  {
   "id": "L3-029",
@@ -1469,7 +2369,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "A page fault exception is a typical example of a hardware interrupt.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "p034 lists the page fault exception as an example of a software interrupt (the same class as system calls); examples of hardware interrupts are clicking a mouse, a network card receiving data, and a disk completing a read/write."
  },
  {
   "id": "L3-030",
@@ -1486,7 +2392,14 @@ window.QUESTION_BANK = [
    "IVT",
    "interrupt vector table",
    "中断向量表(IVT)"
-  ]
+  ],
+  "stem_en": "In the six steps of interrupt handling, the CPU reads the ____ (abbreviated IVT) to decide which interrupt should be serviced first and to find the handler entry point.",
+  "answers_en": [
+   "interrupt vector table",
+   "IVT",
+   "the interrupt vector table"
+  ],
+  "explain_en": "Step 4 of p032: the CPU reads the interrupt vector table to decide which interrupt to service first, that is, to look up the entry address of the corresponding handler."
  },
  {
   "id": "L3-031",
@@ -1501,7 +2414,14 @@ window.QUESTION_BANK = [
    "后进先出",
    "LIFO",
    "后进先出（LIFO）"
-  ]
+  ],
+  "stem_en": "The return order of nested interrupts follows the ____ principle, that is, main → ISR_low → ISR_high → ISR_low → main.",
+  "answers_en": [
+   "LIFO",
+   "last in, first out",
+   "last-in-first-out"
+  ],
+  "explain_en": "p039: the high-priority ISR returns first to the ISR_low it interrupted, and only at the very end back to the main program; in the timing diagram of p040 the same ISR1 is split into two segments by ISR2, which is exactly last-in-first-out."
  },
  {
   "id": "L3-032",
@@ -1516,7 +2436,13 @@ window.QUESTION_BANK = [
    "异常",
    "异常（Exception）",
    "Exception"
-  ]
+  ],
+  "stem_en": "Software interrupts fall into two classes: Normal Interrupts and ____ (Exception).",
+  "answers_en": [
+   "Exception",
+   "exceptions"
+  ],
+  "explain_en": "p036: software interrupts are divided into normal interrupts and exceptions; in parallel with this, hardware interrupts are divided into maskable interrupts and non-maskable interrupts."
  },
  {
   "id": "L3-033",
@@ -1531,7 +2457,13 @@ window.QUESTION_BANK = [
    "4800",
    "4800M",
    "4800 M"
-  ]
+  ],
+  "stem_en": "The nominal rate of USB 3.0 is ____ Mbps, that is, 4.8 Gbps.",
+  "answers_en": [
+   "4800",
+   "4800 Mbps"
+  ],
+  "explain_en": "p013: USB 2.0 is 480 Mbps and USB 3.0 is 4800 Mbps (= 4.8 Gbps); the unit is bit/s, and K/M/G follow powers of 1000."
  },
  {
   "id": "L3-034",
@@ -1546,7 +2478,13 @@ window.QUESTION_BANK = [
    "控制总线",
    "Control Bus",
    "control bus"
-  ]
+  ],
+  "stem_en": "The system bus consists of three buses: the address bus, the data bus, and the ____.",
+  "answers_en": [
+   "control bus",
+   "Control Bus"
+  ],
+  "explain_en": "p005: the system bus is divided into the address bus (locating), the data bus (carrying data), and the control bus (issuing commands and controlling the data flow); the three buses connect the processor, main memory, I/O controllers, graphics controllers, and disk controllers together."
  },
  {
   "id": "L3-035",
@@ -1560,7 +2498,13 @@ window.QUESTION_BANK = [
   "answers": [
    "0",
    "零"
-  ]
+  ],
+  "stem_en": "During a DMA transfer a counter C records the number of remaining bytes while the memory address is incremented; DMA interrupts the CPU to signal completion only when C = ____.",
+  "answers_en": [
+   "0",
+   "zero"
+  ],
+  "explain_en": "p029: the DMA controller sends bytes one by one to buffer X while incrementing the address and decrementing the counter C, and only when C = 0 does it notify the CPU that the transfer is complete."
  },
  {
   "id": "L3-036",
@@ -1577,7 +2521,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "分层图中每一列都是 device driver → device controller → device 一一对应；PCI bus 一列同样有自己的驱动、控制器与设备（PCI bus 本身也是被管理的对象）。",
-  "ref": "L3 p007"
+  "ref": "L3 p007",
+  "stem_en": "Regarding the three layers of device driver—device controller—device in the kernel I/O structure, which statement is correct?",
+  "options_en": [
+   "The three layers of the same kind of device correspond one-to-one; the PCI bus itself is also equipped with a PCI bus device driver and a PCI bus device controller",
+   "One device driver manages all types of controllers, so drivers and controllers need not correspond one-to-one",
+   "The device controller belongs to the software layer and the device driver belongs to the hardware layer",
+   "The PCI bus only connects devices and is not a managed object, so it has no corresponding driver or controller"
+  ],
+  "explain_en": "In the layered diagram every column is device driver → device controller → device in one-to-one correspondence; the PCI bus column likewise has its own driver, controller, and device (the PCI bus itself is also a managed object)."
  },
  {
   "id": "L3-037",
@@ -1594,7 +2546,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "图中输入设备到 CPU/Memory 的连线上标 Data，CPU/Memory 到输出设备的连线上标 Information；同一台设备也可能兼具输入与输出两种角色（如磁盘）。",
-  "ref": "L3 p004"
+  "ref": "L3 p004",
+  "stem_en": "Judging by the data flow of input and output devices, what do input devices bring into the system and what do output devices take out of it?",
+  "options_en": [
+   "Input devices bring in Data, and output devices take out Information",
+   "Input devices bring in Information, and output devices take out Data",
+   "Both input and output devices handle only Data; Information never leaves the system",
+   "Input devices bring in Data and output devices also take out Data; the two names are just a matter of convention"
+  ],
+  "explain_en": "In the figure the line from input devices to the CPU/Memory is labeled Data, and the line from the CPU/Memory to output devices is labeled Information; a single device may also play both input and output roles (for example, a disk)."
  },
  {
   "id": "L3-038",
@@ -1611,7 +2571,256 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "极值是 USB 2.0 480 Mb/s（最低）与 HDMI 2.1 48 Gb/s（最高）；HDMI 1.0 与 HDMI 1.3 同为 4.95 Gb/s，HDMI 2.0 才到 18 Gb/s。",
-  "ref": "L3 p009"
+  "ref": "L3 p009",
+  "stem_en": "In the evolution of peripheral interface speeds, which statement about the speeds of the various interfaces is correct?",
+  "options_en": [
+   "USB 2.0 at 480 Mb/s is the lowest speed in the whole figure, and HDMI 2.1 at 48 Gb/s is the highest",
+   "HDMI 1.0 and HDMI 1.3 have the same speed, both 4.95 Gb/s; but the highest in the figure is HDMI 2.0 at 18 Gb/s",
+   "DisplayPort 1.4 at 32.4 Gb/s is the highest speed in the whole figure",
+   "USB 3.1 Gen2 at 10 Gb/s is the highest speed in the whole figure"
+  ],
+  "explain_en": "The extremes are USB 2.0 at 480 Mb/s (lowest) and HDMI 2.1 at 48 Gb/s (highest); HDMI 1.0 and HDMI 1.3 are both 4.95 Gb/s, and only HDMI 2.0 reaches 18 Gb/s."
+ },
+ {
+  "id": "L3-039",
+  "lecture": "L3",
+  "topic": "多媒体端口",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "在主机背板的多媒体端口中，S-video 端口的用途是什么？",
+  "options": [
+   "传输数字音频与视频，是连接家庭影院设备的最新方式",
+   "连接 CRT 显示器与较老的模拟 LCD 显示器",
+   "把 PC 连接到电视（S-video port for connecting your PC to your TV）",
+   "通过 RJ-45 水晶头把计算机接入以太网"
+  ],
+  "answer": 2,
+  "explain": "p016 的黄色接口挡板上三个端口：VGA（蓝色 15 针 D 型）用于 CRT 与较老的模拟 LCD；S-video（圆形多针）用于把 PC 接到电视；DVI（白色长排针）用于数字 LCD。音视频一体的最新方式是 HDMI，RJ-45 是以太网接头。",
+  "ref": "L3 p016",
+  "stem_en": "On the multimedia ports of a PC back panel, what is the S-video port used for?",
+  "options_en": [
+   "Carrying digital audio and video, as the newest way to connect home theater equipment",
+   "Connecting CRT monitors and older analog LCD monitors",
+   "Connecting the PC to a TV",
+   "Connecting the computer to Ethernet through an RJ-45 connector"
+  ],
+  "explain_en": "The yellow bracket on p016 carries three ports: VGA (blue 15-pin D-type) for CRTs and older analog LCDs, S-video (round multi-pin) for connecting a PC to a TV, and DVI (white long pin array) for digital LCDs. The newest audio-video integrated option is HDMI, and RJ-45 is the Ethernet connector."
+ },
+ {
+  "id": "L3-040",
+  "lecture": "L3",
+  "topic": "程序查询",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "用轮询方式打印字符串时，CPU 每次向打印机传送多少数据？",
+  "options": [
+   "由 DMA 控制器决定的任意长度",
+   "整个字符串一次传送完",
+   "固定 4 KB 的数据块",
+   "一个字节或一个字（a single byte or word）"
+  ],
+  "answer": 3,
+  "explain": "p023 的 5 步：系统调用发起（打印机忙则返回错误）→ 数据复制到内核缓冲区 → CPU 反复轮询打印机是否就绪 → 就绪后只传一个字节或一个字 → 重复步骤 3、4 直到整个字符串打印完；正因一次只搬一点，轮询速度极慢。",
+  "ref": "L3 p023",
+  "stem_en": "When a string is printed by polling, how much data does the CPU transfer to the printer each time?",
+  "options_en": [
+   "An arbitrary length decided by the DMA controller",
+   "The whole string in one transfer",
+   "A fixed 4 KB block",
+   "A single byte or word"
+  ],
+  "explain_en": "The five steps of p023: a system call starts the operation (an error is returned if the printer is busy), the data is copied into the kernel buffer, the CPU keeps polling the printer until it is ready, then only a single byte or word is transferred, and steps 3 and 4 repeat until the whole string is printed; because so little moves at a time, polling is extremely slow."
+ },
+ {
+  "id": "L3-041",
+  "lecture": "L3",
+  "topic": "程序查询",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "除了容易实现（easy to implement），程序控制 I/O（轮询）的另一个优点是其行为具有 ____（可预测，英文 deterministic）。",
+  "answers": [
+   "确定性强",
+   "确定性",
+   "可预测",
+   "deterministic",
+   "Deterministic"
+  ],
+  "explain": "p022：Programmed I/O 的优点（Pro）是容易实现与确定性强（deterministic），缺点（Con）是等待期间白白浪费 CPU 周期（waste CPU cycles while waiting）；适用慢速且简单的设备，如 LED、状态指示灯。",
+  "ref": "L3 p022",
+  "stem_en": "Besides being easy to implement, another advantage of programmed I/O (polling) is that its behaviour is ____.",
+  "answers_en": [
+   "deterministic",
+   "determinism",
+   "predictable"
+  ],
+  "explain_en": "p022: the advantages (Pro) of Programmed I/O are that it is easy to implement and deterministic, while its drawback (Con) is that it wastes CPU cycles while waiting; it suits slow and simple devices such as LEDs and status lights."
+ },
+ {
+  "id": "L3-042",
+  "lecture": "L3",
+  "topic": "内核 I/O",
+  "type": "tf",
+  "difficulty": 3,
+  "stem": "因为所有操作系统共用同一套 I/O 子系统结构与设备驱动框架，所以同一个设备驱动可以直接跨操作系统复用。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": 1,
+  "explain": "p007 的核心句是「每个操作系统都有自己的 I/O 子系统结构和设备驱动框架」（Each operating system has its own I/O subsystem structures and device driver frameworks），因此并不存在一套跨系统通用、可直接复用的框架。",
+  "ref": "L3 p007",
+  "stem_en": "Because all operating systems share one and the same I/O subsystem structure and device driver framework, a single device driver can be reused directly across operating systems.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "The key sentence on p007 is that each operating system has its own I/O subsystem structures and device driver frameworks, so there is no single cross-system framework that can be reused directly."
+ },
+ {
+  "id": "L3-043",
+  "lecture": "L3",
+  "topic": "内核 I/O",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "在内核 I/O 结构中，ATAPI 这一类设备包括哪些？",
+  "options": [
+   "键盘、鼠标与显示器",
+   "磁盘、磁带与驱动器（disks, tapes, drives）",
+   "软盘驱动器与 SD 卡",
+   "SCSI 设备与 PCI 总线"
+  ],
+  "answer": 1,
+  "explain": "p007 分层图最下一行：SCSI devices、keyboard、mouse、…、PCI bus、floppy-disk drives、ATAPI devices (disks, tapes, drives)；每一列都是 device driver → device controller → device 一一对应。",
+  "ref": "L3 p007",
+  "stem_en": "In the kernel I/O structure, what do ATAPI devices include?",
+  "options_en": [
+   "Keyboards, mice and monitors",
+   "Disks, tapes and drives",
+   "Floppy-disk drives and SD cards",
+   "SCSI devices and the PCI bus"
+  ],
+  "explain_en": "The bottom row of the layered diagram on p007: SCSI devices, keyboard, mouse, ..., PCI bus, floppy-disk drives, ATAPI devices (disks, tapes, drives); every column runs device driver, device controller and device in one-to-one correspondence."
+ },
+ {
+  "id": "L3-044",
+  "lecture": "L3",
+  "topic": "接口速度",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "USB3.1 Gen1 与 USB3.1 Gen2 的标称速率分别是多少？",
+  "options": [
+   "4.8 Gb/s 与 5 Gb/s",
+   "480 Mb/s 与 5 Gb/s",
+   "5 Gb/s 与 10 Gb/s",
+   "10 Gb/s 与 20 Gb/s"
+  ],
+  "answer": 2,
+  "explain": "p009：USB3.1 Gen1（2008）为 5 Gb/s，USB3.1 Gen2（2013）为 10 Gb/s；480 Mb/s 是 USB 2.0、4.8 Gb/s 是 USB 3.0 的速率，演进图中速度单位混用 Mb/s 与 Gb/s。",
+  "ref": "L3 p009",
+  "stem_en": "What are the nominal rates of USB3.1 Gen1 and USB3.1 Gen2?",
+  "options_en": [
+   "4.8 Gb/s and 5 Gb/s",
+   "480 Mb/s and 5 Gb/s",
+   "5 Gb/s and 10 Gb/s",
+   "10 Gb/s and 20 Gb/s"
+  ],
+  "explain_en": "p009: USB3.1 Gen1 (2008) is 5 Gb/s and USB3.1 Gen2 (2013) is 10 Gb/s; 480 Mb/s is USB 2.0 and 4.8 Gb/s is USB 3.0, and the chart mixes Mb/s with Gb/s."
+ },
+ {
+  "id": "L3-045",
+  "lecture": "L3",
+  "topic": "中断优先级",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "按本讲给出的中断优先级，下列「中断类型—优先级」的对应哪一项正确？",
+  "options": [
+   "外部硬件中断（传感器触发、急停按钮）为 Medium；磁盘/存储中断为 High",
+   "磁盘/存储中断为 High；网络中断为 Medium",
+   "I/O 设备中断（键盘、鼠标）为 Very High；定时器中断为 Medium",
+   "磁盘/存储中断（硬盘、固态盘传输完成）为 Medium-Low；网络中断（以太网、WiFi 传输完成）为 Low to Medium"
+  ],
+  "answer": 3,
+  "explain": "p038 表由高到低：NMI（最高）> 硬件复位（仅次于 NMI）> 定时器 Very High > 外部硬件 High > I/O 设备 Medium > 磁盘/存储 Medium-Low > 网络 Low to Medium；软件中断单列为可自定义（Customizable）。",
+  "ref": "L3 p038",
+  "stem_en": "According to the interrupt priorities given in this lecture, which interrupt type-priority pairing is correct?",
+  "options_en": [
+   "External hardware interrupt (sensor trigger, emergency stop button) is Medium; disk/storage interrupt is High",
+   "Disk/storage interrupt is High; network interrupt is Medium",
+   "I/O device interrupt (keyboard, mouse) is Very High; timer interrupt is Medium",
+   "Disk/storage interrupt (HDD or SSD transfer complete) is Medium-Low; network interrupt (Ethernet or WiFi transfer complete) is Low to Medium"
+  ],
+  "explain_en": "Table on p038, high to low: NMI (highest), hardware reset (after NMI), timer Very High, external hardware High, I/O device Medium, disk/storage Medium-Low, network Low to Medium; software interrupts are listed separately as customizable."
+ },
+ {
+  "id": "L3-046",
+  "lecture": "L3",
+  "topic": "中断优先级",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "按本讲给出的中断优先级，定时器中断与外部硬件中断分别是哪一档？",
+  "options": [
+   "High 与 Very High",
+   "Very High 与 High",
+   "Medium 与 High",
+   "Very High 与 Medium"
+  ],
+  "answer": 1,
+  "explain": "p038：定时器中断（时钟、间隔定时器）为 Very High，外部硬件中断（传感器触发、急停按钮）为 High，I/O 设备中断（键盘、鼠标）为 Medium；优先级只影响哪个 ISR 先运行，高优先级可以插队。",
+  "ref": "L3 p038",
+  "stem_en": "According to the interrupt priorities given in this lecture, what are the priorities of the timer interrupt and the external hardware interrupt?",
+  "options_en": [
+   "High and Very High",
+   "Very High and High",
+   "Medium and High",
+   "Very High and Medium"
+  ],
+  "explain_en": "p038: the timer interrupt (clock, interval timer) is Very High, the external hardware interrupt (sensor trigger, emergency stop button) is High, and the I/O device interrupt (keyboard, mouse) is Medium; priority only decides which ISR runs first, and a higher-priority interrupt may jump the queue."
+ },
+ {
+  "id": "L3-047",
+  "lecture": "L3",
+  "topic": "嵌套中断",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "嵌套中断中，高优先级中断在 ISR_low 执行期间到来时，CPU 再次保存的状态必须包含什么？",
+  "options": [
+   "中断向量表（IVT）的完整内容",
+   "主程序的返回地址，因为高优先级 ISR 结束后要直接回主程序",
+   "ISR_low 的返回地址，以便高优先级 ISR 结束后回到 ISR_low 被打断处",
+   "DMA 控制器中尚未搬完的字节计数 C"
+  ],
+  "answer": 2,
+  "explain": "p039 第 4 步：CPU 再次保存当前状态，其中包含 ISR_low 的返回地址；第 5 步跳到 ISR_high，第 6 步返回 ISR_low（不是主程序），第 7 步才回到主程序，整体是后进先出。",
+  "ref": "L3 p039",
+  "stem_en": "With nested interrupts, when a high-priority interrupt arrives while ISR_low is running, what must the state that the CPU saves again include?",
+  "options_en": [
+   "The entire contents of the interrupt vector table (IVT)",
+   "The return address of the main program, because the high-priority ISR returns straight to the main program",
+   "The return address of ISR_low, so that the high-priority ISR can return to the point where ISR_low was interrupted",
+   "The byte counter C that the DMA controller has not yet transferred"
+  ],
+  "explain_en": "Step 4 of p039: the CPU saves the current state again, including the return address of ISR_low; step 5 jumps to ISR_high, step 6 returns to ISR_low (not to the main program), and only step 7 returns to the main program, so the whole sequence is last-in-first-out."
+ },
+ {
+  "id": "L3-048",
+  "lecture": "L3",
+  "topic": "嵌套中断",
+  "type": "tf",
+  "difficulty": 2,
+  "stem": "嵌套中断中，同一个 ISR1 会被高优先级的 ISR2 分成两段：ISR2 结束后回到 ISR1 的中断点继续执行，ISR1 全部结束后才回到 main()。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": 0,
+  "explain": "p040：IRQ#1 为低优先级，进入 ISR1；ISR1 执行中 IRQ#2 高优先级（Nested IRQ）插入并转向 ISR2；ISR2 结束后用灰色箭头回到 ISR1 的中断点（图中第二个 ISR1 方块），ISR1 剩余部分执行完才回到 main()。",
+  "ref": "L3 p040",
+  "stem_en": "With nested interrupts, the same ISR1 is split into two segments by the higher-priority ISR2: after ISR2 finishes, control returns to the interrupt point in ISR1, and only when ISR1 is completely finished does control return to main().",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "p040: IRQ#1 is low priority and enters ISR1; while ISR1 runs, IRQ#2, a higher-priority nested IRQ, arrives and switches the CPU to ISR2; after ISR2 finishes, a grey arrow returns to the interrupt point in ISR1 (the second ISR1 block in the figure), and control returns to main() only after the rest of ISR1 completes."
  },
  {
   "id": "L4-001",
@@ -1628,7 +2837,15 @@ window.QUESTION_BANK = [
    "2CF",
    "3BF"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "What is the decimal number 703 in hexadecimal?",
+  "options_en": [
+   "2BF",
+   "2AF",
+   "2CF",
+   "3BF"
+  ],
+  "explain_en": "2×16² = 512, B (= 11)×16 = 176, F (= 15)×1 = 15, and 512 + 176 + 15 = 703. The letters must be substituted as A = 10, B = 11 … F = 15."
  },
  {
   "id": "L4-002",
@@ -1645,7 +2862,15 @@ window.QUESTION_BANK = [
    "571",
    "251"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "What is the decimal number 125 in octal?",
+  "options_en": [
+   "175",
+   "157",
+   "571",
+   "251"
+  ],
+  "explain_en": "1×8² + 7×8 + 5×1 = 64 + 56 + 5 = 125. Octal uses only the eight symbols 0–7 and carries at 8, so 8 and 9 never appear."
  },
  {
   "id": "L4-003",
@@ -1662,7 +2887,15 @@ window.QUESTION_BANK = [
    "BA5",
    "BC4"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "What is the binary number 1011 1100 0101 in hexadecimal?",
+  "options_en": [
+   "BC5",
+   "CB5",
+   "BA5",
+   "BC4"
+  ],
+  "explain_en": "Converting binary to hexadecimal takes 4 bits per group: 1011 = B, 1100 = C, 0101 = 5, giving BC5. One hexadecimal digit corresponds to 4 binary bits."
  },
  {
   "id": "L4-004",
@@ -1679,7 +2912,15 @@ window.QUESTION_BANK = [
    "512",
    "1022"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "What is the largest decimal number that a 10-bit unsigned binary number can represent?",
+  "options_en": [
+   "1023",
+   "1024",
+   "512",
+   "1022"
+  ],
+  "explain_en": "An n-bit unsigned binary number can represent 2ⁿ values, in the range 0 to 2ⁿ−1, so the maximum is 2¹⁰−1 = 1023. 1024 is the number of representable values (0–1023, 1024 in total)."
  },
  {
   "id": "L4-005",
@@ -1696,7 +2937,15 @@ window.QUESTION_BANK = [
    "1000 0101",
    "1111 1100"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "What is the 8-bit two's complement of the decimal number −5?",
+  "options_en": [
+   "1111 1011",
+   "1111 1010",
+   "1000 0101",
+   "1111 1100"
+  ],
+  "explain_en": "+5 = 0000 0101; inverting all bits gives 1111 1010, and adding 1 gives 1111 1011. 1111 1010 is the 1's complement of −5 and 1000 0101 is the sign-and-magnitude form; the three differ only in the negative-number step."
  },
  {
   "id": "L4-006",
@@ -1713,7 +2962,15 @@ window.QUESTION_BANK = [
    "1110 0011",
    "0110 0011"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Following the manual's 8-bit method, what is the 1's complement of the decimal number −99?",
+  "options_en": [
+   "1001 1100",
+   "1001 1101",
+   "1110 0011",
+   "0110 0011"
+  ],
+  "explain_en": "First find +99 = 0110 0011; the 1's complement of a negative number is obtained by inverting all bits, giving 1001 1100. 1001 1101 is the two's complement after adding 1, and 1110 0011 is the sign-and-magnitude form with only the sign bit changed."
  },
  {
   "id": "L4-007",
@@ -1730,7 +2987,15 @@ window.QUESTION_BANK = [
    "−128 ~ +128",
    "−127 ~ +128"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "What decimal range can 8-bit two's complement represent?",
+  "options_en": [
+   "−128 to +127",
+   "−127 to +127",
+   "−128 to +128",
+   "−127 to +128"
+  ],
+  "explain_en": "The n-bit two's complement range is −2ⁿ⁻¹ to +2ⁿ⁻¹−1, so for 8 bits it is −128 to +127. There is one more negative value than positive ones, and +128 cannot be represented."
  },
  {
   "id": "L4-008",
@@ -1747,7 +3012,15 @@ window.QUESTION_BANK = [
    "−0",
    "+128"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "What decimal value does the 8-bit two's complement 1000 0000 correspond to?",
+  "options_en": [
+   "−128",
+   "−127",
+   "−0",
+   "+128"
+  ],
+  "explain_en": "When converting two's complement to decimal the MSB has weight −2⁷ = −128 and all other bits are 0, so the result is −128. In two's complement 0 has only the single representation 0000 0000, and there is no −0."
  },
  {
   "id": "L4-009",
@@ -1764,7 +3037,15 @@ window.QUESTION_BANK = [
    "两个异号数相加也可能发生溢出",
    "只要结果超出 n 位无符号数的范围，就是溢出"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Regarding overflow detection in two's complement addition, which statement is correct?",
+  "options_en": [
+   "When two numbers of the same sign are added and the result has the opposite sign, overflow occurs",
+   "As long as there is a carry out of the most significant bit, overflow definitely occurs",
+   "Adding two numbers of different signs can also cause overflow",
+   "As long as the result exceeds the range of an n-bit unsigned number, it is overflow"
+  ],
+  "explain_en": "The overflow criterion is \"adding numbers of the same sign yields a result of the opposite sign\", which is equivalent to the carry into the sign bit C_in differing from the carry out of the sign bit C_out (C_in ⊕ C_out = 1). A carry does not necessarily mean overflow, and positive + negative never overflows."
  },
  {
   "id": "L4-010",
@@ -1781,7 +3062,15 @@ window.QUESTION_BANK = [
    "1011，发生溢出，结果为 −11",
    "1011，未发生溢出，结果为 +11"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Computing 0101 + 0110 in 4-bit two's complement, how should the result be described?",
+  "options_en": [
+   "1011, overflow occurs, read as −5 in two's complement",
+   "1011, no overflow, the result is −5",
+   "1011, overflow occurs, the result is −11",
+   "1011, no overflow, the result is +11"
+  ],
+  "explain_en": "5 + 6 = 11, which exceeds the 4-bit two's complement upper limit of +7, so overflow occurs; the 4-bit result 1011 read in two's complement is −8 + 2 + 1 = −5, with the sign \"flipped\" to negative, exactly the symptom of overflow."
  },
  {
   "id": "L4-011",
@@ -1798,7 +3087,15 @@ window.QUESTION_BANK = [
    "不产生进位，结果为 0000",
    "结果为 0000，超出 4 位补码范围，故溢出"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Computing 0110 + 1010 (that is, 6 plus −6) in 4-bit two's complement, which judgment is correct?",
+  "options_en": [
+   "A carry into the 5th bit is produced, but there is no overflow, and the result is 0000",
+   "A carry into the 5th bit is produced, so it is judged as overflow",
+   "No carry is produced, and the result is 0000",
+   "The result is 0000, which exceeds the 4-bit two's complement range, so overflow occurs"
+  ],
+  "explain_en": "0110 + 1010 = 1 0000, and truncating to the low 4 bits gives 0000. The two numbers have different signs, so the \"same-sign addition\" overflow condition is not met, and a carry lost into the 5th bit does not equal overflow."
  },
  {
   "id": "L4-012",
@@ -1815,7 +3112,15 @@ window.QUESTION_BANK = [
    "0100 0010 0011",
    "0010 0100 1001"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "What is the BCD (8421) code of the decimal number 243?",
+  "options_en": [
+   "0010 0100 0011",
+   "1111 0011",
+   "0100 0010 0011",
+   "0010 0100 1001"
+  ],
+  "explain_en": "BCD encodes each decimal digit separately: 2→0010, 4→0100, 3→0011, giving 0010 0100 0011 (12 bits). 1111 0011 is the result of converting 243 directly to plain binary."
  },
  {
   "id": "L4-013",
@@ -1832,7 +3137,15 @@ window.QUESTION_BANK = [
    "0110",
    "0000"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Which of the following 4-bit codes is not a valid BCD (8421) code?",
+  "options_en": [
+   "1010",
+   "1001",
+   "0110",
+   "0000"
+  ],
+  "explain_en": "BCD uses only 0000–1001 to represent the decimal digits 0–9; the six codes 1010–1111 are invalid (error) codes. Four binary bits can represent 16 values, and BCD uses only 10 of them."
  },
  {
   "id": "L4-014",
@@ -1849,7 +3162,15 @@ window.QUESTION_BANK = [
    "1001 0110",
    "1100 0011"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "What is the BCD code of the decimal number 99?",
+  "options_en": [
+   "1001 1001",
+   "0110 0011",
+   "1001 0110",
+   "1100 0011"
+  ],
+  "explain_en": "Each of the two decimal digits uses 4 bits: 9→1001 and 9→1001, so the result is 1001 1001. 0110 0011 is the plain binary form of 99, not the BCD answer."
  },
  {
   "id": "L4-015",
@@ -1866,7 +3187,15 @@ window.QUESTION_BANK = [
    "相邻两个码字只有 1 位不同，各位权值为 8-4-2-1",
    "它能纠正 1 位错误，因此常用于纠错"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Which description of the Gray code is correct?",
+  "options_en": [
+   "Adjacent codewords differ in only 1 bit, and it is a non-weighted code",
+   "Adjacent codewords differ in 2 bits, and it is a weighted code",
+   "Adjacent codewords differ in only 1 bit, and the bit weights are 8-4-2-1",
+   "It can correct a 1-bit error, so it is often used for error correction"
+  ],
+  "explain_en": "The Gray code is a unit-distance code and also a non-weighted code: adjacent codes change only 1 bit, which avoids the intermediate erroneous states caused by several bits flipping at the same time in timing and counting. 8-4-2-1 are the weights of BCD."
  },
  {
   "id": "L4-016",
@@ -1883,7 +3212,15 @@ window.QUESTION_BANK = [
    "1010",
    "0101"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "What is the Gray code of the binary number 1101?",
+  "options_en": [
+   "1011",
+   "1110",
+   "1010",
+   "0101"
+  ],
+  "explain_en": "The most significant bit 1 is copied; each remaining bit is the XOR of adjacent bits: 1⊕1 = 0, 1⊕0 = 1, 0⊕1 = 1, giving 1011. 1110 happens to be the Gray code of the binary number 1011, a mix-up over the conversion direction."
  },
  {
   "id": "L4-017",
@@ -1900,7 +3237,15 @@ window.QUESTION_BANK = [
    "1110",
    "0110"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "What is the binary number corresponding to the Gray code 1011?",
+  "options_en": [
+   "1101",
+   "1011",
+   "1110",
+   "0110"
+  ],
+  "explain_en": "The most significant bit 1 is copied; afterwards each bit equals the previously derived binary bit ⊕ the current Gray code bit: 1⊕0 = 1, 1⊕1 = 0, 0⊕1 = 1, giving 1101. Gray-to-binary is a chained process, wired differently from binary-to-Gray."
  },
  {
   "id": "L4-018",
@@ -1917,7 +3262,15 @@ window.QUESTION_BANK = [
    "9、10、11、12 位",
    "1、5、9、12 位"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "In a 12-bit Hamming codeword, at which positions should the parity bits be placed?",
+  "options_en": [
+   "Positions 1, 2, 4, 8",
+   "Positions 1, 2, 3, 4",
+   "Positions 9, 10, 11, 12",
+   "Positions 1, 5, 9, 12"
+  ],
+  "explain_en": "Parity bits go in positions numbered by powers of 2 (1, 2, 4, 8, 16 …) and the remaining positions hold the data bits, with the layout P1 P2 D P4 D D D P8 D D D D."
  },
  {
   "id": "L4-019",
@@ -1934,7 +3287,15 @@ window.QUESTION_BANK = [
    "两者都是 7 位编码，EBCDIC 只是 ASCII 的字符集扩展",
    "ASCII 是 7 位编码；EBCDIC 是 16 位编码"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Regarding the two alphanumeric code standards ASCII and EBCDIC, which statement is correct?",
+  "options_en": [
+   "ASCII is a 7-bit code and can take one more parity bit; EBCDIC is an 8-bit code",
+   "ASCII is an 8-bit code; EBCDIC is a 7-bit code",
+   "Both are 7-bit codes, and EBCDIC is merely a character set extension of ASCII",
+   "ASCII is a 7-bit code; EBCDIC is a 16-bit code"
+  ],
+  "explain_en": "The two numbers given by the manual: ASCII = 7 bit (an odd or even parity bit may be added for error detection) and EBCDIC = 8 bit; the bit counts must not be swapped."
  },
  {
   "id": "L4-020",
@@ -1951,7 +3312,15 @@ window.QUESTION_BANK = [
    "64",
    "20"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "By how much do the 7-bit ASCII codes of a lowercase letter and its corresponding uppercase letter differ?",
+  "options_en": [
+   "32",
+   "16",
+   "64",
+   "20"
+  ],
+  "explain_en": "Uppercase A = 1000001 and lowercase a = 1100001 differ only in 0100000, that is, 32 in decimal. ASCII is a 7-bit code with 128 character positions in total."
  },
  {
   "id": "L4-021",
@@ -1968,7 +3337,15 @@ window.QUESTION_BANK = [
    "5",
    "8"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "How many parity bits are needed at minimum to apply a Hamming code to 8 data bits?",
+  "options_en": [
+   "4",
+   "3",
+   "5",
+   "8"
+  ],
+  "explain_en": "Trying 2ᵏ ≥ n + k + 1: with k = 3, 2³ = 8 < 8 + 3 + 1 = 13, not enough; with k = 4, 2⁴ = 16 ≥ 13, so 4 bits are needed, giving a 12-bit codeword."
  },
  {
   "id": "L4-022",
@@ -1985,7 +3362,15 @@ window.QUESTION_BANK = [
    "第 5 位",
    "没有出错"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "The received (7,4) Hamming codeword is 1011000. Assuming even parity is used, where is the error?",
+  "options_en": [
+   "Bit 6",
+   "Bit 3",
+   "Bit 5",
+   "There is no error"
+  ],
+  "explain_en": "The P1 group (bits 1, 3, 5, 7) has two 1s, so the check result is 0; the P2 group (bits 2, 3, 6, 7) has one 1, giving 1; the P4 group (bits 4, 5, 6, 7) has one 1, giving 1. Assembling them as P4P2P1 gives 110₂ = 6, so bit 6 is in error, and inverting it gives 1011010 (data bits 1010)."
  },
  {
   "id": "L4-023",
@@ -2000,7 +3385,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Both sign-and-magnitude and 1's complement have two representations of zero, +0 and −0, whereas two's complement has only one representation of 0.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "In 8-bit sign-and-magnitude −0 = 1000 0000 and in 1's complement −0 = 1111 1111, so both have two zeros; in two's complement −0 and +0 are both 0000 0000, which is one of the advantages of two's complement."
  },
  {
   "id": "L4-024",
@@ -2015,7 +3406,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Parity checking can not only detect a 1-bit error but also point out where the error is and correct it.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "A parity bit can only detect; it can neither locate nor correct, and it may even miss the error when more than 1 bit changes. What can correct a 1-bit error is the Hamming code."
  },
  {
   "id": "L4-025",
@@ -2030,7 +3427,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "A Hamming code can correct 2-bit errors that occur simultaneously.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "The capability of a Hamming code is \"detect up to two simultaneous bit errors, correct a single-bit error\"; it cannot correct 2-bit errors."
  },
  {
   "id": "L4-026",
@@ -2045,7 +3448,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "The Gray code is a weighted code, and adjacent codewords differ in 2 bits.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "The Gray code is a non-weighted code, and adjacent codewords change only 1 bit (a unit-distance code), so no intermediate erroneous state from several bits flipping simultaneously appears during a transition."
  },
  {
   "id": "L4-027",
@@ -2060,7 +3469,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "The BCD code 0001 0010 and the plain binary number with the same bits represent the same decimal number.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "BCD 0001 0010 means decimal 12 (1 and 2 each take 4 bits); the same bits read as plain binary are 16 + 2 = 18. BCD is not ordinary binary."
  },
  {
   "id": "L4-028",
@@ -2075,7 +3490,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Adding a positive number and a negative number never produces overflow.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "There are only two overflow cases: \"positive + positive = negative\" and \"negative + negative = positive\". The sum of numbers with different signs necessarily falls within the representable range and does not overflow."
  },
  {
   "id": "L4-029",
@@ -2090,7 +3511,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Hexadecimal is written with uppercase letters; when the leading digit of the value is A–F, adding the h suffix also requires a leading 0 (for example, FF is written 0FFh).",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "In assembly a number cannot begin with a letter, so FF with the h suffix must be written 0FFh; using uppercase letters and adding the h suffix are two independent writing conventions."
  },
  {
   "id": "L4-030",
@@ -2104,7 +3531,13 @@ window.QUESTION_BANK = [
   "answers": [
    "10011101",
    "1001 1101"
-  ]
+  ],
+  "stem_en": "The 8-bit two's complement of the decimal number −99 is ____ (give 8 binary bits).",
+  "answers_en": [
+   "1001 1101",
+   "10011101"
+  ],
+  "explain_en": "+99 = 0110 0011; inverting all bits gives 1001 1100, and adding 1 gives 1001 1101. Check: −128 + 16 + 8 + 4 + 1 = −99."
  },
  {
   "id": "L4-031",
@@ -2118,7 +3551,13 @@ window.QUESTION_BANK = [
   "answers": [
    "-128",
    "−128"
-  ]
+  ],
+  "stem_en": "The smallest decimal number that 8-bit two's complement can represent is ____.",
+  "answers_en": [
+   "-128",
+   "−128"
+  ],
+  "explain_en": "The n-bit two's complement range is −2ⁿ⁻¹ to +2ⁿ⁻¹−1, so the 8-bit lower bound is −2⁷ = −128, whose code is 1000 0000, while +128 cannot be represented."
  },
  {
   "id": "L4-032",
@@ -2140,7 +3579,15 @@ window.QUESTION_BANK = [
    "2、4",
    "2,4",
    "第 2、4 位"
-  ]
+  ],
+  "stem_en": "In a 12-bit Hamming code, which parity bits cover the bit at position 6?",
+  "answers_en": [
+   "P2 and P4",
+   "P2, P4",
+   "P2/P4",
+   "2 and 4"
+  ],
+  "explain_en": "Write the position number in binary: 6 = 0110₂, in which the 2¹ and 2² bits are 1, so position 6 is covered by both the P2 and the P4 check groups."
  },
  {
   "id": "L4-033",
@@ -2153,7 +3600,12 @@ window.QUESTION_BANK = [
   "ref": "L4 p027",
   "answers": [
    "0"
-  ]
+  ],
+  "stem_en": "The 7-bit data 1011001 uses even parity; the parity bit that should be appended is ____ (give 0 or 1).",
+  "answers_en": [
+   "0"
+  ],
+  "explain_en": "The data already contain four 1s (an even number), and even parity requires the whole codeword to have an even number of 1s, so the parity bit is 0. The parity bit is appended at the least significant (rightmost) position."
  },
  {
   "id": "L4-034",
@@ -2166,7 +3618,12 @@ window.QUESTION_BANK = [
   "ref": "L4 p022",
   "answers": [
    "1110"
-  ]
+  ],
+  "stem_en": "The Gray code corresponding to the binary number 1011 is ____ (give 4 bits).",
+  "answers_en": [
+   "1110"
+  ],
+  "explain_en": "The most significant bit 1 is copied; the remaining bits are the XOR of adjacent bits: 1⊕0 = 1, 0⊕1 = 1, 1⊕1 = 0, giving 1110 (consistent with the Gray code table, where decimal 11 corresponds to 1110)."
  },
  {
   "id": "L4-035",
@@ -2181,7 +3638,14 @@ window.QUESTION_BANK = [
    "3",
    "3 位",
    "k=3"
-  ]
+  ],
+  "stem_en": "By 2ᵏ ≥ n + k + 1, applying a Hamming code to 4 data bits requires at least k = ____ parity bits.",
+  "answers_en": [
+   "3",
+   "3 bits",
+   "k = 3"
+  ],
+  "explain_en": "With k = 2, 2² = 4 < 4 + 2 + 1 = 7, not enough; with k = 3, 2³ = 8 ≥ 8, so at least 3 bits are needed, giving a 7-bit codeword, that is, the (7,4) Hamming code."
  },
  {
   "id": "L4-036",
@@ -2198,7 +3662,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "原码由 MSB 决定符号（正为 0、负为 1），其余位为数值大小，因此有 +0（0000 0000）与 −0（1000 0000）两个零；缺点是硬件实现复杂、加减需各自独立逻辑、现代系统不采用。",
-  "ref": "L4 p010"
+  "ref": "L4 p010",
+  "stem_en": "Regarding sign-and-magnitude representation, which statement is correct?",
+  "options_en": [
+   "The range of n-bit sign-and-magnitude is −(2^(n−1)−1) to +(2^(n−1)−1), and there are two zeros, +0 and −0",
+   "The range of n-bit sign-and-magnitude is −2^(n−1) to +2^(n−1)−1, and there is only one zero",
+   "Sign-and-magnitude places the sign bit in the least significant position and the remaining bits give the magnitude",
+   "Sign-and-magnitude shares one circuit for addition and subtraction, so modern computers generally use it"
+  ],
+  "explain_en": "In sign-and-magnitude the MSB determines the sign (0 for positive, 1 for negative) and the remaining bits give the magnitude, hence the two zeros +0 (0000 0000) and −0 (1000 0000); its drawbacks are complex hardware and separate logic for addition and subtraction, and modern systems do not use it."
  },
  {
   "id": "L4-037",
@@ -2214,8 +3686,16 @@ window.QUESTION_BANK = [
    "小写字母 a = 1000001（41H）"
   ],
   "answer": 0,
-  "explain": "NUL 是 0000000、SP 是 0100000、A 是 1000001（41H）、a 是 1100001（61H）、DEL 是 1111111；小写字母比对应大写多 0100000（即 32）。",
-  "ref": "L4 p024"
+  "explain": "NUL = 0000000、SP = 0100000、大写字母 A = 1000001（41H）、小写字母 a = 1100001（61H）、DEL = 1111111；小写字母比对应大写多 0100000（即 32）。",
+  "ref": "L4 p024",
+  "stem_en": "Which of the following correspondences between 7-bit ASCII codes and characters is correct?",
+  "options_en": [
+   "NUL = 0000000",
+   "Space SP = 0000000",
+   "Uppercase letter A = 0100001 (21H)",
+   "Lowercase letter a = 1000001 (41H)"
+  ],
+  "explain_en": "NUL = 0000000, SP = 0100000, uppercase A = 1000001 (41H), lowercase a = 1100001 (61H), DEL = 1111111; a lowercase letter has 0100000 (that is, 32) more than the corresponding uppercase letter."
  },
  {
   "id": "L4-038",
@@ -2232,7 +3712,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "格雷码是 error-minimizing 的单位距离码，相邻码只变 1 位，过渡时不会出现多位同时翻转的中间错误状态；它是非加权码，既不直接做算术也不纠错。",
-  "ref": "L4 p021"
+  "ref": "L4 p021",
+  "stem_en": "When binary goes from 0101 to 0110, 2 bits change at the same time, whereas the corresponding Gray code goes from 0111 to 0101 with only 1 bit changing. Why do timing and counting circuits use the Gray code?",
+  "options_en": [
+   "To avoid reading an intermediate erroneous state when several bits flip at once; adjacent Gray codes change only 1 bit, so fewer errors occur and the encoding circuit can be faster",
+   "Because the Gray code can correct a 1-bit error, playing the same role as a Hamming code",
+   "Because each Gray code bit has a fixed weight, so it can be used directly for arithmetic addition and subtraction",
+   "Because the Gray code uses fewer bits to represent the same number, saving memory capacity"
+  ],
+  "explain_en": "The Gray code is an error-minimizing unit-distance code: adjacent codes change only 1 bit, so no intermediate erroneous state from several bits flipping simultaneously appears during a transition; it is a non-weighted code and is used neither directly for arithmetic nor for error correction."
  },
  {
   "id": "L4-039",
@@ -2249,7 +3737,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "CRC = cyclic redundancy check，列在 Error Codes 一章的学习目标中，用途是检错；它不负责加密与压缩，也不是能纠正任意多位错误的纠错码。",
-  "ref": "L4 p034"
+  "ref": "L4 p034",
+  "stem_en": "CRC stands for cyclic redundancy check. In the learning objectives of the \"Error Codes\" section, what is it used for?",
+  "options_en": [
+   "Detecting whether data has erred during transmission or storage",
+   "Encrypting data to prevent unauthorized people from reading it",
+   "Compressing data to reduce the storage space it occupies",
+   "Locating the error position and correcting any number of bit errors"
+  ],
+  "explain_en": "CRC = cyclic redundancy check, listed among the learning objectives of the Error Codes chapter, and its purpose is error detection; it is not responsible for encryption or compression, nor is it an error-correcting code that can correct any number of bit errors."
  },
  {
   "id": "L4-040",
@@ -2266,7 +3762,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "p003/p004：某位超过 base−1 即进位，16 = 1×16 + 0 故为 10；八进制只有 0–7（没有 8、9）；十六进制是 10 个数字 + 6 个字母（A–F），共 16 个符号。",
-  "ref": "L4 p003"
+  "ref": "L4 p003",
+  "stem_en": "Regarding the carry rule and the symbol set of a positional number system, which statement is correct?",
+  "options_en": [
+   "When the value of a digit exceeds base−1, it carries 1 to the higher position; decimal 16 is written 10 in hexadecimal (or 10h with the suffix)",
+   "When the value of a digit reaches base it stays in place, and only at 2×base does it carry 1 to the higher position",
+   "Octal uses the ten digits 0–9 and only carries at 8",
+   "Hexadecimal consists of 10 digits plus 6 letters, 15 symbols in total"
+  ],
+  "explain_en": "p003/p004: a digit carries as soon as it exceeds base−1, and 16 = 1×16 + 0 so it is 10; octal has only 0–7 (no 8 or 9); hexadecimal is 10 digits plus 6 letters (A–F), 16 symbols in total."
  },
  {
   "id": "L4-041",
@@ -2283,7 +3787,260 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "表结构是 3 位列（MSB）+ 4 位行（LSB）＝7 位，共 128 个字符位置；例如「A」在第 100 列、0001 行，读得 1000001。",
-  "ref": "L4 p024"
+  "ref": "L4 p024",
+  "stem_en": "The ASCII table has LSBs (0000–1111) along the vertical axis and MSBs (000–111) along the horizontal axis. To read off the 7-bit ASCII code of a character, the correct procedure is:",
+  "options_en": [
+   "The three bits of the column number are the high-order MSBs and the four bits of the row number are the low-order LSBs, with the MSBs placed first when the 7 bits are assembled",
+   "The three bits of the row number are the high-order MSBs and the four bits of the column number are the low-order LSBs",
+   "Four bits of the column number and three bits of the row number, with the LSB placed first when the 7 bits are assembled",
+   "Take 4 bits from the row number and 4 bits from the column number to assemble 8 bits, with the most significant bit fixed to 0"
+  ],
+  "explain_en": "The table structure is 3-bit columns (MSB) + 4-bit rows (LSB) = 7 bits, with 128 character positions in total; for example, \"A\" is in column 100 and row 0001, which reads 1000001."
+ },
+ {
+  "id": "L4-042",
+  "lecture": "L4",
+  "topic": "无符号范围",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "16 位无符号二进制数能表示的最大十进制数是多少？",
+  "options": [
+   "32767",
+   "65535",
+   "65536",
+   "65534"
+  ],
+  "answer": 1,
+  "explain": "n 位无符号二进制数的范围是 0 ~ 2ⁿ−1，16 位最大值为 2¹⁶−1＝65535；65536 是它能表示的数值个数（0–65535 共 65536 个）。",
+  "ref": "L4 p005",
+  "stem_en": "What is the largest decimal number that a 16-bit unsigned binary number can represent?",
+  "options_en": [
+   "32767",
+   "65535",
+   "65536",
+   "65534"
+  ],
+  "explain_en": "An n-bit unsigned binary number ranges from 0 to 2ⁿ−1, so the 16-bit maximum is 2¹⁶−1 = 65535; 65536 is the number of distinct values it can represent (0–65535, 65536 values in total)."
+ },
+ {
+  "id": "L4-043",
+  "lecture": "L4",
+  "topic": "反码",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "在 8 位反码（1's complement）中，1111 1111 表示的十进制数是？",
+  "options": [
+   "−0",
+   "−127",
+   "−128",
+   "+255"
+  ],
+  "answer": 0,
+  "explain": "手册 p011 的表中，−0 的反码就是 1111 1111，+0 则是 0000 0000；反码仍保留 +0 与 −0 两个零。−128 是补码才能表示的值（1000 0000）。",
+  "ref": "L4 p011",
+  "stem_en": "In 8-bit 1's complement, what decimal number does 1111 1111 represent?",
+  "options_en": [
+   "−0",
+   "−127",
+   "−128",
+   "+255"
+  ],
+  "explain_en": "In the table on p011, −0 is encoded as 1111 1111 and +0 as 0000 0000; 1's complement still keeps two zeros, +0 and −0. −128 is a value only two's complement can represent (1000 0000)."
+ },
+ {
+  "id": "L4-044",
+  "lecture": "L4",
+  "topic": "原码",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "8 位原码（sign-and-magnitude）1000 0101 表示的十进制数是？",
+  "options": [
+   "+5",
+   "−5",
+   "−3",
+   "−125"
+  ],
+  "answer": 1,
+  "explain": "原码的最高位是符号位：1 表示负，其余 7 位是数值大小。000 0101＝5，所以 1000 0101 表示 −5；+5 的原码是 0000 0101。",
+  "ref": "L4 p010",
+  "stem_en": "What decimal number does the 8-bit sign-and-magnitude number 1000 0101 represent?",
+  "options_en": [
+   "+5",
+   "−5",
+   "−3",
+   "−125"
+  ],
+  "explain_en": "In sign-and-magnitude the most significant bit is the sign bit: 1 means negative and the other 7 bits give the magnitude. 000 0101 = 5, so 1000 0101 represents −5; +5 is 0000 0101."
+ },
+ {
+  "id": "L4-045",
+  "lecture": "L4",
+  "topic": "补码范围",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "16 位补码能表示的十进制范围是？",
+  "options": [
+   "−32,767 ~ +32,767",
+   "−32,768 ~ +32,768",
+   "−32,768 ~ +32,767",
+   "−32,767 ~ +32,768"
+  ],
+  "answer": 2,
+  "explain": "n 位补码的范围是 −2ⁿ⁻¹ ~ +2ⁿ⁻¹−1；16 位即 −2¹⁵ ~ +2¹⁵−1＝−32,768 ~ +32,767，负数比正数多一个。",
+  "ref": "L4 p012",
+  "stem_en": "What decimal range can 16-bit two's complement represent?",
+  "options_en": [
+   "−32,767 to +32,767",
+   "−32,768 to +32,768",
+   "−32,768 to +32,767",
+   "−32,767 to +32,768"
+  ],
+  "explain_en": "The n-bit two's complement range is −2ⁿ⁻¹ to +2ⁿ⁻¹−1, so for 16 bits it is −32,768 to +32,767; there is one more negative value than positive ones."
+ },
+ {
+  "id": "L4-046",
+  "lecture": "L4",
+  "topic": "补码运算",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "用 8 位补码计算 6 − 3，即把 0000 0110 与 −3 的补码相加，结果是？",
+  "options": [
+   "0000 1001",
+   "1111 1101",
+   "0000 0011",
+   "0000 0010"
+  ],
+  "answer": 2,
+  "explain": "−3 的 8 位补码是 1111 1101（3＝0000 0011，取反得 1111 1100，再加 1）。0000 0110＋1111 1101＝1 0000 0011，最高位的进位丢弃，结果为 0000 0011，即 +3。",
+  "ref": "L4 p012",
+  "stem_en": "Using 8-bit two's complement, compute 6 − 3, that is, add 0000 0110 to the two's complement of −3. What is the result?",
+  "options_en": [
+   "0000 1001",
+   "1111 1101",
+   "0000 0011",
+   "0000 0010"
+  ],
+  "explain_en": "The 8-bit two's complement of −3 is 1111 1101 (3 = 0000 0011, inverted to 1111 1100, then incremented by 1). 0000 0110 + 1111 1101 = 1 0000 0011; discarding the carry out of the most significant bit leaves 0000 0011, which is +3."
+ },
+ {
+  "id": "L4-047",
+  "lecture": "L4",
+  "topic": "奇偶校验",
+  "type": "tf",
+  "difficulty": 2,
+  "stem": "采用偶校验时，如果传输过程中同时有 2 位发生翻转，接收端一定能检出这个错误。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": 1,
+  "explain": "奇偶校验只能检出奇数个位的错误。2 位同时翻转时，码字中“1”的个数的奇偶性不变，错误会被漏检；手册 p027 明确说超过 1 位改变时错误可能被漏掉。",
+  "ref": "L4 p027",
+  "stem_en": "With even parity, if exactly 2 bits flip during transmission, the receiver can always detect the error.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "Parity checking can detect only an odd number of bit errors. When 2 bits flip at the same time, the parity of the number of 1s in the codeword does not change, so the error is missed; p027 states explicitly that an error can be missed if more than one bit is changed."
+ },
+ {
+  "id": "L4-048",
+  "lecture": "L4",
+  "topic": "海明码",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "接收一个采用偶校验的海明码字后，重算三个校验组得到 P1＝0、P2＝1、P4＝0。把检查结果按 P4P2P1 拼成二进制数，出错位是？",
+  "options": [
+   "第 4 位",
+   "第 5 位",
+   "第 2 位",
+   "没有出错"
+  ],
+  "answer": 2,
+  "explain": "把三个检查结果按 P4P2P1 拼成二进制数：010₂＝2，所以第 2 位出错；只有三组全为 0 才表示无错。纠正时把该位取反即可。",
+  "ref": "L4 p032",
+  "stem_en": "After receiving a Hamming codeword that uses even parity, the three check groups are recomputed as P1 = 0, P2 = 1 and P4 = 0. Assembling the check results as P4P2P1, which bit is in error?",
+  "options_en": [
+   "Bit 4",
+   "Bit 5",
+   "Bit 2",
+   "There is no error"
+  ],
+  "explain_en": "Assembling the three check results as P4P2P1 gives the binary number 010₂ = 2, so bit 2 is in error; only when all three groups are 0 is there no error. Correction simply inverts that bit."
+ },
+ {
+  "id": "L4-049",
+  "lecture": "L4",
+  "topic": "ASCII/EBCDIC",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "一个 ASCII 字符加上 1 位奇偶校验位后，传输时一个字符共占多少位？",
+  "options": [
+   "7 位",
+   "8 位",
+   "9 位",
+   "16 位"
+  ],
+  "answer": 1,
+  "explain": "ASCII 本身是 7 位编码，可再加 1 位奇校验或偶校验位用于检错，追加后共 8 位；EBCDIC 则本身就是 8 位编码。",
+  "ref": "L4 p025",
+  "stem_en": "After one parity bit is added to an ASCII character, how many bits does one character occupy during transmission?",
+  "options_en": [
+   "7 bits",
+   "8 bits",
+   "9 bits",
+   "16 bits"
+  ],
+  "explain_en": "ASCII itself is a 7-bit code, and one odd or even parity bit may be added for error detection, giving 8 bits in total; EBCDIC, by contrast, is an 8-bit code to begin with."
+ },
+ {
+  "id": "L4-050",
+  "lecture": "L4",
+  "topic": "十六进制",
+  "type": "mcq",
+  "difficulty": 1,
+  "stem": "十六进制数 3E 对应的十进制数是多少？",
+  "options": [
+   "54",
+   "56",
+   "62",
+   "63"
+  ],
+  "answer": 2,
+  "explain": "按位权展开：3×16¹＋E×16⁰，其中 E＝14，所以 3×16＋14＝48＋14＝62。",
+  "ref": "L4 p007",
+  "stem_en": "What is the decimal value of the hexadecimal number 3E?",
+  "options_en": [
+   "54",
+   "56",
+   "62",
+   "63"
+  ],
+  "explain_en": "Expanding by positional weights: 3×16¹ + E×16⁰, where E = 14, so 3×16 + 14 = 48 + 14 = 62."
+ },
+ {
+  "id": "L4-051",
+  "lecture": "L4",
+  "topic": "CRC",
+  "type": "fill",
+  "difficulty": 1,
+  "stem": "CRC 的全称是＿＿（填英文全称）。",
+  "answers": [
+   "cyclic redundancy check",
+   "Cyclic Redundancy Check",
+   "cyclic redundancy check (CRC)",
+   "Cyclic Redundancy Check (CRC)"
+  ],
+  "explain": "CRC = cyclic redundancy check（循环冗余校验），列在教材 Chapter 2「Error Codes（错误编码）」的学习目标中，用于检测数据在传输或存储中是否出错。",
+  "ref": "L4 p034",
+  "stem_en": "CRC stands for ______ (give the full English name).",
+  "answers_en": [
+   "cyclic redundancy check",
+   "Cyclic Redundancy Check",
+   "cyclic redundancy check (CRC)",
+   "Cyclic Redundancy Check (CRC)"
+  ],
+  "explain_en": "CRC = cyclic redundancy check; it appears among the learning objectives of Chapter 2, Error Codes, and is used to detect whether data has been corrupted during transmission or storage."
  },
  {
   "id": "L5-001",
@@ -2300,7 +4057,15 @@ window.QUESTION_BANK = [
    "响应更快，但精度无法确定",
    "结构简单且噪声更少，响应速度与模拟电路完全相同"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Compared with analog circuits, the characteristics of digital circuits are usually described as:",
+  "options_en": [
+   "More reliable (simpler circuits, less noise) with determinate accuracy, but slower response",
+   "More reliable with determinate accuracy, and faster response",
+   "Faster response, but accuracy cannot be determined",
+   "Simple structure with less noise, and response speed exactly the same as analog circuits"
+  ],
+  "explain_en": "The handbook summarizes three points for digital circuits: more reliable, give accuracy, but slow response — the third is actually a drawback and is the easiest to forget."
  },
  {
   "id": "L5-002",
@@ -2315,7 +4080,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Digital circuits respond faster than analog circuits and are therefore better suited to high-speed signals.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "Rule 3 in the handbook explicitly says “But slow response”: digital circuits are more reliable and more precise, but the price is slow response."
  },
  {
   "id": "L5-003",
@@ -2332,7 +4103,15 @@ window.QUESTION_BANK = [
    "输入、逻辑门、输出",
    "逻辑 0、逻辑 1、括号"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "According to the handbook, an “algebra” (such as the algebra of integers) must consist of which three parts?",
+  "options_en": [
+   "A set of elements, a set of operations, and postulates (axioms)",
+   "Variables, constants, and a truth table",
+   "Inputs, logic gates, and outputs",
+   "Logic 0, logic 1, and parentheses"
+  ],
+  "explain_en": "The three elements of an algebra are the set of elements (e.g. {0,1,2,…}), the set of operations (e.g. {+,-,*}), and the postulates (e.g. 0+x=x)."
  },
  {
   "id": "L5-004",
@@ -2349,7 +4128,15 @@ window.QUESTION_BANK = [
    "High = 5V = 0，Low = 0V = 1",
    "High = 2.5V = 1，Low = 5V = 0"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "In a binary logic circuit, what is the correspondence between logic values and voltages?",
+  "options_en": [
+   "High = 5V = 1, Low = 0V = 0",
+   "High = 0V = 1, Low = 5V = 0",
+   "High = 5V = 0, Low = 0V = 1",
+   "High = 2.5V = 1, Low = 5V = 0"
+  ],
+  "explain_en": "The handbook states explicitly that High = 5V = 1 and Low = 0V = 0; 5V and 0V are figures you must memorize."
  },
  {
   "id": "L5-005",
@@ -2363,7 +4150,12 @@ window.QUESTION_BANK = [
   "answers": [
    "5",
    "5V"
-  ]
+  ],
+  "stem_en": "In a binary logic circuit, the voltage corresponding to the high level (High) is ______ V (number only).",
+  "answers_en": [
+   "5"
+  ],
+  "explain_en": "High = 5V = logic 1; Low = 0V = logic 0."
  },
  {
   "id": "L5-006",
@@ -2380,7 +4172,15 @@ window.QUESTION_BANK = [
    "4",
    "32"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "How many rows does the truth table of a Boolean function with 4 input variables have?",
+  "options_en": [
+   "8",
+   "16",
+   "4",
+   "32"
+  ],
+  "explain_en": "n input variables correspond to 2ⁿ rows, so 4 variables give 2⁴ = 16 rows."
  },
  {
   "id": "L5-007",
@@ -2396,7 +4196,14 @@ window.QUESTION_BANK = [
    "8行",
    "八",
    "八行"
-  ]
+  ],
+  "stem_en": "When a truth table for 3 input variables is filled in binary order, the table has ______ rows.",
+  "answers_en": [
+   "8",
+   "8 rows",
+   "eight"
+  ],
+  "explain_en": "2³ = 8 rows; writing them in the order 000, 001, 010, 011, 100, 101, 110, 111 avoids missing a row."
  },
  {
   "id": "L5-008",
@@ -2413,7 +4220,15 @@ window.QUESTION_BANK = [
    "先算 b'·c，再对整体结果取反",
    "从左到右先算 a + b'·c 中的 OR，再与 c 相与"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Without parentheses, what is the order of operations in the Boolean expression a + b' · c?",
+  "options_en": [
+   "Compute b' first, then b'·c, and finally a + (b'·c)",
+   "Compute a + b' first, then (a + b')·c",
+   "Compute b'·c first, then invert the whole result",
+   "Work left to right: first the OR in a + b'·c, then AND with c"
+  ],
+  "explain_en": "Precedence from high to low is NOT ( ' ) > AND ( · ) > OR ( + ), so a + b'·c = a + ((b')·c)."
  },
  {
   "id": "L5-009",
@@ -2430,7 +4245,15 @@ window.QUESTION_BANK = [
    "a + b 与 b + a",
    "a·b 与 b·a"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Which of the following pairs of Boolean expressions is generally NOT equal?",
+  "options_en": [
+   "a·(b + c) and a·b + c",
+   "a·(b + c) and a·b + a·c",
+   "a + b and b + a",
+   "a·b and b·a"
+  ],
+  "explain_en": "a·(b+c) does OR first and then AND, while a·b+c does AND first and then OR; parentheses override the default precedence, so removing them at will changes the result."
  },
  {
   "id": "L5-010",
@@ -2447,7 +4270,15 @@ window.QUESTION_BANK = [
    "+ 表示 AND，· 表示 OR，' 表示 NOT",
    "' 表示 OR，+ 表示 NOT，· 表示 AND"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Which statement about the notation conventions for Boolean functions is correct?",
+  "options_en": [
+   "· denotes AND and may be omitted when there is no ambiguity (xy means x·y), + denotes OR, and ' denotes NOT",
+   "+ denotes arithmetic addition, · denotes arithmetic multiplication, and ' denotes taking the reciprocal",
+   "+ denotes AND, · denotes OR, and ' denotes NOT",
+   "' denotes OR, + denotes NOT, and · denotes AND"
+  ],
+  "explain_en": "AND is written · (omitted when unambiguous), OR is written +, and NOT is written ' or ¬; in Boolean algebra + is OR, not addition."
  },
  {
   "id": "L5-011",
@@ -2464,7 +4295,15 @@ window.QUESTION_BANK = [
    "其中一个是另一个的补函数",
    "两者都无法再用布尔代数化简"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "If two Boolean functions have exactly the same value on every row of the truth table, we can conclude that:",
+  "options_en": [
+   "The two functions are equivalent, but their Boolean expressions may differ",
+   "The two expressions must be identical word for word",
+   "One is the complement of the other",
+   "Neither of them can be simplified any further with Boolean algebra"
+  ],
+  "explain_en": "The truth table determines the function uniquely, but the expression is not unique; on p016 F3 = F4 is concluded precisely because the two columns are identical."
  },
  {
   "id": "L5-012",
@@ -2481,7 +4320,15 @@ window.QUESTION_BANK = [
    "xz + xy'",
    "x' + y'"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Simplifying F = x'y'z + x'yz + xy' gives:",
+  "options_en": [
+   "x'z + xy'",
+   "x'z + x'y",
+   "xz + xy'",
+   "x' + y'"
+  ],
+  "explain_en": "F = x'z(y' + y) + xy' = x'z + xy', which is exactly the algebraic proof of F3 = F4 in the handbook."
  },
  {
   "id": "L5-013",
@@ -2496,7 +4343,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "A Boolean function can only correspond to one unique Boolean expression, so different expressions mean different functions.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "The handbook stresses that the same function can be written with different expressions and that only the truth table is unique; F3 and F4 have different expressions yet are equal."
  },
  {
   "id": "L5-014",
@@ -2513,7 +4366,15 @@ window.QUESTION_BANK = [
    "x + y + z",
    "x'y'z'"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Given F = x'yz', its complement F' is:",
+  "options_en": [
+   "x + y' + z",
+   "x' + y + z'",
+   "x + y + z",
+   "x'y'z'"
+  ],
+  "explain_en": "F' = (x'yz')' = x + y' + (z')' = x + y' + z, expanding with DeMorgan and then removing the double primes with the involution law."
  },
  {
   "id": "L5-015",
@@ -2530,7 +4391,15 @@ window.QUESTION_BANK = [
    "(A + B + C)'",
    "A + B + C"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "(A·B·C)' equals:",
+  "options_en": [
+   "A' + B' + C'",
+   "A'·B'·C'",
+   "(A + B + C)'",
+   "A + B + C"
+  ],
+  "explain_en": "Complementing an AND form: invert the whole expression, add a prime to every variable, and turn AND into OR, i.e. (ABC)' = A'+B'+C'."
  },
  {
   "id": "L5-016",
@@ -2547,7 +4416,15 @@ window.QUESTION_BANK = [
    "Identity、Idempotent、Null、Involution、Redundancy",
    "AND、OR、NOT、NAND、NOR"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "The 5 Boolean algebra postulates listed in the handbook are:",
+  "options_en": [
+   "Closure, Identity, Commutativity, Distributivity, Complement",
+   "Closure, Absorption, Consensus, DeMorgan, Duality",
+   "Identity, Idempotent, Null, Involution, Redundancy",
+   "AND, OR, NOT, NAND, NOR"
+  ],
+  "explain_en": "The five postulates are closure, identity, commutativity, distributivity, and complement; absorption, consensus, and DeMorgan are theorems rather than postulates."
  },
  {
   "id": "L5-017",
@@ -2562,7 +4439,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "The identity law states that 0 is the identity element for OR and 1 is the identity element for AND.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "0 + x = x and 1·x = x: 0 and 1 leave the result unchanged under OR and AND respectively."
  },
  {
   "id": "L5-018",
@@ -2577,7 +4460,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "All theorems in Boolean algebra can be proved with truth tables and/or the postulates.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "The handbook says exactly that all theorems can be proved with TT and the postulates; this is a favorite true/false item."
  },
  {
   "id": "L5-019",
@@ -2592,7 +4481,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "The involution law (A')' = A also has a corresponding entry in the AND-format column of the basic identities table.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "In the table the AND format of Involution is written as None; only the OR column gives (A')' = A."
  },
  {
   "id": "L5-020",
@@ -2609,7 +4504,15 @@ window.QUESTION_BANK = [
    "A + (B + C) = (A + B) + C",
    "A·(B·C) = (A·B)·C"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Which of the following equalities is specific to Boolean algebra and does not hold in ordinary arithmetic?",
+  "options_en": [
+   "A + (B·C) = (A + B)·(A + C)",
+   "A·(B + C) = A·B + A·C",
+   "A + (B + C) = (A + B) + C",
+   "A·(B·C) = (A·B)·C"
+  ],
+  "explain_en": "In Boolean algebra OR also distributes over AND, whereas in arithmetic A + B·C and (A+B)(A+C) are not equal."
  },
  {
   "id": "L5-021",
@@ -2626,7 +4529,15 @@ window.QUESTION_BANK = [
    "B",
    "1"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "A + A·B simplifies to:",
+  "options_en": [
+   "A",
+   "A + B",
+   "B",
+   "1"
+  ],
+  "explain_en": "Absorption law A + AB = A: A absorbs the extra term that contains A. Choosing A+B means applying the redundancy law to the wrong object."
  },
  {
   "id": "L5-022",
@@ -2643,7 +4554,15 @@ window.QUESTION_BANK = [
    "A·B",
    "A' + B"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "A + A'·B simplifies to:",
+  "options_en": [
+   "A + B",
+   "A",
+   "A·B",
+   "A' + B"
+  ],
+  "explain_en": "Redundancy law A + A'B = A + B: the output is true when A is true, and otherwise B decides."
  },
  {
   "id": "L5-023",
@@ -2660,7 +4579,15 @@ window.QUESTION_BANK = [
    "A'·C",
    "三项都不能删"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "In the expression A·B + A'·C + B·C, which redundant term can be deleted?",
+  "options_en": [
+   "B·C",
+   "A·B",
+   "A'·C",
+   "None of the three can be deleted"
+  ],
+  "explain_en": "Consensus law AB + A'C + BC = AB + A'C: once AB and A'C are present, BC is redundant."
  },
  {
   "id": "L5-024",
@@ -2677,7 +4604,15 @@ window.QUESTION_BANK = [
    "零律（Null/Dominance）",
    "幂等律（Idempotent）"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "When proving A + AB = A, going from (A·1) + (A·B) to A·(1 + B) uses which law?",
+  "options_en": [
+   "Distributive law",
+   "Identity law",
+   "Null (dominance) law",
+   "Idempotent law"
+  ],
+  "explain_en": "This step applies distributivity in reverse: A·1 + A·B = A·(1 + B); the Null law is only needed in the next step, 1 + B = 1."
  },
  {
   "id": "L5-025",
@@ -2694,7 +4629,15 @@ window.QUESTION_BANK = [
    "先去 1 和 0",
    "先用幂等律去掉重复项"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "In the simplification strategy given in the handbook, what should be done first?",
+  "options_en": [
+   "Factor or group first",
+   "First pair complementary terms to eliminate X + X'",
+   "First remove the 1s and 0s",
+   "First use the idempotent law to drop duplicate terms"
+  ],
+  "explain_en": "The order is: group/factor → pair complementary terms → remove 1s and 0s → use the idempotent law to drop duplicates."
  },
  {
   "id": "L5-026",
@@ -2711,7 +4654,15 @@ window.QUESTION_BANK = [
    "A·B + B",
    "A'·B + A·B'"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Using the “multiply by 1” trick, A = A·(B + B') expands to:",
+  "options_en": [
+   "A·B + A·B'",
+   "A + A·B",
+   "A·B + B",
+   "A'·B + A·B'"
+  ],
+  "explain_en": "Multiplying by 1 means A = A(B + B') = AB + AB', introducing a new variable through distributivity to create complementary terms that cancel."
  },
  {
   "id": "L5-027",
@@ -2726,7 +4677,13 @@ window.QUESTION_BANK = [
    "(A+B)(A+B')",
    "(A+B)·(A+B')",
    "(A + B)(A + B')"
-  ]
+  ],
+  "stem_en": "Using the “add 0” trick: A = A + 0 = A + (B·B') = ______ .",
+  "answers_en": [
+   "(A+B)(A+B')",
+   "(A + B)(A + B')"
+  ],
+  "explain_en": "A + B·B' = (A+B)(A+B'), using distributivity of OR over AND to turn adding 0 into a product of two sum terms."
  },
  {
   "id": "L5-028",
@@ -2741,7 +4698,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "In ordinary arithmetic, A + (B·C) and (A + B)·(A + C) are equal.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "In arithmetic the two are not equal; only Boolean algebra satisfies distributivity in both directions, which is the biggest difference between Boolean algebra and arithmetic."
  },
  {
   "id": "L5-029",
@@ -2757,7 +4720,13 @@ window.QUESTION_BANK = [
    "{0, 1}",
    "{0、1}",
    "0,1"
-  ]
+  ],
+  "stem_en": "The element set (Element Set) of Boolean algebra is B = ______ .",
+  "answers_en": [
+   "{0,1}",
+   "{0, 1}"
+  ],
+  "explain_en": "The element set is only {0,1}, and the operation set is {·, +, ¬} (AND, OR, NOT)."
  },
  {
   "id": "L5-030",
@@ -2773,7 +4742,14 @@ window.QUESTION_BANK = [
    "集合B",
    "集合 B",
    "B集合"
-  ]
+  ],
+  "stem_en": "Closure requires that for every pair x, y in set B, both x + y and x·y must still lie in ______ .",
+  "answers_en": [
+   "B",
+   "set B",
+   "the set B"
+  ],
+  "explain_en": "Both closure statements must be memorized as a pair: x + y belongs to B and x·y belongs to B."
  },
  {
   "id": "L5-031",
@@ -2790,7 +4766,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 1,
   "explain": "3 变量共 2³=8 行。第 iii 列 y+z 在 y=z=0 时为 0，其余为 1；第 iv 列 x·(y+z) 依次为 0,0,0,0,0,1,1,1；第 v 列 x·y 依次为 0,0,0,0,0,0,1,1；第 vi 列 x·z 依次为 0,0,0,0,0,1,0,1；第 vii 列 (x·y)+(x·z) 依次为 0,0,0,0,0,1,1,1。第 iv 与第 vii 列逐行相同、各有 3 个 1，故 x·(y+z)=x·y+x·z，分配律得证。",
-  "ref": "L5 p012"
+  "ref": "L5 p012",
+  "stem_en": "To prove x·(y+z) = x·y + x·z, a truth table with 7 columns and 8 rows is built using the columns i) x, ii) y, iii) y+z, iv) x·(y+z), v) x·y, vi) x·z, vii) (x·y)+(x·z), with the 8 rows running from 000 to 111. Comparing column iv with column vii, which conclusion is correct?",
+  "options_en": [
+   "Column iv has 3 ones and column vii has 4 ones; the two columns agree only in the three rows where x=1 and differ in the rest, so the equality does not hold",
+   "Columns iv and vii each have 3 ones and are identical row by row across all 8 rows, so x·(y+z)=x·y+x·z holds",
+   "Columns iv and vii agree only in the three rows where x=1 and differ in all four rows where x=0, so the equality does not hold",
+   "The two columns agree only in row 000 and differ in the other seven rows, which shows that distributivity holds only for some inputs"
+  ],
+  "explain_en": "Three variables give 2³ = 8 rows. Column iii, y+z, is 0 when y=z=0 and 1 otherwise; column iv, x·(y+z), reads 0,0,0,0,0,1,1,1; column v, x·y, reads 0,0,0,0,0,0,1,1; column vi, x·z, reads 0,0,0,0,0,1,0,1; column vii, (x·y)+(x·z), reads 0,0,0,0,0,1,1,1. Columns iv and vii are identical row by row and each has 3 ones, so x·(y+z)=x·y+x·z and distributivity is proved."
  },
  {
   "id": "L5-032",
@@ -2807,7 +4791,266 @@ window.QUESTION_BANK = [
   ],
   "answer": 2,
   "explain": "p007 的图形约定：D 形门是 AND 门，输入 x、y，输出 x·y（也可写 xy）；盾形门是 OR 门，输出 x+y；三角形带小圆圈是 NOT/反相器，输出 x'（或 ¬x）。三种形状与运算不能对调。",
-  "ref": "L5 p007"
+  "ref": "L5 p007",
+  "stem_en": "The handbook uses three symbols for the three basic logic operations. Which mapping of “symbol shape — operation — output expression” is entirely correct?",
+  "options_en": [
+   "D shape — OR — x+y; shield shape — AND — x·y; triangle with a small circle — NOT — x'",
+   "D shape — AND — x·y; shield shape — NOT — x'; triangle with a small circle — OR — x+y",
+   "D shape — AND — x·y; shield shape — OR — x+y; triangle with a small circle — NOT — x'",
+   "D shape — NOT — x'; shield shape — OR — x+y; triangle with a small circle — AND — x·y"
+  ],
+  "explain_en": "The symbol conventions on p007: the D-shaped gate is AND, with inputs x and y and output x·y (also written xy); the shield-shaped gate is OR, output x+y; the triangle with a small circle is NOT/inverter, output x' (or ¬x). The three shapes and operations cannot be swapped."
+ },
+ {
+  "id": "L5-033",
+  "lecture": "L5",
+  "topic": "求补函数",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "已知布尔函数 F = x'y + z，则其补函数 F' 为？",
+  "options": [
+   "(x' + y)·z'",
+   "(x + y')·z'",
+   "(x + y') + z'",
+   "x'·y'·z'"
+  ],
+  "answer": 1,
+  "explain": "求补是对整个函数取反：F' = (x'y + z)'。先用 DeMorgan 把最外层的 OR 变成 AND，得 (x'y)'·z'；再对 (x'y)' 用一次 DeMorgan，得 (x + y')·z'。",
+  "ref": "L5 p018",
+  "stem_en": "Given the Boolean function F = x'y + z, its complement F' is:",
+  "options_en": [
+   "(x' + y)·z'",
+   "(x + y')·z'",
+   "(x + y') + z'",
+   "x'·y'·z'"
+  ],
+  "explain_en": "Complementing means inverting the whole function: F' = (x'y + z)'. DeMorgan first turns the outer OR into an AND, giving (x'y)'·z'; applying DeMorgan again to (x'y)' gives (x + y')·z'."
+ },
+ {
+  "id": "L5-034",
+  "lecture": "L5",
+  "topic": "DeMorgan 定理",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "[(A + B)·(C + D)]' 等于？",
+  "options": [
+   "A' + B' + C' + D'",
+   "A'·B'·C'·D'",
+   "A'·B' + C'·D'",
+   "(A' + B')·(C' + D')"
+  ],
+  "answer": 2,
+  "explain": "整体取反后，乘变加：[(A+B)(C+D)]' = (A+B)' + (C+D)'；再对每个或项用 DeMorgan，得 A'B' + C'D'。",
+  "ref": "L5 p018",
+  "stem_en": "[(A + B)·(C + D)]' equals:",
+  "options_en": [
+   "A' + B' + C' + D'",
+   "A'·B'·C'·D'",
+   "A'·B' + C'·D'",
+   "(A' + B')·(C' + D')"
+  ],
+  "explain_en": "Inverting the whole expression turns the product into a sum: [(A+B)(C+D)]' = (A+B)' + (C+D)'; applying DeMorgan to each sum term then gives A'B' + C'D'."
+ },
+ {
+  "id": "L5-035",
+  "lecture": "L5",
+  "topic": "布尔代数定理",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "手册把布尔代数定理分为 A–F 六组，其中 C) 组是？",
+  "options": [
+   "Basic Identities（基本恒等式）",
+   "De Morgan（德摩根定理）",
+   "Simplification (Redundancy) Laws（化简/冗余律）",
+   "Duality Principle（对偶原理）"
+  ],
+  "answer": 2,
+  "explain": "六组依次为：A) Basic Identities；B) Commutative, Associative, Distributive；C) Simplification (Redundancy) Laws；D) De Morgan；E) Duality Principle；F) Shannon's Expansion。",
+  "ref": "L5 p023",
+  "stem_en": "The handbook divides the Boolean algebra theorems into six groups A–F. Which group is C)?",
+  "options_en": [
+   "Basic Identities",
+   "De Morgan",
+   "Simplification (Redundancy) Laws",
+   "Duality Principle"
+  ],
+  "explain_en": "The six groups in order are: A) Basic Identities; B) Commutative, Associative, Distributive; C) Simplification (Redundancy) Laws; D) De Morgan; E) Duality Principle; F) Shannon's Expansion."
+ },
+ {
+  "id": "L5-036",
+  "lecture": "L5",
+  "topic": "基本恒等式",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "基本恒等式表中，Null / Dominance（零律/支配律）的 OR 格式与 AND 格式分别是？",
+  "options": [
+   "A + 0 = A；A · 1 = A",
+   "A + A = A；A · A = A",
+   "A + A' = 1；A · A' = 0",
+   "A + 1 = 1；A · 0 = 0"
+  ],
+  "answer": 3,
+  "explain": "Null/Dominance 是 +1 与 ·0（结果被支配为 1 或 0）；Identity 是 +0 与 ·1（结果不变），两组最易混。A+A=A、A·A=A 是幂等律，A+A'=1、A·A'=0 是互补律。",
+  "ref": "L5 p024",
+  "stem_en": "In the basic identities table, what are the OR and AND forms of the Null / Dominance law respectively?",
+  "options_en": [
+   "A + 0 = A; A · 1 = A",
+   "A + A = A; A · A = A",
+   "A + A' = 1; A · A' = 0",
+   "A + 1 = 1; A · 0 = 0"
+  ],
+  "explain_en": "Null/Dominance is +1 and ·0 (the result is dominated to 1 or 0); Identity is +0 and ·1 (the result is unchanged), and these two are the easiest to confuse. A+A=A and A·A=A are idempotent, while A+A'=1 and A·A'=0 are complement."
+ },
+ {
+  "id": "L5-037",
+  "lecture": "L5",
+  "topic": "吸收律",
+  "type": "mcq",
+  "difficulty": 1,
+  "stem": "A·(A + B) 化简后的结果是？",
+  "options": [
+   "A",
+   "A + B",
+   "B",
+   "A·B"
+  ],
+  "answer": 0,
+  "explain": "吸收律 A·(A+B) = A。也可展开验证：A·A + A·B = A + A·B = A，先用幂等律再用吸收律。",
+  "ref": "L5 p026",
+  "stem_en": "A·(A + B) simplifies to:",
+  "options_en": [
+   "A",
+   "A + B",
+   "B",
+   "A·B"
+  ],
+  "explain_en": "Absorption law: A·(A+B) = A. Expanding also verifies it: A·A + A·B = A + A·B = A, using idempotence first and absorption second."
+ },
+ {
+  "id": "L5-038",
+  "lecture": "L5",
+  "topic": "冗余律",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "化简：A·(A' + B) = ＿＿。",
+  "answers": [
+   "A·B",
+   "AB",
+   "A*B",
+   "A.B",
+   "A · B"
+  ],
+  "explain": "冗余律 A·(A'+B) = A·B：A 为真时 A'＝0，输出由 B 决定；A 为假时输出为 0。展开即 A·A' + A·B = 0 + A·B＝A·B。",
+  "ref": "L5 p026",
+  "stem_en": "Simplify: A·(A' + B) = ______.",
+  "answers_en": [
+   "A·B",
+   "AB",
+   "A*B",
+   "A.B",
+   "A · B"
+  ],
+  "explain_en": "Redundancy law: A·(A'+B) = A·B. When A is true, A' = 0 and the output is determined by B; when A is false the output is 0. Expanding gives A·A' + A·B = 0 + A·B = A·B."
+ },
+ {
+  "id": "L5-039",
+  "lecture": "L5",
+  "topic": "共识律",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "在 (A + B)·(A' + C)·(B + C) 中，按共识律可删去的冗余项是？",
+  "options": [
+   "(B + C)",
+   "(A + B)",
+   "(A' + C)",
+   "三项都不能删"
+  ],
+  "answer": 0,
+  "explain": "共识律的 POS 形式为 (A+B)(A'+C)(B+C) = (A+B)(A'+C)：当 (A+B) 与 (A'+C) 已存在时，(B+C) 是多余的第三项。",
+  "ref": "L5 p026",
+  "stem_en": "In (A + B)·(A' + C)·(B + C), which redundant term can be deleted according to the consensus law?",
+  "options_en": [
+   "(B + C)",
+   "(A + B)",
+   "(A' + C)",
+   "None of the three can be deleted"
+  ],
+  "explain_en": "The POS form of the consensus law is (A+B)(A'+C)(B+C) = (A+B)(A'+C): once (A+B) and (A'+C) are present, (B+C) is the redundant third term."
+ },
+ {
+  "id": "L5-040",
+  "lecture": "L5",
+  "topic": "化简证明",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "证明 A·(A + B) = A 时，由 A·A + A·B 得到 A + A·B 用的是哪条定律？",
+  "options": [
+   "分配律（Distributive）",
+   "零律（Null/Dominance）",
+   "吸收律（Absorption）",
+   "幂等律（Idempotent）"
+  ],
+  "answer": 3,
+  "explain": "完整链条：A·(A+B) = A·A + A·B（分配律）→ A + A·B（幂等律 A·A＝A）→ A（吸收律）。题目问的是中间这一步。",
+  "ref": "L5 p027",
+  "stem_en": "When proving A·(A + B) = A, which law is used to go from A·A + A·B to A + A·B?",
+  "options_en": [
+   "Distributive law",
+   "Null/Dominance law",
+   "Absorption law",
+   "Idempotent law"
+  ],
+  "explain_en": "The full chain is A·(A+B) = A·A + A·B (distributive) → A + A·B (idempotent, A·A = A) → A (absorption). The question asks about the middle step."
+ },
+ {
+  "id": "L5-041",
+  "lecture": "L5",
+  "topic": "真值表证明",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "按手册，用真值表证明布尔等式时，Step 1 应当做什么？",
+  "options": [
+   "先为等式左右两边各建一列结果",
+   "先按二进制顺序列出所有输入组合",
+   "确认等式中有多少个变量",
+   "先比较左右两列是否逐行相同"
+  ],
+  "answer": 2,
+  "explain": "手册的三步是：Step 1 识别变量个数；Step 2 建表并列出每种输入组合；Step 3 为每一个项增加一列。最后左右两列逐行相同，等式即成立。",
+  "ref": "L5 p011",
+  "stem_en": "According to the handbook, what should be done in Step 1 when proving a Boolean equality with a truth table?",
+  "options_en": [
+   "First build one result column for each side of the equality",
+   "First list all input combinations in binary order",
+   "Identify how many variables the equality contains",
+   "First compare whether the two columns agree row by row"
+  ],
+  "explain_en": "The handbook's three steps are: Step 1 identify the number of variables; Step 2 build the table and list every input combination; Step 3 add one column for each term. The equality holds once the left and right columns agree row by row."
+ },
+ {
+  "id": "L5-042",
+  "lecture": "L5",
+  "topic": "逻辑电路",
+  "type": "mcq",
+  "difficulty": 1,
+  "stem": "按手册，二值逻辑电路（two-value logic circuit）的主要优点是什么？",
+  "options": [
+   "它的电压更高，因此抗干扰能力最强",
+   "它不需要电源，可直接由输入信号驱动",
+   "它有数学模型——布尔代数，可辅助逻辑电路的设计、分析与化简",
+   "它只能实现加法运算，所以结构最简单"
+  ],
+  "answer": 2,
+  "explain": "p005 给出两条：二值逻辑电路有数学模型——布尔代数；布尔代数有助于逻辑电路的设计、分析与化简。",
+  "ref": "L5 p005",
+  "stem_en": "According to the handbook, what is the main advantage of a two-value logic circuit?",
+  "options_en": [
+   "Its higher voltage gives it the strongest noise immunity",
+   "It needs no power supply and can be driven directly by the input signals",
+   "It has a mathematical model, Boolean algebra, which assists in designing, analyzing and simplifying logic circuits",
+   "It can only perform addition, so its structure is the simplest"
+  ],
+  "explain_en": "p005 gives two points: a two-value logic circuit has a mathematical model, Boolean algebra; and Boolean algebra assists in the design, analysis and simplification of logic circuits."
  },
  {
   "id": "L6-001",
@@ -2824,7 +5067,15 @@ window.QUESTION_BANK = [
    "使卡诺图里 1 的个数最少",
    "使真值表的行数最少"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "As defined in this lecture, the goal of Boolean function simplification is:",
+  "options_en": [
+   "To minimize the number of literals in the SOP expression",
+   "To minimize the number of product terms, no matter how many literals there are",
+   "To minimize the number of 1s in the K-map",
+   "To minimize the number of truth-table rows"
+  ],
+  "explain_en": "The Objective in the handbook is explicit: the minimum number of literals, i.e. the fewest occurrences of variables such as x, y, and z. The criterion is neither the fewest terms nor the gate count itself."
  },
  {
   "id": "L6-002",
@@ -2841,7 +5092,15 @@ window.QUESTION_BANK = [
    "x + y + z",
    "x'yz + xz"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "For the three variables x, y, z, which of the following is a valid minterm?",
+  "options_en": [
+   "x'yz'",
+   "x'y",
+   "x + y + z",
+   "x'yz + xz"
+  ],
+  "explain_en": "A minterm requires every variable (true or complemented) to appear exactly once, joined by AND. x'y is missing a variable, x+y+z is a sum term (the shape of a maxterm), and x'yz + xz is not a single product term."
  },
  {
   "id": "L6-003",
@@ -2858,7 +5117,15 @@ window.QUESTION_BANK = [
    "X' + Y'",
    "X' · Y"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "In the comparison table for the two variables X and Y, the maxterm corresponding to the input combination X = 0, Y = 1 is:",
+  "options_en": [
+   "X + Y'",
+   "X' + Y",
+   "X' + Y'",
+   "X' · Y"
+  ],
+  "explain_en": "In the same row each variable of the maxterm takes the opposite form from the minterm: the minterm of that row is X'Y, so the maxterm is X + Y'. Maxterms are joined by OR, so an AND term such as X'·Y never appears."
  },
  {
   "id": "L6-004",
@@ -2875,7 +5142,15 @@ window.QUESTION_BANK = [
    "mᵢ · Mᵢ = 1",
    "mᵢ + Mᵢ = 0"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "For the same index i, the relationship between the minterm mᵢ and the maxterm Mᵢ is:",
+  "options_en": [
+   "mᵢ' = Mᵢ",
+   "mᵢ = Mᵢ",
+   "mᵢ · Mᵢ = 1",
+   "mᵢ + Mᵢ = 0"
+  ],
+  "explain_en": "On the same input row every variable takes the opposite form, so the two are complements of each other: mᵢ' = Mᵢ. For example (X'Y)' = X + Y', which is exactly the maxterm of that row."
  },
  {
   "id": "L6-005",
@@ -2892,7 +5167,15 @@ window.QUESTION_BANK = [
    "SOP 与 POS 收集的是同一组最小项，只是括号位置不同",
    "SOP 只能用于 NOR 电路，POS 只能用于 NAND 电路"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Which statement about SOP and POS is correct?",
+  "options_en": [
+   "SOP ORs the minterms that make the output 1; POS ANDs the maxterms that make the output 0",
+   "SOP ANDs the minterms that make the output 0; POS ORs the maxterms that make the output 1",
+   "SOP and POS collect the same set of minterms, only the brackets differ",
+   "SOP can only be used for NOR circuits and POS only for NAND circuits"
+  ],
+  "explain_en": "Handbook: the minterms list every input combination that makes the output 1 (the set of 1s), and the maxterms list the combinations that make the output 0 (the set of 0s). NOR-based circuits merely prefer POS; they are not restricted to it."
  },
  {
   "id": "L6-006",
@@ -2909,7 +5192,15 @@ window.QUESTION_BANK = [
    "AND-OR 两级电路",
    "只含异或门的电路"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "According to the handbook, which type of circuit is simpler to implement in POS (product-of-sums) form?",
+  "options_en": [
+   "NOR-based circuits",
+   "NAND-based circuits",
+   "AND-OR two-level circuits",
+   "Circuits containing only XOR gates"
+  ],
+  "explain_en": "POS is an OR-AND structure and matches NOR gates naturally; the handbook example says POS is simpler for NOR-based circuits, while AND-OR and NAND circuits are closer to SOP."
  },
  {
   "id": "L6-007",
@@ -2926,7 +5217,15 @@ window.QUESTION_BANK = [
    "Σm(0,1,2)，ΠM(3)",
    "Σm(1,2)，ΠM(0,3)"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "For the two-variable function F(x,y) = x + y, the Σm and ΠM representations are respectively:",
+  "options_en": [
+   "Σm(1,2,3), ΠM(0)",
+   "Σm(1,2,3), ΠM(0,1,2,3)",
+   "Σm(0,1,2), ΠM(3)",
+   "Σm(1,2), ΠM(0,3)"
+  ],
+  "explain_en": "The equivalent SOP form of F = x+y is x'y + xy' + xy, i.e. m1, m2, m3. Only the row x=0, y=0 makes the output 0, and its maxterm is M0, so ΠM contains only 0."
  },
  {
   "id": "L6-008",
@@ -2935,7 +5234,7 @@ window.QUESTION_BANK = [
   "type": "mcq",
   "difficulty": 2,
   "stem": "在二变量维恩图中，被选中的最小项集合为 { ab, ab', a'b }，它对应的布尔函数化简后是：",
-  "explain": "ab + ab' + a'b = a(b + b') + a'b = a + a'b = a + b，其中 ab 是冗余项。手册第 4 个例子直接给出该结果。",
+  "explain": "ab + ab' + a'b = a(b + b') + a'b = a + a'b = a + b；ab 这一格同时被 a 组与 b 组覆盖（共用格），删掉 ab 项就只剩 a⊕b，得不到 a+b。",
   "ref": "L6 p011",
   "options": [
    "a + b",
@@ -2943,7 +5242,15 @@ window.QUESTION_BANK = [
    "a'b'",
    "a' + b"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "In the two-variable Venn diagram, the selected set of minterms is { ab, ab', a'b }; the corresponding Boolean function simplifies to:",
+  "options_en": [
+   "a + b",
+   "ab",
+   "a'b'",
+   "a' + b"
+  ],
+  "explain_en": "ab + ab' + a'b = a(b + b') + a'b = a + a'b = a + b; the cell ab is covered by both the a group and the b group (a shared cell), and deleting the ab term would leave only a⊕b, which is not a+b."
  },
  {
   "id": "L6-009",
@@ -2960,7 +5267,15 @@ window.QUESTION_BANK = [
    "无法处理 SOP 形式",
    "必须先全部用德摩根定律变形"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "The main disadvantage of the K-map (Karnaugh map) pointed out in the handbook is:",
+  "options_en": [
+   "It only applies to functions with at most 5 or 6 variables",
+   "It only applies to single-variable functions",
+   "It cannot handle the SOP form",
+   "Every expression must first be transformed with DeMorgan's laws"
+  ],
+  "explain_en": "The K-map's advantage is that it is very easy with visual assistance; its disadvantage is that it is limited to functions of at most five or six variables. It handles both SOP and POS and needs no prior DeMorgan transformation."
  },
  {
   "id": "L6-010",
@@ -2977,7 +5292,15 @@ window.QUESTION_BANK = [
    "共 9 格，组的大小可以是 1、3、9 格",
    "共 6 格，组的大小只能是 1、2、4 格"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Which statement about the three-variable K-map is correct?",
+  "options_en": [
+   "It has 8 cells in total, and a group can only be 1, 2, 4, or 8 cells",
+   "It has 8 cells in total, and a group can be 1, 2, 3, 4, or 8 cells",
+   "It has 9 cells in total, and a group can be 1, 3, or 9 cells",
+   "It has 6 cells in total, and a group can only be 1, 2, or 4 cells"
+  ],
+  "explain_en": "An n-variable K-map has 2ⁿ cells, so three variables give 8 cells (2×4 or 4×2). Group sizes must be powers of 2, so a 3-cell group is invalid."
  },
  {
   "id": "L6-011",
@@ -2994,7 +5317,15 @@ window.QUESTION_BANK = [
    "行列各标 8 个取值，共 16 格",
    "必须画成 3 行 3 列，共 9 格"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Which statement about how to draw a three-variable K-map is correct?",
+  "options_en": [
+   "You can use xy as the column labels and z as the row label, or yz as the column labels and x as the row label; as long as Gray code order is used, the result is the same",
+   "Only xy as the column labels and z as the row label works; drawing it the other way round gives wrong results",
+   "Label 8 values on the rows and on the columns, for 16 cells in total",
+   "It must be drawn as 3 rows by 3 columns, 9 cells in total"
+  ],
+  "explain_en": "The same worked example in the handbook gives two layouts: columns=xy, rows=z and columns=yz, rows=x, with rows and columns both ordered 00, 01, 11, 10; the simplification result is identical."
  },
  {
   "id": "L6-012",
@@ -3011,7 +5342,15 @@ window.QUESTION_BANK = [
    "把 3 个相邻的 1 圈成一个 3 格组",
    "为了把圈画大，把一个 0 也圈进 4 格组"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Which of the following K-map groupings complies with the five grouping rules?",
+  "options_en": [
+   "Circling the leftmost column and the rightmost column into one 4-cell group (wrapping across the left and right edges)",
+   "Circling two diagonally related 1s into one 2-cell group",
+   "Circling 3 adjacent 1s into one 3-cell group",
+   "Including a 0 in a 4-cell group so that the circle can be drawn larger"
+  ],
+  "explain_en": "Rule 5 allows wrapping around the edges, so the leftmost and rightmost columns are geometrically adjacent. Diagonals do not count as adjacent, group sizes must be powers of 2, and a group may not contain a 0, so the other three options all violate the rules."
  },
  {
   "id": "L6-013",
@@ -3028,7 +5367,15 @@ window.QUESTION_BANK = [
    "f = z' + y",
    "f = x' + z"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "In a certain three-variable K-map (column labels 00, 01, 11, 10; row labels x = 0/1), all four cells of the x = 0 row are 1, and in the x = 1 row only the 00 and 10 columns are 1. Simplifying with two groups as in the handbook gives:",
+  "options_en": [
+   "f = x' + z'",
+   "f = x' + y'",
+   "f = z' + y",
+   "f = x' + z"
+  ],
+  "explain_en": "The whole x = 0 row of 4 cells merges to x'; the 00 and 10 columns share z = 0 and, wrapping around the left and right edges, form a 4-cell group giving z'. Hence f = x' + z'; you can verify that the cell x=1, y=0, z=1 is 0."
  },
  {
   "id": "L6-014",
@@ -3045,7 +5392,15 @@ window.QUESTION_BANK = [
    "格 xy 是无关项，所以可以被任意圈",
    "必须删掉其中一个组，否则不能得到 x + y"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "When simplifying f(x,y) = x + y, the cell xy is circled by both the “x = 1 column” group and the “y = 1 row” group. This shows that:",
+  "options_en": [
+   "Groups may overlap and the same 1 may belong to several groups; this is the normal way to obtain the simplest result",
+   "The grouping is wrong; each 1 may be circled only once",
+   "The cell xy is a don't-care, so it may be circled arbitrarily",
+   "One of the two groups must be deleted, otherwise x + y cannot be obtained"
+  ],
+  "explain_en": "The handbook stresses that each minterm may belong to more than one group but must belong to at least one. Here the two groups share the xy cell, which is what makes it possible to read both G1 = x and G2 = y."
  },
  {
   "id": "L6-015",
@@ -3062,7 +5417,15 @@ window.QUESTION_BANK = [
    "f = z'",
    "f = x + z"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "On the K-map, f(x,y,z) = x'y'z + x'yz + xy'z + xyz is circled as a single 4-cell group; the simplified result is:",
+  "options_en": [
+   "f = z",
+   "f = x'z",
+   "f = z'",
+   "f = x + z"
+  ],
+  "explain_en": "A 4-cell group eliminates 2 variables (x and y); the common part of the four cells is z = 1, so f = z. It also follows from x'z(y'+y) + xz(y'+y) = (x'+x)z = z."
  },
  {
   "id": "L6-016",
@@ -3079,7 +5442,15 @@ window.QUESTION_BANK = [
    "f₂ = x'z + x'y，AND 门由 3 个减为 2 个",
    "f₂ = z + xy'，只需 1 个 AND 门"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "After simplifying f₂ = x'y'z + x'yz + xy', which description is correct?",
+  "options_en": [
+   "f₂ = x'z + xy', and the number of AND gates drops from 3 to 2",
+   "f₂ = x'z + xy', and the number of gates is the same as before",
+   "f₂ = x'z + x'y, and the number of AND gates drops from 3 to 2",
+   "f₂ = z + xy', requiring only 1 AND gate"
+  ],
+  "explain_en": "Factoring x' out of the first two product terms gives x'(y'z + yz) = x'z (complement law), so f₂ = x'z + xy', which uses 2 AND gates plus 1 OR gate instead of the original 3 AND gates."
  },
  {
   "id": "L6-017",
@@ -3094,7 +5465,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "In a K-map, two diagonally related 1s can be circled as one group, because they also count as adjacent.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "Grouping only allows cells adjacent up, down, left, and right (including edge wrap); diagonals do not count as adjacent. Two diagonal cells usually differ in 2 bits, so circling them cannot produce a correct product term."
  },
  {
   "id": "L6-018",
@@ -3109,7 +5486,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "As long as the number of 1s in a group is a power of 2, including a few 0s in the circle does not affect the validity of the group.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "Rule 1 is that a group may contain only 1s, never a 0. Including a 0 makes the product term read out cover cells where the original function is 0, so the result is no longer equivalent."
  },
  {
   "id": "L6-019",
@@ -3124,7 +5507,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "In a K-map each minterm may belong to more than one group, but each minterm must belong to at least one group.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "These are exactly the two principles the handbook says must be remembered: overlap is allowed, but no 1 may be left uncircled. An uncircled 1 makes the simplified result miss a term."
  },
  {
   "id": "L6-020",
@@ -3139,7 +5528,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "A Venn diagram with n variables has 2ⁿ regions, and this number of regions agrees with the number of truth-table rows and the number of K-map cells.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "Each region of a Venn diagram is one minterm, and n variables give 2ⁿ minterms, so the number of regions, truth-table rows, and K-map cells are all 2ⁿ."
  },
  {
   "id": "L6-021",
@@ -3154,7 +5549,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "The row and column labels of a K-map should be arranged in binary order 00, 01, 10, 11, so that adjacent cells differ in only one bit.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "The correct order is the Gray code 00, 01, 11, 10. In binary order, 01 and 10 differ in two bits yet would be treated as adjacent, which breaks both grouping and reading the terms."
  },
  {
   "id": "L6-022",
@@ -3169,7 +5570,15 @@ window.QUESTION_BANK = [
    "0",
    "逻辑 0",
    "常量 0"
-  ]
+  ],
+  "stem_en": "In a two-variable Venn diagram, if no minterm is selected (the empty set), the Boolean function represented is ______ .",
+  "answers_en": [
+   "0",
+   "zero",
+   "logic 0",
+   "constant 0"
+  ],
+  "explain_en": "Example 5 in the handbook: the empty set → 0; conversely, the full set selecting all 4 minterms → 1."
  },
  {
   "id": "L6-023",
@@ -3185,7 +5594,13 @@ window.QUESTION_BANK = [
    "三",
    "3 个",
    "3个"
-  ]
+  ],
+  "stem_en": "When one group in a K-map covers 8 adjacent 1s (an 8-cell group), it can eliminate ______ variables.",
+  "answers_en": [
+   "3",
+   "three"
+  ],
+  "explain_en": "A group of 2ᵏ cells eliminates k variables: 8 = 2³, so 3 variables; 2 cells eliminate 1, 4 cells eliminate 2, and 16 cells eliminate 4."
  },
  {
   "id": "L6-024",
@@ -3194,14 +5609,20 @@ window.QUESTION_BANK = [
   "type": "fill",
   "difficulty": 2,
   "stem": "把 x(y + z) + xy 化简后得到的最简结果是 ____。",
-  "explain": "展开得 xy + xz + xy，两个 xy 用冗余律合并成一个，再提出 x 得 x(y+z)。",
+  "explain": "展开得 xy + xz + xy；xy + xy = xy（幂等律，课件把它列在 redundancy law 下），再提出 x 得 x(y+z)。",
   "ref": "L6 p005",
   "answers": [
    "x(y+z)",
    "x(y + z)",
    "x·(y+z)",
    "x（y+z）"
-  ]
+  ],
+  "stem_en": "Simplifying x(y + z) + xy gives the simplest result ______ .",
+  "answers_en": [
+   "x(y+z)",
+   "x(y + z)"
+  ],
+  "explain_en": "Expanding gives xy + xz + xy; xy + xy = xy (idempotent law, listed under redundancy law in the slides), and factoring out x gives x(y+z)."
  },
  {
   "id": "L6-025",
@@ -3218,7 +5639,252 @@ window.QUESTION_BANK = [
    "AND-OR（与或）",
    "与-或",
    "and-or"
-  ]
+  ],
+  "stem_en": "The sum-of-minterms (SOP) form maps most directly onto ______ circuits (give the two-level gate type, e.g. “AND-OR”).",
+  "answers_en": [
+   "AND-OR",
+   "AND-OR circuit",
+   "AND-OR circuits"
+  ],
+  "explain_en": "The handbook calls SOP hardware-friendly: each minterm corresponds to one AND gate and all the minterms are merged by one OR gate, i.e. an AND-OR circuit, a common form in ASIC/FPGA."
+ },
+ {
+  "id": "L6-026",
+  "lecture": "L6",
+  "topic": "最大项",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "三变量 A、B、C 中，编号为 5 的最小项 m5 是 AB'C，则同一编号的最大项 M5 是：",
+  "options": [
+   "A + B' + C",
+   "A' + B' + C'",
+   "A' + B + C'",
+   "A + B + C'"
+  ],
+  "answer": 2,
+  "explain": "同一输入行上最小项与最大项的每个变量形态相反，且 m5' = M5：(AB'C)' = A' + B + C'。",
+  "ref": "L6 p009",
+  "stem_en": "For the three variables A, B, C, the minterm numbered 5 is m5 = AB'C. The maxterm with the same number, M5, is:",
+  "options_en": [
+   "A + B' + C",
+   "A' + B' + C'",
+   "A' + B + C'",
+   "A + B + C'"
+  ],
+  "explain_en": "A minterm and the maxterm with the same index take opposite forms of every variable, and m5' = M5: (AB'C)' = A' + B + C'."
+ },
+ {
+  "id": "L6-027",
+  "lecture": "L6",
+  "topic": "Σm/ΠM",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "三变量函数 F(A,B,C) = Σm(0,2,5)，其 POS 形式应写作 ΠM(____)。",
+  "answers": [
+   "1,3,4,6,7",
+   "1, 3, 4, 6, 7",
+   "1、3、4、6、7",
+   "1，3，4，6，7",
+   "ΠM(1,3,4,6,7)"
+  ],
+  "explain": "Σm 列出输出为 1 的最小项，ΠM 列出输出为 0 的最大项，两者编号互补；三变量共 0–7 八个编号，去掉 0、2、5 后剩 1、3、4、6、7。",
+  "ref": "L6 p008",
+  "stem_en": "For the three-variable function F(A,B,C) = Σm(0,2,5), the POS form is written ΠM(____).",
+  "answers_en": [
+   "1,3,4,6,7",
+   "1, 3, 4, 6, 7",
+   "1, 3, 4, 6 and 7",
+   "ΠM(1,3,4,6,7)"
+  ],
+  "explain_en": "Σm lists the minterms where the output is 1 and ΠM lists the maxterms where the output is 0; the two index sets are complementary. Three variables give eight indices 0–7, so removing 0, 2, and 5 leaves 1, 3, 4, 6, 7."
+ },
+ {
+  "id": "L6-028",
+  "lecture": "L6",
+  "topic": "2变量卡诺图",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "二变量卡诺图表示 F(x,y) = x + y 时，4 个格中只有一个格为 0，该格对应的最小项是 ____。",
+  "answers": [
+   "x'y'",
+   "x'y’",
+   "m0"
+  ],
+  "explain": "F = x + y 只在 x=0、y=0 时为 0，该格的最小项是 x'y'，即 m0；其余三格 m1、m2、m3 都为 1。",
+  "ref": "L6 p013",
+  "stem_en": "In the two-variable K-map for F(x,y) = x + y, only one of the four cells is 0; the minterm corresponding to that cell is ______ .",
+  "answers_en": [
+   "x'y'",
+   "m0"
+  ],
+  "explain_en": "F = x+y is 0 only when x=0 and y=0, whose minterm is x'y', i.e. m0; the other three cells m1, m2, m3 are all 1."
+ },
+ {
+  "id": "L6-029",
+  "lecture": "L6",
+  "topic": "3变量卡诺图",
+  "type": "tf",
+  "difficulty": 1,
+  "stem": "三变量卡诺图若以 AB 作行标（按 00、01、11、10 排列）、C 作列标（0、1），则整张图是 4 行 2 列，共 8 格。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": 0,
+  "explain": "p016 的布局：行方向标 AB 的格雷码四个取值，列方向标 C 的两个取值，4×2 = 8 格；也可转置成 2 行 4 列，格数不变。",
+  "ref": "L6 p016",
+  "stem_en": "If a three-variable K-map uses AB as the row labels (ordered 00, 01, 11, 10) and C as the column labels (0, 1), the map is 4 rows by 2 columns, 8 cells in total.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "The layout on p016 labels the rows with the four Gray-code values of AB and the columns with the two values of C, giving 4×2 = 8 cells; it can also be transposed to 2 rows by 4 columns with the same number of cells."
+ },
+ {
+  "id": "L6-030",
+  "lecture": "L6",
+  "topic": "化简实例",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "三变量卡诺图中，最小项 m5（xy'z）与 m7（xyz）组成一个 2 格组，读出的乘积项是：",
+  "options": [
+   "x'z",
+   "xz",
+   "xy",
+   "yz"
+  ],
+  "answer": 1,
+  "explain": "两格只在 y 上不同（y' 与 y），互补律把 y 消掉，公共部分是 x=1、z=1，故为 xz；2 格组正好消去 1 个变量。",
+  "ref": "L6 p021",
+  "stem_en": "In a three-variable K-map, the minterms m5 (xy'z) and m7 (xyz) form a 2-cell group. The product term read from this group is:",
+  "options_en": [
+   "x'z",
+   "xz",
+   "xy",
+   "yz"
+  ],
+  "explain_en": "The two cells differ only in y (y' versus y), so the complement law eliminates y; the common part is x=1 and z=1, giving xz. A 2-cell group eliminates exactly one variable."
+ },
+ {
+  "id": "L6-031",
+  "lecture": "L6",
+  "topic": "卡诺图",
+  "type": "mcq",
+  "difficulty": 1,
+  "stem": "手册把卡诺图（K-map）描述为维恩图的什么形式？",
+  "options": [
+   "维恩图的抽象形式（abstract form），排成方阵，每格代表一个最小项",
+   "维恩图的代数展开，只适用于二变量",
+   "与维恩图无关的独立图法，格数可以任意",
+   "维恩图的特例，只用于 POS 化简"
+  ],
+  "answer": 0,
+  "explain": "p012：K-map 是维恩图的抽象形式，被排成方阵，每个方格代表一个 minterm，相邻格只差一个 literal；n 变量有 2ⁿ 格。",
+  "ref": "L6 p012",
+  "stem_en": "How does the handbook describe the K-map in relation to the Venn diagram?",
+  "options_en": [
+   "As the abstract form of the Venn diagram, arranged as a square matrix in which each cell represents one minterm",
+   "As an algebraic expansion of the Venn diagram that works only for two variables",
+   "As an independent diagram unrelated to the Venn diagram, with an arbitrary number of cells",
+   "As a special case of the Venn diagram used only for POS simplification"
+  ],
+  "explain_en": "p012: the K-map is the abstract form of the Venn diagram, arranged as a square matrix in which each square represents one minterm and adjacent cells differ in only one literal; n variables give 2ⁿ cells."
+ },
+ {
+  "id": "L6-032",
+  "lecture": "L6",
+  "topic": "化简实例",
+  "type": "tf",
+  "difficulty": 2,
+  "stem": "化简 x'(y'z + yz) 得到 x'z，这一步的关键依据是幂等律 z + z = z。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": 1,
+  "explain": "关键依据是互补律 y' + y = 1：括号内 y'z + yz = z(y' + y) = z·1 = z，再与外面的 x' 相乘得 x'z。幂等律是 z + z = z 或 z·z = z，与此步无关。",
+  "ref": "L6 p004",
+  "stem_en": "Simplifying x'(y'z + yz) to x'z relies crucially on the idempotent law z + z = z.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "The key law is the complement law y' + y = 1: inside the brackets, y'z + yz = z(y' + y) = z·1 = z, and multiplying by the outer x' gives x'z. The idempotent law is z + z = z or z·z = z, which plays no role in this step."
+ },
+ {
+  "id": "L6-033",
+  "lecture": "L6",
+  "topic": "布尔定律",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "按一致定理（Consensus Theorem），AB + A'C + BC 中可以删去的冗余项是：",
+  "options": [
+   "AB",
+   "A'C",
+   "AB + A'C",
+   "BC"
+  ],
+  "answer": 3,
+  "explain": "一致定理给出 AB + A'C + BC = AB + A'C：无论 A 为 0 还是 1，BC 都被 AB 或 A'C 覆盖，所以 BC 是多余项。",
+  "ref": "L6 p006",
+  "stem_en": "According to the Consensus Theorem, the redundant term that can be deleted from AB + A'C + BC is:",
+  "options_en": [
+   "AB",
+   "A'C",
+   "AB + A'C",
+   "BC"
+  ],
+  "explain_en": "The Consensus Theorem gives AB + A'C + BC = AB + A'C: whether A is 0 or 1, BC is covered by AB or by A'C, so BC is the redundant term."
+ },
+ {
+  "id": "L6-034",
+  "lecture": "L6",
+  "topic": "Σm/ΠM",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "三变量函数写成 F = ΠM(0,2)，其含义是：",
+  "options": [
+   "F 在输入组合 000 与 010 时输出 1，其余组合输出 0",
+   "F 等于最小项 m0 与 m2 之和",
+   "F 在输入组合 000 与 010 时输出 0，其余组合输出 1",
+   "F 在全部 8 种输入组合上都输出 0"
+  ],
+  "answer": 2,
+  "explain": "ΠM 收集使输出为 0 的最大项：编号 0、2 对应输入 000、010，故这两行输出 0，其余为 1；若写成 Σm(0,2)，才是这两行输出 1。",
+  "ref": "L6 p008",
+  "stem_en": "The three-variable function written as F = ΠM(0,2) means that:",
+  "options_en": [
+   "F is 1 for the input combinations 000 and 010, and 0 for all the others",
+   "F equals the sum of the minterms m0 and m2",
+   "F is 0 for the input combinations 000 and 010, and 1 for all the others",
+   "F is 0 for all 8 input combinations"
+  ],
+  "explain_en": "ΠM collects the maxterms that make the output 0: the indices 0 and 2 correspond to the inputs 000 and 010, so those two rows output 0 and the rest output 1; written as Σm(0,2), those two rows would output 1 instead."
+ },
+ {
+  "id": "L6-035",
+  "lecture": "L6",
+  "topic": "分组规则",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "下列哪一条不属于手册给出的卡诺图分组五规则？",
+  "options": [
+   "组内只能含 1，不能含 0",
+   "组与组之间不得重叠，同一个 1 只能被圈一次",
+   "组内 1 的个数必须是 2 的幂",
+   "组可以绕卡诺图边缘回卷"
+  ],
+  "answer": 1,
+  "explain": "五规则明确允许组之间重叠，同一个 minterm 可以属于多个组，只要每个 1 至少属于一个组；其余三项都是规则原文。",
+  "ref": "L6 p014",
+  "stem_en": "Which of the following is NOT one of the five K-map grouping rules given in the handbook?",
+  "options_en": [
+   "A group may contain only 1s, never a 0",
+   "Groups must not overlap, and each 1 may be circled only once",
+   "The number of 1s in a group must be a power of 2",
+   "A group may wrap around the edges of the K-map"
+  ],
+  "explain_en": "The five rules explicitly allow groups to overlap: the same minterm may belong to several groups, as long as every 1 belongs to at least one group. The other three options are quoted from the rules."
  },
  {
   "id": "L7-001",
@@ -3235,7 +5901,15 @@ window.QUESTION_BANK = [
    "00, 01, 11, 10（格雷码顺序）",
    "00, 11, 01, 10"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "In the 4-variable K-map, the row variable AB and the column variable CD are arranged in the same order. The standard order used in this course's textbook is:",
+  "options_en": [
+   "00, 01, 10, 11 (binary increasing order)",
+   "00, 10, 11, 01",
+   "00, 01, 11, 10 (Gray code order)",
+   "00, 11, 01, 10"
+  ],
+  "explain_en": "Both rows and columns must be arranged in the Gray code order 00→01→11→10 so that cells adjacent up, down, left, and right differ in only one variable; with 00, 01, 10, 11 the adjacency relations are all wrong."
  },
  {
   "id": "L7-002",
@@ -3252,7 +5926,15 @@ window.QUESTION_BANK = [
    "m1 与 m3",
    "m8 与 m10"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "In a 4-variable K-map (AB rows, CD columns), which of the following pairs of minterms is not adjacent?",
+  "options_en": [
+   "m0 and m2",
+   "m0 and m15",
+   "m1 and m3",
+   "m8 and m10"
+  ],
+  "explain_en": "0000 and 1111 differ in 4 bits, so they are not adjacent; while 0000/0010, 0001/0011, and 1000/1010 each differ in only one bit and are adjacent cells. Adjacency depends only on whether the codes differ in exactly one bit."
  },
  {
   "id": "L7-003",
@@ -3269,7 +5951,15 @@ window.QUESTION_BANK = [
    "四片 4×4 图按 2×2 排列，每片对应 A、B 的一种取值",
    "两片 4×4 图左右并排，左片 A=0（A̅）、右片 A=1（A），两片同位置的格互为相邻"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "Which statement about how a 5-variable K-map is drawn and about its adjacency relations is correct?",
+  "options_en": [
+   "Two 4×4 maps side by side, with the left map A=0 and the right map A=1, but cells in the same position in the two maps are not adjacent",
+   "One 4×8 map with rows BC and columns DE, where only adjacency within a map counts",
+   "Four 4×4 maps arranged 2×2, each corresponding to one value of A and B",
+   "Two 4×4 maps side by side, with the left map A=0 (A') and the right map A=1 (A), and cells in the same position in the two maps are adjacent to each other"
+  ],
+  "explain_en": "A 5-variable map is two 4×4 maps (A' on the left, A on the right); besides adjacency with wrap-around inside a map, cells in the same position across the middle line (mirror cells) are also adjacent, so groups can take cross-map forms such as 4+4 or 8+8."
  },
  {
   "id": "L7-004",
@@ -3286,7 +5976,15 @@ window.QUESTION_BANK = [
    "4 片，共 64 格",
    "8 片，共 64 格"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "How many 4×4 maps make up a 6-variable K-map, and how many cells does it have in total?",
+  "options_en": [
+   "2 maps, 32 cells in total",
+   "4 maps, 32 cells in total",
+   "4 maps, 64 cells in total",
+   "8 maps, 64 cells in total"
+  ],
+  "explain_en": "A 6-variable map is 4 maps of 4×4 arranged 2×2 in four quadrants, covering m0–m63; in general the number of maps is 2^(n−4) and the number of cells is 2^n."
  },
  {
   "id": "L7-005",
@@ -3303,7 +6001,15 @@ window.QUESTION_BANK = [
    "必须一律当 1，否则化简结果不唯一",
    "可当任意值，且最终表达式中要保留 X 项以表示无关"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "How should the don't-care entries (written X) in a K-map be handled during simplification?",
+  "options_en": [
+   "They must always be treated as 0, because those input combinations never occur",
+   "They may be treated as 1 or as 0, the aim being to make the groups larger, but X never appears in the final expression",
+   "They must always be treated as 1, otherwise the simplified result is not unique",
+   "They may take any value, and X terms must be kept in the final expression to indicate the don't-care"
+  ],
+  "explain_en": "The value of X is arbitrary: when simplifying, take it as 0 or 1 depending on whether that makes the group larger; it is only a simplification tool and never appears as a truth value in the final expression."
  },
  {
   "id": "L7-006",
@@ -3320,7 +6026,15 @@ window.QUESTION_BANK = [
    "不列出，真值表只写 10 行",
    "X（无关项），因为 BCD 只用 0–9，这 6 个码不使用"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "When BCD code is used for odd parity, what should the outputs of these 6 codes, 1010–1111, be recorded as in the truth table?",
+  "options_en": [
+   "0, because they are not valid decimal digits",
+   "1, because the number of 1s in them is even",
+   "They are not listed; the truth table has only 10 rows",
+   "X (don't-care), because BCD uses only 0–9 and these six codes are unused"
+  ],
+  "explain_en": "BCD uses 4 bits to represent 0–9 only; 1010–1111 (decimal 10–15) are unused, so their outputs are marked X, which is exactly what allows the groups of 1s on the K-map to be drawn larger."
  },
  {
   "id": "L7-007",
@@ -3337,7 +6051,15 @@ window.QUESTION_BANK = [
    "ΠM(1,2,4,7,8) + d(10,11,12,13,14,15)",
    "ΠM(10,11,12,13,14,15) + d(1,2,4,7,8)"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "Given f(a,b,c,d) = Σm(0,3,5,6,9) + d(10,11,12,13,14,15), rewriting it in POS (maxterm) form gives:",
+  "options_en": [
+   "ΠM(0,3,5,6,9) + d(10,11,12,13,14,15)",
+   "ΠM(1,2,4,7,8), with no don't-care terms",
+   "ΠM(1,2,4,7,8) + d(10,11,12,13,14,15)",
+   "ΠM(10,11,12,13,14,15) + d(1,2,4,7,8)"
+  ],
+  "explain_en": "Σm lists the minterms where the output is 1 and ΠM lists the maxterms where the output is 0; the two sets are complementary (here 1,2,4,7,8). d(...) still marks the X positions and is unchanged in both notations."
  },
  {
   "id": "L7-008",
@@ -3354,7 +6076,15 @@ window.QUESTION_BANK = [
    "2 个和 6 个",
    "6 个和 2 个"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "Implementing F = abc + ab'c + a'bc directly from its SOP form requires how many gates in each case, compared with first simplifying it to c(a+b)?",
+  "options_en": [
+   "4 and 2",
+   "6 and 3",
+   "2 and 6",
+   "6 and 2"
+  ],
+  "explain_en": "The un-simplified expression needs 2 inverters (a', b') + 3 three-input AND gates + 1 three-input OR gate = 6 gates; c(a+b) needs only 1 two-input OR gate + 1 two-input AND gate = 2 gates."
  },
  {
   "id": "L7-009",
@@ -3371,7 +6101,15 @@ window.QUESTION_BANK = [
    "AND（与）",
    "NAND（与非）"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "In IEC rectangular symbols, the logic gate marked “=1” inside the box is:",
+  "options_en": [
+   "OR",
+   "XOR",
+   "AND",
+   "NAND"
+  ],
+  "explain_en": "In IEC symbols “=1” means exactly one of the inputs is 1, i.e. XOR; “≥1” (Σ1) means at least one 1, which is OR; “&” means AND."
  },
  {
   "id": "L7-010",
@@ -3388,7 +6126,15 @@ window.QUESTION_BANK = [
    "X = AB + A'B'，输入相同时输出 1，标准符号是 XOR 符号加输出小圈",
    "X = (A+B)'，只有全部输入为 0 时才输出 1"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "Which description of the XNOR (exclusive-NOR) gate is correct?",
+  "options_en": [
+   "X = A'B + AB', output 1 when the inputs are equal",
+   "Output 0 when the inputs are equal, with a truth table identical to XOR",
+   "X = AB + A'B', output 1 when the inputs are equal, and the standard symbol is the XOR symbol with a small circle at the output",
+   "X = (A+B)', output 1 only when all inputs are 0"
+  ],
+  "explain_en": "XNOR is XOR inverted: X = (A⊕B)' = AB + A'B', outputting 1 when the inputs are equal (00 or 11); it can serve as an equality comparator."
  },
  {
   "id": "L7-011",
@@ -3405,7 +6151,15 @@ window.QUESTION_BANK = [
    "正逻辑的 OR 门",
    "XNOR 门"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "The NAND gate is equivalent (by DeMorgan) to which symbol/function?",
+  "options_en": [
+   "Negative-AND (an AND gate with inverted inputs)",
+   "Negative-OR (an OR gate with inverted inputs)",
+   "A positive-logic OR gate",
+   "An XNOR gate"
+  ],
+  "explain_en": "NAND = (A·B)' = A' + B', i.e. invert the inputs and then OR them, hence Negative-OR; Negative-AND corresponds to NOR."
  },
  {
   "id": "L7-012",
@@ -3422,7 +6176,15 @@ window.QUESTION_BANK = [
    "只有 AND 和 OR 是通用门，因为二者能组成任何函数",
    "NOR 不能搭出 AND 门，所以它不是通用门"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Which statement about universal gates is correct?",
+  "options_en": [
+   "NAND and NOR can each alone build NOT, AND, and OR, so they are universal gates, while XOR is not",
+   "NAND, NOR, and XOR are all universal gates",
+   "Only AND and OR are universal gates, because together they can form any function",
+   "NOR cannot build an AND gate, so it is not a universal gate"
+  ],
+  "explain_en": "NAND and NOR can each implement all the gates on their own, hence universal gates; XOR is mentioned in this lecture because it is useful (parity checking), but it cannot build NOT/AND/OR by itself."
  },
  {
   "id": "L7-013",
@@ -3439,7 +6201,15 @@ window.QUESTION_BANK = [
    "x、y 各先用一个 NAND 接成反相器得 x'、y'，再把 x'、y' 送入第三个 NAND，输出 x+y",
    "x、y 各取反后送入 AND 门，输出 x+y"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "To implement x + y using only NAND gates, the correct connection is:",
+  "options_en": [
+   "Feed x and y into one NAND to get (xy)', then invert that through another NAND, outputting x+y",
+   "Feed x and y directly into one NAND; the output is x+y",
+   "First use one NAND per input as an inverter to get x' and y', then feed x' and y' into a third NAND, outputting x+y",
+   "Invert x and y, then feed them into an AND gate to output x+y"
+  ],
+  "explain_en": "((x·x)'·(y·y)')' = (x'y')' = x+y, so building OR from NAND requires inverting each input first and then NANDing them, which is exactly NAND = Negative-OR."
  },
  {
   "id": "L7-014",
@@ -3456,7 +6226,15 @@ window.QUESTION_BANK = [
    "x、y 直接送入一个 NOR，输出就是 x·y",
    "x、y 先送入 AND 门，再经 NOR 反相"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "To implement x·y using only NOR gates, the correct connection is:",
+  "options_en": [
+   "Feed x and y into one NOR to get (x+y)', then invert that through another NOR, outputting x·y",
+   "First use one NOR per input as an inverter to get x' and y', then feed x' and y' into a third NOR, outputting x·y",
+   "Feed x and y directly into one NOR; the output is x·y",
+   "Feed x and y into an AND gate first, then invert through a NOR"
+  ],
+  "explain_en": "((x+x)'+(y+y)')' = (x'+y')' = x·y; building AND from NOR requires inverting each input first and then NORing them, i.e. NOR = Negative-AND."
  },
  {
   "id": "L7-015",
@@ -3473,7 +6251,15 @@ window.QUESTION_BANK = [
    "双重否定 ((x)')' = x",
    "幂等律 x·x = x，再叠加 NAND 自身的取反"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "Tying both inputs of a NAND gate together and connecting them to x gives the output x'. Which law does this connection rely on?",
+  "options_en": [
+   "Commutative law x·y = y·x",
+   "DeMorgan's theorem (x·y)' = x' + y'",
+   "Double negation ((x)')' = x",
+   "Idempotent law x·x = x, together with the inversion performed by NAND itself"
+  ],
+  "explain_en": "Tying the two inputs together is equivalent to x·x, and by the idempotent law x·x = x, so (x·x)' = x'. Thus a NAND with both inputs tied is an inverter; NOR works the same way, based on x+x = x."
  },
  {
   "id": "L7-016",
@@ -3490,7 +6276,15 @@ window.QUESTION_BANK = [
    "NAND 功能",
    "NOR 功能"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "The same set of gates implements an AND function under positive logic; if it is instead interpreted under negative logic (H=0, L=1), the circuit is equivalent to:",
+  "options_en": [
+   "An OR function",
+   "Still an AND function",
+   "A NAND function",
+   "A NOR function"
+  ],
+  "explain_en": "Positive/negative logic only changes the mapping between voltages and logic values; the gate circuit itself does not change. An AND under positive logic appears as an OR under negative logic."
  },
  {
   "id": "L7-017",
@@ -3507,7 +6301,15 @@ window.QUESTION_BANK = [
    "低有效，电平为 0 时使能、1 时禁止",
    "低有效，电平为 1 时使能"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "An enable signal is written with an overbar (Enable with a bar on top) and is drawn with a small circle at the circuit input. It means:",
+  "options_en": [
+   "Active-high: enabled when the level is 1 and disabled when it is 0",
+   "Active-high: enabled when the level is 0",
+   "Active-low: enabled when the level is 0 and disabled when it is 1",
+   "Active-low: enabled when the level is 1"
+  ],
+  "explain_en": "A negated name (with an overbar) and a small circle at the circuit input are both signs of active-low: 0 enables and 1 disables; only active-high is written as plain Enable, with 1 enabling."
  },
  {
   "id": "L7-018",
@@ -3524,7 +6326,15 @@ window.QUESTION_BANK = [
    "2 个 AND 门 + 2 个 OR 门",
    "1 个 AND 门 + 1 个 OR 门"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "The SOP expression F = AB + CD + E implemented in two-level AND-OR form requires:",
+  "options_en": [
+   "2 two-input AND gates + 1 three-input OR gate, with E fed directly into the OR gate",
+   "3 two-input AND gates + 1 three-input OR gate",
+   "2 AND gates + 2 OR gates",
+   "1 AND gate + 1 OR gate"
+  ],
+  "explain_en": "In the first level each product term gets one AND gate (AB and CD, so 2 gates); the single variable E is itself a product term, so it goes straight into the one OR gate of the second level and needs no extra AND gate."
  },
  {
   "id": "L7-019",
@@ -3541,7 +6351,15 @@ window.QUESTION_BANK = [
    "第一级 1 个 NOR，第二级 2 个 NOR",
    "第一级 2 个 NOR 分别输出 (x+y')' 和 (x'+z)'，第二级 1 个 NOR 输出 F6"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "When the POS expression F6 = (x+y')(x'+z) is implemented with two-level NOR gates, the circuit structure is:",
+  "options_en": [
+   "First level: 2 NAND gates outputting (xy')' and (x'z)' respectively; second level: 1 NAND outputting F6",
+   "First level: 2 OR gates; second level: 1 AND gate",
+   "First level: 1 NOR; second level: 2 NORs",
+   "First level: 2 NOR gates outputting (x+y')' and (x'+z)' respectively; second level: 1 NOR outputting F6"
+  ],
+  "explain_en": "F6 = ((x+y')(x'+z))'' = ((x+y')' + (x'+z)')', so in the first level each sum term is inverted by one NOR, and the second level uses one NOR to combine them — 2 levels in total."
  },
  {
   "id": "L7-020",
@@ -3558,7 +6376,15 @@ window.QUESTION_BANK = [
    "A·B + C'",
    "A'B' + C"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "A circuit is built as follows: A' and B' first pass through an AND gate, whose output then passes through an OR gate together with C, and finally through an inverter to produce F4. F4 simplifies to:",
+  "options_en": [
+   "(A'+B')·C",
+   "(A+B)·C'",
+   "A·B + C'",
+   "A'B' + C"
+  ],
+  "explain_en": "Labeling stage by stage gives F4 = (A'B' + C)', and by DeMorgan (A'B')' = A+B, so F4 = (A+B)·C'."
  },
  {
   "id": "L7-021",
@@ -3575,7 +6401,15 @@ window.QUESTION_BANK = [
    "y(x+z)",
    "x(y+z)"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "A circuit consists of two AND gates and one OR gate: the upper AND gate takes x and y, the lower AND gate takes y and z (there is a connection dot on the y line where it branches), and the two product terms then enter an OR gate that outputs F5. F5 simplifies to:",
+  "options_en": [
+   "y + xz",
+   "xy + z",
+   "y(x+z)",
+   "x(y+z)"
+  ],
+  "explain_en": "F5 = xy + yz = y(x+z); the dot on the y line shows that the same signal fans out to both gates, and missing it leads to the wrong xy + z."
  },
  {
   "id": "L7-022",
@@ -3592,7 +6426,15 @@ window.QUESTION_BANK = [
    "11010001，数值不变",
    "10101110，只有最高位取反"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "The 8-bit binary number 11010001 is passed bit by bit through 8 inverters, giving:",
+  "options_en": [
+   "00101110, i.e. the 1's complement of the original number",
+   "00101111, i.e. the 2's complement of the original number",
+   "11010001, the value is unchanged",
+   "10101110, only the most significant bit is inverted"
+  ],
+  "explain_en": "A NOT gate inverts bit by bit: 1→0, 1→0, 0→1, 1→0, 0→1, 0→1, 0→1, 1→0, giving 00101110, which is the 1's complement, not the 2's complement obtained after adding 1."
  },
  {
   "id": "L7-023",
@@ -3607,7 +6449,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "In a 5-variable K-map, a group can only be 1, 2, 4, 8, or 16 cells.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "A 5-variable map has 32 cells, and a group may be 1, 2, 4, 8, 16, or 32 cells; the largest group can fill both maps, 32 cells in total."
  },
  {
   "id": "L7-024",
@@ -3622,7 +6470,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "A don't-care X may be treated as either 1 or 0 during simplification, but the final simplified expression must not retain X.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "X is there only to make the groups larger, and its value is arbitrary; it never appears as a truth value in the final expression."
  },
  {
   "id": "L7-025",
@@ -3637,7 +6491,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "The XOR gate, like NAND and NOR, can implement NOT, AND, and OR on its own, so all three are universal gates.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "In the strict sense only NAND and NOR are universal gates; XOR is listed in this lecture because it is useful (for parity checking), and it cannot implement NOT/AND/OR by itself."
  },
  {
   "id": "L7-026",
@@ -3652,7 +6512,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "The same physical gate circuit implements AND under positive logic and is still equivalent to AND when interpreted under negative logic, because the circuit itself has not changed.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "The circuit is unchanged, but the mapping between voltages and logic values is reversed, so the functional description changes: an AND under positive logic appears as an OR under negative logic."
  },
  {
   "id": "L7-027",
@@ -3667,7 +6533,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "When building an AND gate from NAND gates, the first NAND outputs (x·y)', which is then fed into a NAND with both inputs tied together acting as an inverter, giving x·y at the final output.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "((xy)'(xy)')' = ((xy)')' = xy, using the idempotent law and double negation, for 2 NAND gates in total."
  },
  {
   "id": "L7-028",
@@ -3682,7 +6554,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "In the truth table of a NAND gate, only the row A=1, B=1 outputs 0, and the other three rows all output 1.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "NAND outputs 0 only when all inputs are 1: the rows 00, 01, and 10 output 1, and only row 11 outputs 0."
  },
  {
   "id": "L7-029",
@@ -3697,7 +6575,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "When drawing a logic circuit from a SOP expression, the number of inverters should be counted according to the number of occurrences of complemented variables in the expression.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "The rule is one inverter per complemented variable; a variable that appears repeatedly still counts only once."
  },
  {
   "id": "L7-030",
@@ -3713,7 +6597,13 @@ window.QUESTION_BANK = [
    "十六",
    "16个",
    "十六个"
-  ]
+  ],
+  "stem_en": "A 4-variable K-map has ______ cells in total, corresponding to the minterms m0–m15.",
+  "answers_en": [
+   "16",
+   "sixteen"
+  ],
+  "explain_en": "The number of cells is 2^n = 2^4 = 16; the largest group can fill all 16 cells, in which case the function is always 1."
  },
  {
   "id": "L7-031",
@@ -3729,7 +6619,13 @@ window.QUESTION_BANK = [
    "六十四",
    "64个",
    "六十四个"
-  ]
+  ],
+  "stem_en": "A 6-variable K-map consists of four 4×4 maps and has ______ cells in total, corresponding to m0–m63.",
+  "answers_en": [
+   "64",
+   "sixty-four"
+  ],
+  "explain_en": "The number of cells is 2^n = 2^6 = 64; the four 4×4 maps are arranged 2×2 in four quadrants."
  },
  {
   "id": "L7-032",
@@ -3746,7 +6642,13 @@ window.QUESTION_BANK = [
    "二个",
    "2个",
    "两个"
-  ]
+  ],
+  "stem_en": "When the expression F = abc + ab'c + a'bc is implemented directly (un-simplified) with gates, ______ inverters are needed.",
+  "answers_en": [
+   "2",
+   "two"
+  ],
+  "explain_en": "Only two different complemented variables, a' and b', appear in the expression, so one inverter each gives 2 in total (independent of the 3 product terms)."
  },
  {
   "id": "L7-033",
@@ -3764,7 +6666,16 @@ window.QUESTION_BANK = [
    "(x·x)'",
    "(xx)'",
    "x的补"
-  ]
+  ],
+  "stem_en": "When the two inputs of a NAND gate are tied together and connected to the input x, the expression obtained at the output is ______ .",
+  "answers_en": [
+   "x'",
+   "NOT x",
+   "x′",
+   "(x·x)'",
+   "(xx)'"
+  ],
+  "explain_en": "(x·x)' = x', from the idempotent law x·x = x plus the inversion performed by NAND itself, so tying both inputs together makes an inverter."
  },
  {
   "id": "L7-034",
@@ -3780,7 +6691,13 @@ window.QUESTION_BANK = [
    "三十二",
    "32个",
    "三十二个"
-  ]
+  ],
+  "stem_en": "In a 5-variable K-map, a group can contain at most ______ cells (i.e. filling both maps).",
+  "answers_en": [
+   "32",
+   "thirty-two"
+  ],
+  "explain_en": "A 5-variable map has 32 cells and a group may be 1, 2, 4, 8, 16, or 32 cells, so the maximum is 32."
  },
  {
   "id": "L7-035",
@@ -3798,7 +6715,13 @@ window.QUESTION_BANK = [
    "Universal gates",
    "universal gate",
    "universal gates"
-  ]
+  ],
+  "stem_en": "NAND and NOR can each implement any Boolean function on their own, so together they are called ______ (universal gate).",
+  "answers_en": [
+   "universal gates",
+   "universal gate"
+  ],
+  "explain_en": "AND, OR, and NOT suffice to build any function, and NAND or NOR alone can build all three gates, hence the name universal gates."
  },
  {
   "id": "L7-036",
@@ -3814,8 +6737,16 @@ window.QUESTION_BANK = [
    "F = ((AB)' + (CD)' + E')'"
   ],
   "answer": 1,
-  "explain": "两次取反 + DeMorgan：F = (AB+CD+E)'' = ((AB)'·(CD)'·E')'。第一级两个 NAND 给出 (AB)'、(CD)'，E 取反成 E'；第二级一个 NAND 把三者相与后再取反。等价于在 OR 输出加两个气泡（双重否定不变），再把 OR 换成 NAND 并给每个输入加气泡（NAND ≡ Negative-OR）。选项 (AB)'+(CD)'+E' 恰是 F 的反函数。",
-  "ref": "L7 p040"
+  "explain": "F = (AB+CD+E)'' = ((AB)'(CD)'E')'：第一级两个 NAND 出 (AB)'、(CD)'，E 取反成 E'；第二级一个 NAND 把三者相与后取反。等价于在 OR 输出加两个气泡，再把 OR 换成 NAND 并给每个输入加气泡（NAND ≡ Negative-OR）。",
+  "ref": "L7 p040",
+  "stem_en": "The SOP expression F = AB + CD + E is implemented with two-level NAND gates (first level one NAND per product term, with E inverted before entering the second level). The resulting expression is:",
+  "options_en": [
+   "F = ((AB)(CD)E)'",
+   "F = ((AB)'(CD)'E')'",
+   "F = (AB)' + (CD)' + E'",
+   "F = ((AB)' + (CD)' + E')'"
+  ],
+  "explain_en": "F = (AB+CD+E)'' = ((AB)'(CD)'E')': the first level's two NANDs produce (AB)' and (CD)', E is inverted to E', and the second-level NAND ANDs the three and inverts. Equivalently, add two bubbles at the OR output, replace the OR with a NAND, and put a bubble on each input (NAND ≡ Negative-OR)."
  },
  {
   "id": "L7-037",
@@ -3832,7 +6763,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "p041：POS 第一级用 OR 门产生各或项 (A+B)、(C+D)，单变量 E 也算一个或项直接进第二级；第二级用一个 AND 门把三路相乘，得 G=(A+B)(C+D)E。OR 在前、AND 在后，正好是 SOP 的 AND-OR 结构（第一级 AND、第二级 OR）的镜像。",
-  "ref": "L7 p041"
+  "ref": "L7 p041",
+  "stem_en": "The POS expression G = (A+B)(C+D)E is implemented in the standard two-level OR-AND form (the mirror image of the SOP AND-OR form). Its structure is:",
+  "options_en": [
+   "First level: two OR gates produce (A+B) and (C+D), E goes straight in as the third path; second level: one AND gate multiplies the three paths",
+   "First level: two AND gates produce A·B and C·D, E goes straight in as the third path; second level: one OR gate adds the three paths",
+   "First level: two OR gates produce (A+B)' and (C+D)'; second level: one AND gate",
+   "First level: two OR gates, and the second level is also an OR gate that ORs (A+B), (C+D), and E directly"
+  ],
+  "explain_en": "p041: in POS the first level uses OR gates to produce the sum terms (A+B) and (C+D), and the single variable E also counts as a sum term that goes straight into the second level; the second level uses one AND gate to multiply the three paths, giving G=(A+B)(C+D)E. OR first and AND second is exactly the mirror image of the SOP AND-OR structure (AND first, OR second)."
  },
  {
   "id": "L7-038",
@@ -3849,7 +6788,254 @@ window.QUESTION_BANK = [
   ],
   "answer": 3,
   "explain": "c'+c=1，故 abd(c'+c) + ab'd(c'+c) = abd + ab'd = ad(b+b') = ad。不用无关项时这 5 个 1 互不相邻，只能圈成 1+1+1+1+1；借 X 后才得到 1+2+2+2+4 的分组，其中最大的 4 格组消去 b、c 两个变量，只剩 ad。",
-  "ref": "L7 p009"
+  "ref": "L7 p009",
+  "stem_en": "In the handbook's don't-care example, 5 isolated 1s are re-grouped as 1+2+2+2+4 after borrowing the Xs. For the 4-cell group abc'd + abcd + ab'c'd + ab'cd, factoring out the common terms gives abd(c'+c) + ab'd(c'+c); this group simplifies to:",
+  "options_en": [
+   "a + d",
+   "bd",
+   "ac",
+   "ad"
+  ],
+  "explain_en": "c'+c=1, so abd(c'+c) + ab'd(c'+c) = abd + ab'd = ad(b+b') = ad. Without don't-cares these five 1s are mutually non-adjacent and can only be circled as 1+1+1+1+1; borrowing the Xs gives the 1+2+2+2+4 grouping, whose largest 4-cell group eliminates b and c, leaving only ad."
+ },
+ {
+  "id": "L7-039",
+  "lecture": "L7",
+  "topic": "相邻判定",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "4 变量卡诺图中，四个角上的格 m0、m2、m8、m10 可以圈成一个 4 格组，该组化简出的乘积项是：",
+  "options": [
+   "B'D",
+   "BD'",
+   "B'D'",
+   "BD"
+  ],
+  "answer": 2,
+  "explain": "m0=0000、m2=0010、m8=1000、m10=1010：组内 A 与 C 变化（00 与 10 靠回卷相邻），B、D 恒为 0，故为 B'D'；四角能成组正是上下、左右同时回卷的结果。",
+  "ref": "L7 p003",
+  "stem_en": "In a 4-variable K-map, the four corner cells m0, m2, m8, and m10 can be circled as one 4-cell group. The product term this group simplifies to is:",
+  "options_en": [
+   "B'D",
+   "BD'",
+   "B'D'",
+   "BD"
+  ],
+  "explain_en": "m0=0000, m2=0010, m8=1000, m10=1010: within the group A and C vary (00 and 10 are adjacent by wrap-around), while B and D stay 0, so the term is B'D'. The four corners forming a group is exactly the result of wrapping both vertically and horizontally."
+ },
+ {
+  "id": "L7-040",
+  "lecture": "L7",
+  "topic": "Σm与ΠM",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "三变量函数 F(x,y,z) = Σm(1,2,3)，改用最大项表示时，ΠM 的编号是 ____。",
+  "answers": [
+   "0,4,5,6,7",
+   "0, 4, 5, 6, 7",
+   "0、4、5、6、7",
+   "0，4，5，6，7",
+   "ΠM(0,4,5,6,7)"
+  ],
+  "explain": "Σm 与 ΠM 的编号互补：三变量共 0–7，去掉 1、2、3 得 0、4、5、6、7；这些正是 F 输出 0 的行。",
+  "ref": "L7 p008",
+  "stem_en": "For the three-variable function F(x,y,z) = Σm(1,2,3), when it is rewritten with maxterms the indices in ΠM are ______ .",
+  "answers_en": [
+   "0,4,5,6,7",
+   "0, 4, 5, 6, 7",
+   "0, 4, 5, 6 and 7",
+   "ΠM(0,4,5,6,7)"
+  ],
+  "explain_en": "The indices of Σm and ΠM are complementary: three variables give 0–7, and removing 1, 2, 3 leaves 0, 4, 5, 6, 7, which are exactly the rows where F is 0."
+ },
+ {
+  "id": "L7-041",
+  "lecture": "L7",
+  "topic": "七种门",
+  "type": "mcq",
+  "difficulty": 1,
+  "stem": "下列哪一组门的标准符号都在输出端带小圆圈（表示取反）？",
+  "options": [
+   "NOT、AND、OR、XOR",
+   "NAND、NOR、XOR、AND",
+   "NOT、OR、XNOR、NAND",
+   "NOT、NAND、NOR、XNOR"
+  ],
+  "answer": 3,
+  "explain": "输出端小圈表示取反：NOT 是三角形加圈，NAND/NOR 是 AND/OR 加圈，XNOR 是 XOR 加圈；AND、OR、XOR 的输出端都没有小圈。",
+  "ref": "L7 p015",
+  "stem_en": "Which group of gates all have a small circle at the output of their standard symbols (indicating inversion)?",
+  "options_en": [
+   "NOT, AND, OR, XOR",
+   "NAND, NOR, XOR, AND",
+   "NOT, OR, XNOR, NAND",
+   "NOT, NAND, NOR, XNOR"
+  ],
+  "explain_en": "A small circle at the output means inversion: NOT is a triangle with a circle, NAND/NOR are AND/OR with a circle, and XNOR is XOR with a circle; AND, OR, and XOR have no circle at the output."
+ },
+ {
+  "id": "L7-042",
+  "lecture": "L7",
+  "topic": "逻辑门真值表",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "对两输入门而言，真值表中输出为 1 的输入组合恰好只有一种的门是：",
+  "options": [
+   "OR 与 NAND",
+   "AND 与 NOR",
+   "XOR 与 XNOR",
+   "NAND 与 NOR"
+  ],
+  "answer": 1,
+  "explain": "AND 只在 A=1、B=1 时输出 1；NOR 只在 A=0、B=0 时输出 1，两者都只有一行输出 1。OR 与 NAND 各有三行输出 1，XOR 与 XNOR 各有两行。",
+  "ref": "L7 p017",
+  "stem_en": "For two-input gates, which gates have exactly one input combination whose output is 1 in the truth table?",
+  "options_en": [
+   "OR and NAND",
+   "AND and NOR",
+   "XOR and XNOR",
+   "NAND and NOR"
+  ],
+  "explain_en": "AND outputs 1 only when A=1 and B=1, and NOR outputs 1 only when A=0 and B=0, so each has exactly one row with output 1. OR and NAND each have three such rows, and XOR and XNOR each have two."
+ },
+ {
+  "id": "L7-043",
+  "lecture": "L7",
+  "topic": "NAND/NOR等价",
+  "type": "tf",
+  "difficulty": 2,
+  "stem": "NOR 门等价于「输入全部取反后再相或」的 OR 门，即 Negative-OR。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": 1,
+  "explain": "由德摩根，NOR = (A+B)' = A'·B'，故 NOR 等价于输入取反的 AND 门（Negative-AND）；「输入取反再相或」的 Negative-OR 对应的是 NAND。",
+  "ref": "L7 p020",
+  "stem_en": "A NOR gate is equivalent to an OR gate whose inputs are all inverted, i.e. Negative-OR.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "By DeMorgan, NOR = (A+B)' = A'·B', so NOR is equivalent to an AND gate with inverted inputs (Negative-AND); the Negative-OR — an OR gate with inverted inputs — corresponds to NAND."
+ },
+ {
+  "id": "L7-044",
+  "lecture": "L7",
+  "topic": "通用门搭OR",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "只用 NAND 门实现 x + y，至少需要 ____ 个 NAND 门。",
+  "answers": [
+   "3",
+   "三",
+   "3个",
+   "三个"
+  ],
+  "explain": "先用 2 个 NAND 分别把 x、y 接成反相器得 x'、y'，再用第 3 个 NAND 输出 (x'y')' = x + y，故共 3 个。",
+  "ref": "L7 p029",
+  "stem_en": "Implementing x + y using only NAND gates requires at least ______ NAND gates.",
+  "answers_en": [
+   "3",
+   "three"
+  ],
+  "explain_en": "First use 2 NAND gates, one per input, tied as inverters to obtain x' and y'; then a third NAND outputs (x'y')' = x + y, so 3 NAND gates in total."
+ },
+ {
+  "id": "L7-045",
+  "lecture": "L7",
+  "topic": "低有效信号",
+  "type": "tf",
+  "difficulty": 2,
+  "stem": "高有效信号 Enable 在输入端加上一个小圆圈后即成为低有效信号，其使能电平也从逻辑 1 变为逻辑 0。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": 0,
+  "explain": "p038：正逻辑下 Enable 不带气泡，属高有效（1 使能、0 禁止）；低有效写作 Ēnable 并在输入端加小圆圈（气泡即取反标志），改为 0 使能、1 禁止。",
+  "ref": "L7 p038",
+  "stem_en": "Adding a small circle to the input of the active-high signal Enable turns it into an active-low signal, and its enable level changes from logic 1 to logic 0.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "p038: under positive logic, Enable has no bubble and is active-high (1 enables, 0 disables); the active-low form is written Ēnable with a small circle at the input (the bubble is the inversion marker), changing it to 0 enables, 1 disables."
+ },
+ {
+  "id": "L7-046",
+  "lecture": "L7",
+  "topic": "SOP两级实现",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "把 SOP 的 AND-OR 两级电路改画成 NAND-NAND 电路，手册采用的变换方法是：",
+  "options": [
+   "把第一级 AND 全部换成 NAND，第二级 OR 保持不变",
+   "只把第二级 OR 换成 NAND，各输入保持原样",
+   "在 OR 输出加两个气泡（双重否定），把 OR 换成 NAND，并给它的每个输入取补",
+   "在 AND 输出加两个气泡，把 AND 换成 NOR"
+  ],
+  "answer": 2,
+  "explain": "p040：加两个气泡逻辑不变；因 NAND ≡ Negative-OR，把 OR 换成 NAND 时每个输入都要取补，于是第一级 NAND 输出 (AB)'、(CD)'，E 取反为 E'，第二级 NAND 再合成。",
+  "ref": "L7 p040",
+  "stem_en": "To redraw a two-level SOP AND-OR circuit as a NAND-NAND circuit, the transformation used in the handbook is:",
+  "options_en": [
+   "Replace all the first-level AND gates with NAND gates and keep the second-level OR unchanged",
+   "Replace only the second-level OR with a NAND and leave all the inputs unchanged",
+   "Add two bubbles at the OR output (double negation), replace the OR with a NAND, and complement each of its inputs",
+   "Add two bubbles at the AND output and replace the AND with a NOR"
+  ],
+  "explain_en": "p040: adding two bubbles leaves the logic unchanged; since NAND ≡ Negative-OR, replacing the OR with a NAND requires complementing each input, so the first-level NANDs produce (AB)' and (CD)', E is inverted to E', and a second-level NAND combines them."
+ },
+ {
+  "id": "L7-047",
+  "lecture": "L7",
+  "topic": "POS两级实现",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "把 POS 的 OR-AND 两级电路改画成 NOR-NOR 电路，手册采用的变换方法是：",
+  "options": [
+   "在 AND 输出加两个气泡（双重否定），把 AND 换成 NOR，并给它的每个输入取补",
+   "把第一级 OR 全部换成 NOR，第二级 AND 保持不变",
+   "只把第二级 AND 换成 NOR，各输入保持原样",
+   "在 OR 输出加两个气泡，把 OR 换成 NAND"
+  ],
+  "answer": 0,
+  "explain": "p042：加两个气泡逻辑不变；因 NOR ≡ Negative-AND，把 AND 换成 NOR 时每个输入都要取补，于是第一级 NOR 输出 (A+B)'、(C+D)'，E 取反为 E'，第二级 NOR 再合成。",
+  "ref": "L7 p042",
+  "stem_en": "To redraw a two-level POS OR-AND circuit as a NOR-NOR circuit, the transformation used in the handbook is:",
+  "options_en": [
+   "Add two bubbles at the AND output (double negation), replace the AND with a NOR, and complement each of its inputs",
+   "Replace all the first-level OR gates with NOR gates and keep the second-level AND unchanged",
+   "Replace only the second-level AND with a NOR and leave all the inputs unchanged",
+   "Add two bubbles at the OR output and replace the OR with a NAND"
+  ],
+  "explain_en": "p042: adding two bubbles leaves the logic unchanged; since NOR ≡ Negative-AND, replacing the AND with a NOR requires complementing each input, so the first-level NORs produce (A+B)' and (C+D)', E is inverted to E', and a second-level NOR combines them."
+ },
+ {
+  "id": "L7-048",
+  "lecture": "L7",
+  "topic": "NAND 实现 SOP",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "把 SOP 式 F3 = xy' + x'z 改写成两级 NAND 形式，正确的是：",
+  "options": [
+   "F3 = ((xy') + (x'z))'",
+   "F3 = ((xy')'(x'z)')'",
+   "F3 = (xy')'(x'z)'",
+   "F3 = (xy' + x'z)''"
+  ],
+  "answer": 1,
+  "explain": "p032：先整体双重否定，再用德摩根把或拆开：F3 = (xy' + x'z)'' = ((xy')'·(x'z)')'；第一级两个 NAND 产生 (xy')'、(x'z)'，第二级一个 NAND 合成。",
+  "ref": "L7 p032",
+  "stem_en": "Rewriting the SOP expression F3 = xy' + x'z in two-level NAND form gives:",
+  "options_en": [
+   "F3 = ((xy') + (x'z))'",
+   "F3 = ((xy')'(x'z)')'",
+   "F3 = (xy')'(x'z)'",
+   "F3 = (xy' + x'z)''"
+  ],
+  "explain_en": "p032: double-negate the whole expression and then use DeMorgan to split the OR: F3 = (xy' + x'z)'' = ((xy')'·(x'z)')'; the first-level two NANDs produce (xy')' and (x'z)', and the second-level NAND combines them."
  },
  {
   "id": "L8-001",
@@ -3866,7 +7052,15 @@ window.QUESTION_BANK = [
    "输出取决于当前输入与之前的输入，因此必须含记忆元件",
    "只要电路由逻辑门构成，就一定是组合逻辑电路"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Which of the following statements about combinational logic circuits is correct?",
+  "options_en": [
+   "The output depends only on the current input; the circuit contains no memory and no feedback loop",
+   "The output depends only on the previous state of the circuit",
+   "The output depends on the current input and on previous inputs, so it must contain memory elements",
+   "As long as a circuit is built from logic gates, it is necessarily a combinational logic circuit"
+  ],
+  "explain_en": "The handbook stresses that each output depends solely on the current input, i.e., only the present input matters, with no memory and no feedback; circuits containing feedback loops or memory belong to sequential logic."
  },
  {
   "id": "L8-002",
@@ -3883,7 +7077,15 @@ window.QUESTION_BANK = [
    "专用只读存储器 ROM",
    "反馈回路，其中保存着以前的信息"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "How is the “memory” of a sequential logic circuit implemented?",
+  "options_en": [
+   "The enable input E of a decoder",
+   "The don't-care terms X in a Karnaugh map",
+   "A dedicated read-only memory (ROM)",
+   "A feedback loop, in which previous information is stored"
+  ],
+  "explain_en": "The handbook figure shows the output fed back to the input through a block labeled Memory, forming a closed loop: the memory is realized by a feedback loop that stores previous information."
  },
  {
   "id": "L8-003",
@@ -3900,7 +7102,15 @@ window.QUESTION_BANK = [
    "C=1，S=0",
    "C=0，S=0"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "For a half adder with inputs X=1 and Y=1, the carry output C and the sum S are respectively:",
+  "options_en": [
+   "C=0, S=1",
+   "C=1, S=1",
+   "C=1, S=0",
+   "C=0, S=0"
+  ],
+  "explain_en": "For a half adder S=X⊕Y and C=XY. 1+1 gives a sum bit of 0 together with a carry of 1 to the next position, so C=1 and S=0."
  },
  {
   "id": "L8-004",
@@ -3917,7 +7127,15 @@ window.QUESTION_BANK = [
    "1 个异或门产生 S，1 个或门产生 C",
    "两个与门加一个或门分别产生 S 与 C"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Which combination of gates implements a half adder correctly and most directly?",
+  "options_en": [
+   "One XOR gate produces S and one AND gate produces C",
+   "One AND gate produces S and one XOR gate produces C",
+   "One XOR gate produces S and one OR gate produces C",
+   "Two AND gates plus one OR gate produce S and C respectively"
+  ],
+  "explain_en": "S=X'Y+XY'=X⊕Y is produced by an XOR gate and C=XY by an AND gate; S and C cannot be swapped, and reversing them is the most common mistake."
  },
  {
   "id": "L8-005",
@@ -3934,7 +7152,15 @@ window.QUESTION_BANK = [
    "C=1，S=0",
    "C=0，S=0"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "For a full adder with inputs X=0, Y=1 and Z=1 (Z is the carry input), the outputs C and S are respectively:",
+  "options_en": [
+   "C=0, S=1",
+   "C=1, S=1",
+   "C=1, S=0",
+   "C=0, S=0"
+  ],
+  "explain_en": "0+1+1=2, so the sum bit is S=0 and the carry is C=1; substituting into S=X⊕Y⊕Z=0 and C=XY+XZ+YZ=1 gives the same result."
  },
  {
   "id": "L8-006",
@@ -3943,7 +7169,7 @@ window.QUESTION_BANK = [
   "type": "mcq",
   "difficulty": 3,
   "stem": "全加器进位 C 用异或形式化简后得到的最简式是：",
-  "explain": "p012 逐行化简：C=XY+(X+Y)Z=XY+((X⊕Y)+XY)Z=XY+(X⊕Y)Z；X 取反的形式属于全减器的借位。",
+  "explain": "p012 逐行化简：C=XY+(X+Y)Z=XY+((X⊕Y)+XY)Z=XY+(X⊕Y)Z。带 X' 的 X'Y+(X⊕Y)Z 既不是全加器进位，也不是全减器借位（借位 B=X'(Y⊕Z)+YZ）。",
   "ref": "L8 p012",
   "options": [
    "= XY + (X⊕Y)Z",
@@ -3951,7 +7177,15 @@ window.QUESTION_BANK = [
    "= XY + (X⊕Y)'Z",
    "= (X⊕Y)(X+Z)"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "After simplification, the simplest XOR form of the full-adder carry C is:",
+  "options_en": [
+   "= XY + (X⊕Y)Z",
+   "= X'Y + (X⊕Y)Z",
+   "= XY + (X⊕Y)'Z",
+   "= (X⊕Y)(X+Z)"
+  ],
+  "explain_en": "p012 simplifies line by line: C=XY+(X+Y)Z=XY+((X⊕Y)+XY)Z=XY+(X⊕Y)Z. The expression X'Y+(X⊕Y)Z is neither the full-adder carry nor the full-subtractor borrow (B=X'(Y⊕Z)+YZ)."
  },
  {
   "id": "L8-007",
@@ -3968,7 +7202,15 @@ window.QUESTION_BANK = [
    "XZ 与 YZ",
    "X 与 Y"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "When a full adder is built from two half adders plus one OR gate, the two inputs of that OR gate should be:",
+  "options_en": [
+   "X⊕Y and XY",
+   "XY and (X⊕Y)Z",
+   "XZ and YZ",
+   "X and Y"
+  ],
+  "explain_en": "The first half adder produces XY and X⊕Y; the second half adder adds Z to X⊕Y, giving (X⊕Y)Z and S; the OR gate merges the two carries XY and (X⊕Y)Z into C."
  },
  {
   "id": "L8-008",
@@ -3985,7 +7227,15 @@ window.QUESTION_BANK = [
    "= X'Y",
    "= X + Y"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "The borrow output B of a half subtractor (computing X−Y) is:",
+  "options_en": [
+   "= XY'",
+   "= XY",
+   "= X'Y",
+   "= X + Y"
+  ],
+  "explain_en": "B=1 only when X=0 and Y=1 (0−1 requires a borrow from the next position), so B=X'Y; the difference is D=X⊕Y, the same as the sum S of a half adder."
  },
  {
   "id": "L8-009",
@@ -4002,7 +7252,15 @@ window.QUESTION_BANK = [
    "B=1，D=0",
    "B=0，D=0"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "For a full subtractor with inputs X=0, Y=1 and Z=1 (Z is the borrow input), the outputs B and D are respectively:",
+  "options_en": [
+   "B=0, D=1",
+   "B=1, D=1",
+   "B=1, D=0",
+   "B=0, D=0"
+  ],
+  "explain_en": "X−Y−Z=0−1−1=−2 requires borrowing 1, giving 2−2=0, so the borrow is B=1 and the difference is D=0."
  },
  {
   "id": "L8-010",
@@ -4019,7 +7277,15 @@ window.QUESTION_BANK = [
    "= X(Y⊕Z) + YZ",
    "= X'(Y⊕Z) + YZ"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "The simplest form of the full-subtractor borrow output B is:",
+  "options_en": [
+   "= X'(Y⊕Z) + Y'Z'",
+   "= XY + XZ + YZ",
+   "= X(Y⊕Z) + YZ",
+   "= X'(Y⊕Z) + YZ"
+  ],
+  "explain_en": "B=X'Y+X'Z+YZ=X'(Y+Z)+YZ=X'(Y⊕Z)+X'YZ+YZ=X'(Y⊕Z)+YZ; note that XY+XZ+YZ is the full-adder carry and must not be confused with it."
  },
  {
   "id": "L8-011",
@@ -4036,7 +7302,15 @@ window.QUESTION_BANK = [
    "两个半加器 + 一个或门",
    "一个半减器 + 一个非门"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "A full subtractor is composed of which set of components?",
+  "options_en": [
+   "Two half subtractors + one OR gate + one NOT gate",
+   "Two full adders + two NOT gates",
+   "Two half adders + one OR gate",
+   "One half subtractor + one NOT gate"
+  ],
+  "explain_en": "A full subtractor = two half subtractors + an OR gate + a NOT gate; it has three inputs and two outputs, and Z is the borrow coming from the previous LSB."
  },
  {
   "id": "L8-012",
@@ -4053,7 +7327,15 @@ window.QUESTION_BANK = [
    "0110",
    "1100"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "The Excess-3 code of the decimal number 9 is:",
+  "options_en": [
+   "1001",
+   "1101",
+   "0110",
+   "1100"
+  ],
+  "explain_en": "Excess-3 = decimal + 3 converted to binary: 9+3=12=1100; 1001 is the BCD code of 9."
  },
  {
   "id": "L8-013",
@@ -4070,7 +7352,15 @@ window.QUESTION_BANK = [
    "W = Σm(0,1,2,3,4) + d(10~15)",
    "W = Σm(5,6,7,8,9) + d(10~15)"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "In a BCD-to-Excess-3 converter, the minterm expression for the most significant output W is:",
+  "options_en": [
+   "W = Σm(5,6,7,8,9) + d(0,1,2,3)",
+   "W = Σm(1,2,3,4,9) + d(10~15)",
+   "W = Σm(0,1,2,3,4) + d(10~15)",
+   "W = Σm(5,6,7,8,9) + d(10~15)"
+  ],
+  "explain_en": "In the truth table W=1 only for 5~9 (the MSB of Excess-3 is 1 only in those cases); 1010~1111 are invalid BCD codes and are all treated as don't-cares d(10~15)."
  },
  {
   "id": "L8-014",
@@ -4087,7 +7377,15 @@ window.QUESTION_BANK = [
    "AC'",
    "B"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "When simplifying W on the Karnaugh map, the two whole rows AB=11 and AB=10 are circled together with the don't-care cells into a group of 8; the resulting term is:",
+  "options_en": [
+   "A",
+   "A'",
+   "AC'",
+   "B"
+  ],
+  "explain_en": "An 8-cell group eliminates the three variables B, C and D, leaving only A; circling only 4 cells would give just AC', which is exactly why don't-care terms are used to enlarge the group."
  },
  {
   "id": "L8-015",
@@ -4104,7 +7402,15 @@ window.QUESTION_BANK = [
    "Z = C'D'",
    "Z = CD + C'D'"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "The simplest output of a BCD-to-Excess-3 converter is the least significant bit Z; its simplified result is:",
+  "options_en": [
+   "Z = D",
+   "Z = D'",
+   "Z = C'D'",
+   "Z = CD + C'D'"
+  ],
+  "explain_en": "The LSB of Excess-3 is exactly the complement of the BCD LSB, so Z=D' and only one NOT gate is needed; CD+C'D' is the result for output Y."
  },
  {
   "id": "L8-016",
@@ -4121,7 +7427,15 @@ window.QUESTION_BANK = [
    "用 n 个半加器即可，不需要任何进位输入",
    "用 1 个 n:2ⁿ 译码器加 n 个或门实现"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Which description of an n-bit parallel adder is correct?",
+  "options_en": [
+   "It cascades n full adders, the carry propagates bit by bit, and more bits mean slower operation",
+   "It uses one full adder together with a shift register and works bit by bit",
+   "n half adders are enough and no carry input is needed",
+   "It uses one n:2ⁿ decoder plus n OR gates"
+  ],
+  "explain_en": "n bits require n full adders (n FAs for n bits), and the key delay comes from the carry rippling through the stages; a design with a single full adder is a serial adder."
  },
  {
   "id": "L8-017",
@@ -4138,7 +7452,15 @@ window.QUESTION_BANK = [
    "C1、C5、C9、C13、C17",
    "C1、C4、C8、C12、C16"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "When four 4-bit parallel adders are cascaded into a 16-bit adder, the carry nodes are numbered:",
+  "options_en": [
+   "C1, C2, C3, C4, C5",
+   "C1, C9, C17",
+   "C1, C5, C9, C13, C17",
+   "C1, C4, C8, C12, C16"
+  ],
+  "explain_en": "16 bits = 4 groups × 4 bits; each block handles 4 bits and produces one carry, so the carry numbers differ by 4."
  },
  {
   "id": "L8-018",
@@ -4155,7 +7477,15 @@ window.QUESTION_BANK = [
    "S_i = X' + Y + 1",
    "S_i = X − Y − 1"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "When the control signal of an adder/subtractor is S=1, the operation performed by the circuit is:",
+  "options_en": [
+   "S_i = X + Y, i.e., addition",
+   "S_i = X + Y' + 1, i.e., X − Y",
+   "S_i = X' + Y + 1",
+   "S_i = X − Y − 1"
+  ],
+  "explain_en": "When S=1, Z_i=S⊕Y_i=Y_i', and Cin is also tied to S=1, so S_i=X+Y'+1, which is exactly the two's-complement operation X−Y."
  },
  {
   "id": "L8-019",
@@ -4172,7 +7502,15 @@ window.QUESTION_BANK = [
    "结果为负，需要借位",
    "加法器已溢出"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "When the adder/subtractor performs subtraction (S=1) and Cout=0, this means:",
+  "options_en": [
+   "The result is positive and no borrow is needed",
+   "The result is zero",
+   "The result is negative and a borrow is needed",
+   "The adder has overflowed"
+  ],
+  "explain_en": "In subtraction Cout=1 means no borrow is needed (the result is positive); Cout=0 means the result is negative and a borrow is required."
  },
  {
   "id": "L8-020",
@@ -4189,7 +7527,15 @@ window.QUESTION_BANK = [
    "只有 K=1 时才需要校正",
    "K=1（和 ≥16）、或 Z₈Z₄=1（和 ≥12）、或 Z₈Z₂=1（10、11、14、15）时都要校正"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "For the BCD adder correction condition C = K + Z₈Z₄ + Z₈Z₂, which explanation is correct?",
+  "options_en": [
+   "Z₈Z₄=1 corresponds to a binary sum of exactly 10 or 11",
+   "Z₁ is also needed in the decision, and correction is required whenever Z₁=1",
+   "Correction is required only when K=1",
+   "Correction is required when K=1 (sum ≥16), or Z₈Z₄=1 (sum ≥12), or Z₈Z₂=1 (10, 11, 14, 15)"
+  ],
+  "explain_en": "Z₈Z₄=1 covers 1100~1111 (≥12) and Z₈Z₂=1 covers 1010, 1011, 1110 and 1111; the correction logic takes only K, Z₈, Z₄ and Z₂ as inputs and is independent of Z₁."
  },
  {
   "id": "L8-021",
@@ -4206,7 +7552,15 @@ window.QUESTION_BANK = [
    "接到第一个 4 位加法器的 B 端",
    "与原二进制和直接相或"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "In a BCD adder, where is the correction value 0110 added?",
+  "options_en": [
+   "It is fed to the B input of the second 4-bit adder (B₃B₂B₁B₀ = 0 C C 0)",
+   "It is connected to the Cin of the second 4-bit adder",
+   "It is connected to the B input of the first 4-bit adder",
+   "It is ORed directly with the binary sum"
+  ],
+  "explain_en": "The second adder is responsible only for the correction of adding 0110; 0110 is injected at the B input (two of its bits are provided by the decision signal C), not at Cin."
  },
  {
   "id": "L8-022",
@@ -4215,7 +7569,7 @@ window.QUESTION_BANK = [
   "type": "mcq",
   "difficulty": 3,
   "stem": "4 位数值比较器中 (A < B) 的表达式是：",
-  "explain": "判断 A<B：从最高位开始，只要更高位全部相等（x₃、x₃x₂、x₃x₂x₁ 都为 1），且当前位 A=0、B=1，就判定 A<B；四项分别对应第 3、2、1、0 位。干扰项中 A₃B₃' + x₃A₂B₂' + …… 是 (A>B) 的式子，x₃x₂x₁x₀ 是 (A=B)，最后一项只逐位比较、缺少“更高位相等”的条件。",
+  "explain": "判断 A<B：更高位全部相等（x₃、x₃x₂、x₃x₂x₁ 为 1）且当前位 A=0、B=1；四项对应第 3、2、1、0 位。A₃'B₃ + x₃A₂'B₂ + …… 是 (A>B)，x₃x₂x₁x₀ 是 (A=B)；A₃'B₃ + A₂'B₂ + A₁'B₁ + A₀'B₀ 只逐位比较，缺少“更高位相等”的条件。",
   "ref": "L8 p039",
   "options": [
    "A₃'B₃ + x₃A₂'B₂ + x₃x₂A₁'B₁ + x₃x₂x₁A₀'B₀",
@@ -4223,7 +7577,15 @@ window.QUESTION_BANK = [
    "A₃B₃' + x₃A₂B₂' + x₃x₂A₁B₁' + x₃x₂x₁A₀B₀'",
    "A₃'B₃ + A₂'B₂ + A₁'B₁ + A₀'B₀"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "In a 4-bit magnitude comparator, the expression for (A < B) is:",
+  "options_en": [
+   "A₃'B₃ + x₃A₂'B₂ + x₃x₂A₁'B₁ + x₃x₂x₁A₀'B₀",
+   "x₃x₂x₁x₀",
+   "A₃B₃' + x₃A₂B₂' + x₃x₂A₁B₁' + x₃x₂x₁A₀B₀'",
+   "A₃'B₃ + A₂'B₂ + A₁'B₁ + A₀'B₀"
+  ],
+  "explain_en": "A<B requires all higher bits to be equal (x₃, x₃x₂ and x₃x₂x₁ are 1) while the current bit has A=0 and B=1; the four terms correspond to bits 3, 2, 1 and 0. A₃'B₃ + x₃A₂'B₂ + … is (A>B), x₃x₂x₁x₀ is (A=B), and A₃'B₃ + A₂'B₂ + A₁'B₁ + A₀'B₀ only compares bit by bit without the condition that the higher bits are equal."
  },
  {
   "id": "L8-023",
@@ -4240,7 +7602,15 @@ window.QUESTION_BANK = [
    "第 i 位相等，x_i = A_iB_i + A_i'B_i'（同或）",
    "第 i 位 A_i < B_i"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "The intermediate variable x_i in a 4-bit comparator represents:",
+  "options_en": [
+   "The carry generated at bit i",
+   "A_i > B_i at bit i",
+   "The equality of bit i, x_i = A_iB_i + A_i'B_i' (XNOR)",
+   "A_i < B_i at bit i"
+  ],
+  "explain_en": "x_i is the bit-equality result and equals XNOR, so (A=B)=x₃x₂x₁x₀."
  },
  {
   "id": "L8-024",
@@ -4257,7 +7627,15 @@ window.QUESTION_BANK = [
    "100–10000 个逻辑门",
    "10000 个以上逻辑门"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Medium-scale integration (MSI) usually means a chip integrating:",
+  "options_en": [
+   "fewer than 10 logic gates",
+   "10–100 logic gates",
+   "100–10000 logic gates",
+   "more than 10000 logic gates"
+  ],
+  "explain_en": "MSI means 10–100 gates; fewer than 10 is SSI and 100–10000 is LSI, these three integration levels are often tested together."
  },
  {
   "id": "L8-025",
@@ -4274,7 +7652,15 @@ window.QUESTION_BANK = [
    "从 2ⁿ 条输入中选 1 条送到唯一输出，需 n 条选择线",
    "把一条输入分配到 2ⁿ 条输出之一"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "The function and typical use of an encoder are:",
+  "options_en": [
+   "It converts n input lines into 2ⁿ output lines, and is commonly used to drive seven-segment displays",
+   "It encodes 2ⁿ input lines into n output lines, reducing hardware wiring (e.g., a keyboard)",
+   "It selects 1 of 2ⁿ inputs and sends it to the single output, using n select lines",
+   "It distributes one input to one of 2ⁿ outputs"
+  ],
+  "explain_en": "An encoder has 2ⁿ inputs and n outputs and aims to reduce wiring, the typical case being a keyboard; the n→2ⁿ device used for 7-segment displays is a decoder, and devices with select lines are MUX/DEMUX."
  },
  {
   "id": "L8-026",
@@ -4291,7 +7677,15 @@ window.QUESTION_BANK = [
    "输出必须取反后才有效",
    "译码器的使能端没有接"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Why do don't-care terms X appear in the truth table of a 4-to-2 encoder?",
+  "options_en": [
+   "The number of input variables is too small to fill the truth table",
+   "A plain encoder requires mutually exclusive inputs (only one 1 at a time); with all 0s or several 1s the output is undefined",
+   "The output is valid only after being inverted",
+   "The enable input of the decoder is not connected"
+  ],
+  "explain_en": "An encoder defines its outputs only for the case where exactly one input is 1, and all other combinations are marked X; this is also why a priority encoder is needed in practice."
  },
  {
   "id": "L8-027",
@@ -4308,7 +7702,15 @@ window.QUESTION_BANK = [
    "1 个反相器 + 4 个异或门",
    "2 个反相器 + 4 个 2 输入与门"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "Implementing a 2-to-4 decoder with gates (active-high outputs, no enable input) requires:",
+  "options_en": [
+   "4 NOT gates + 2 AND gates",
+   "2 NOT gates + 4 OR gates",
+   "1 NOT gate + 4 XOR gates",
+   "2 NOT gates + 4 2-input AND gates"
+  ],
+  "explain_en": "Each output is one minterm (F₀=X'Y', F₁=X'Y, F₂=XY', F₃=XY), so in general an n-bit decoder needs n inverters plus 2ⁿ n-input AND gates."
  },
  {
   "id": "L8-028",
@@ -4325,7 +7727,15 @@ window.QUESTION_BANK = [
    "两块译码器的 E 都接 1，把对应输出相或",
    "w 同时接两块译码器的 E，另一块的输出取反"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Two 2:4 decoders with enable inputs are used to build a 3:8 decoder. The correct connection is:",
+  "options_en": [
+   "x and y go to S₁ and S₀ of both decoders; the high bit w drives the E of the upper decoder through an inverter, while w directly drives the E of the lower decoder",
+   "w and x go to S₁ and S₀ of both decoders, and y goes to the enable inputs",
+   "Both decoders have E tied to 1 and their corresponding outputs are ORed",
+   "w drives the E of both decoders, and the outputs of one decoder are inverted"
+  ],
+  "explain_en": "The high bit performs chip selection and the low bits select the line: since E=1 is active, the upper block is driven by w' (it works when w=0) and the lower block by w, so the two are never active at the same time."
  },
  {
   "id": "L8-029",
@@ -4342,7 +7752,15 @@ window.QUESTION_BANK = [
    "1 块 3:8 加 8 个或门",
    "2 块 2:4，把全部输入并联"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "A 4:16 decoder is built from 3:8 decoders with enable inputs. The correct approach is:",
+  "options_en": [
+   "Four 3:8 decoders in parallel, with the low two bits used for chip selection",
+   "Two 3:8 decoders: the highest bit w performs chip selection, and x, y, z go to S₂, S₁, S₀ of both decoders",
+   "One 3:8 decoder plus 8 OR gates",
+   "Two 2:4 decoders with all inputs connected in parallel"
+  ],
+  "explain_en": "16 outputs = 2 × 8; the low three input bits go to both 3:8 decoders, and w drives one E directly and the other through an inverter; pins 0~7 of the upper block give F₀~F₇ and those of the lower block give F₈~F₁₅."
  },
  {
   "id": "L8-030",
@@ -4359,7 +7777,15 @@ window.QUESTION_BANK = [
    "n 输入 m 输出的组合电路，可用一个 n:2ⁿ 译码器加 2ⁿ 个或门实现",
    "n 输入 m 输出的组合电路，可用一个 n:2ⁿ 译码器加 m 个或门实现"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "The general conclusion for implementing combinational logic with decoders is:",
+  "options_en": [
+   "It can be done with one 2ⁿ:n decoder plus n OR gates",
+   "m AND gates must additionally be used to multiply the minterms together",
+   "An n-input, m-output combinational circuit can be built with one n:2ⁿ decoder plus 2ⁿ OR gates",
+   "An n-input, m-output combinational circuit can be built with one n:2ⁿ decoder plus m OR gates"
+  ],
+  "explain_en": "The number of OR gates equals the number of outputs m (not the number of minterms), and the number of inputs of each OR gate equals the number of minterms contained in that function."
  },
  {
   "id": "L8-031",
@@ -4376,7 +7802,15 @@ window.QUESTION_BANK = [
    "S 接 1、2、4，C 接 3、5、6",
    "S 接 0、3、5、6，C 接 1、2、4、7"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "When a 3:8 decoder plus OR gates implements a full adder, the correct wiring is:",
+  "options_en": [
+   "S to output lines 3, 5, 6, 7 and C to 1, 2, 4, 7",
+   "S to output lines 1, 2, 4, 7 and C to 3, 5, 6, 7",
+   "S to 1, 2, 4 and C to 3, 5, 6",
+   "S to 0, 3, 5, 6 and C to 1, 2, 4, 7"
+  ],
+  "explain_en": "S(x,y,z)=Σm(1,2,4,7) (an odd number of 1s) and C=Σm(3,5,6,7) (at least two 1s); m7 feeds both OR gates."
  },
  {
   "id": "L8-032",
@@ -4393,7 +7827,15 @@ window.QUESTION_BANK = [
    "Y = I₀S₁'S₀' + I₁S₁'S₀ + I₂S₁S₀' + I₃S₁S₀",
    "Y = I₀S₁ + I₁S₀ + I₂S₁' + I₃S₀'"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "The output expression of a 4-to-1 multiplexer is:",
+  "options_en": [
+   "Y = I₀S₁S₀ + I₁S₁S₀' + I₂S₁'S₀ + I₃S₁'S₀'",
+   "Y = (I₀+I₁)S₁' + (I₂+I₃)S₁",
+   "Y = I₀S₁'S₀' + I₁S₁'S₀ + I₂S₁S₀' + I₃S₁S₀",
+   "Y = I₀S₁ + I₁S₀ + I₂S₁' + I₃S₀'"
+  ],
+  "explain_en": "The output is the sum of the data lines ANDed with the minterms of the select lines (SOP): S₁S₀=00 selects I₀, 01 selects I₁, 10 selects I₂ and 11 selects I₃."
  },
  {
   "id": "L8-033",
@@ -4410,7 +7852,15 @@ window.QUESTION_BANK = [
    "三条选择线全部并联到两块 4:1",
    "只需 S₂、S₁ 两条选择线"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Two 4:1 MUXes plus one 2:1 MUX build an 8:1 MUX. The division of the select lines is:",
+  "options_en": [
+   "S₂ selects the upper and lower 4:1 blocks, while S₁ and S₀ select one of the four channels within a block",
+   "S₀ selects the upper and lower blocks, while S₂ and S₁ select within a block",
+   "All three select lines are connected in parallel to both 4:1 MUXes",
+   "Only two select lines, S₂ and S₁, are needed"
+  ],
+  "explain_en": "8 channels need 3 select lines (2³=8): the highest bit S₂ performs the block selection and S₁S₀ select the channel inside a block."
  },
  {
   "id": "L8-034",
@@ -4427,7 +7877,15 @@ window.QUESTION_BANK = [
    "16 个 4:1，4 条选择线",
    "5 个 4:1，4 条选择线 S₃S₂S₁S₀"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "To build a 16:1 MUX from 4:1 MUXes, how many 4:1 MUXes and how many select lines are needed?",
+  "options_en": [
+   "Four 4:1 MUXes, 4 select lines",
+   "Five 4:1 MUXes, 3 select lines",
+   "Sixteen 4:1 MUXes, 4 select lines",
+   "Five 4:1 MUXes, 4 select lines S₃S₂S₁S₀"
+  ],
+  "explain_en": "Four 4:1 MUXes handle I₀~I₃, I₄~I₇, I₈~I₁₁ and I₁₂~I₁₅ (selected by S₁S₀), and a fifth 4:1 MUX selects the group with S₃S₂, giving 4 select lines in total."
  },
  {
   "id": "L8-035",
@@ -4444,7 +7902,15 @@ window.QUESTION_BANK = [
    "Y₂ = D·S₁·S₀",
    "Y₂ = D·S₁·S₀'"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "In a 1-to-4 demultiplexer, the expression for output Y₂ is:",
+  "options_en": [
+   "Y₂ = D + S₁·S₀'",
+   "Y₂ = D·S₁'·S₀'",
+   "Y₂ = D·S₁·S₀",
+   "Y₂ = D·S₁·S₀'"
+  ],
+  "explain_en": "Each output = D × one minterm: Y₀=D·S₁'S₀', Y₁=D·S₁'S₀, Y₂=D·S₁S₀' and Y₃=D·S₁S₀, so exactly one output equals D at any time."
  },
  {
   "id": "L8-036",
@@ -4461,7 +7927,15 @@ window.QUESTION_BANK = [
    "2ⁿ 个字",
    "n² 个字"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "How many words does a ROM with n address lines have?",
+  "options_en": [
+   "n words",
+   "2n words",
+   "2ⁿ words",
+   "n² words"
+  ],
+  "explain_en": "The word count is 2^(number of address lines); the capacity in bits = word count × word length, where the address selects the row and the word length determines the number of bits in a row."
  },
  {
   "id": "L8-037",
@@ -4478,7 +7952,15 @@ window.QUESTION_BANK = [
    "必须先把函数化简成最简与或式",
    "没有利用无关项（浪费存储空间），且输入变量数有限"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "The main disadvantage of implementing Boolean functions with a ROM is:",
+  "options_en": [
+   "It can implement only a single output function",
+   "The outputs cannot be read out in parallel",
+   "The function must first be simplified into minimal sum-of-products form",
+   "It does not exploit don't-care terms (wasting storage), and the number of input variables is limited"
+  ],
+  "explain_en": "The advantage of a ROM is direct table lookup without simplification; the drawback is precisely that don't-cares are not exploited at all, and since 10 inputs need 1K, 16 inputs 64K and 20 inputs 1M, the size explodes exponentially with the number of inputs."
  },
  {
   "id": "L8-038",
@@ -4495,7 +7977,15 @@ window.QUESTION_BANK = [
    "5 条地址线，32 个输出",
    "6 条地址线，4 个输出"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "How many address lines and how many outputs (OR gates) does a 32×4 ROM need?",
+  "options_en": [
+   "4 address lines, 32 outputs",
+   "5 address lines, 4 outputs",
+   "5 address lines, 32 outputs",
+   "6 address lines, 4 outputs"
+  ],
+  "explain_en": "2⁵=32 words, so there are 5 address lines and the decoder is 5×32; the word length is 4 bits, so there are only 4 OR-gate outputs F₁~F₄, and the number of fuses is 32×4=128."
  },
  {
   "id": "L8-039",
@@ -4510,7 +8000,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "A combinational logic circuit contains no feedback loop, and its output depends only on the current input.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "The handbook defines that each output depends solely on the current input, and in the figure the signal flows one way from input to output with no feedback line."
  },
  {
   "id": "L8-040",
@@ -4525,7 +8021,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "A half adder has three inputs, one of which, Z, is the carry input from the lower bit.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "A half adder has only the two inputs X and Y, no carry input, and can add only two bits; the three-input (X, Y, Z), two-output device is a full adder."
  },
  {
   "id": "L8-041",
@@ -4540,7 +8042,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Excess-3 code is self-complementing: complementing each bit of the Excess-3 code of a number gives the Excess-3 code of its 9's complement.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "For example, the Excess-3 code of decimal 2 is 0101, and complementing each bit gives 1010, which is exactly the Excess-3 code of 7; subtraction therefore needs only complementing, without additional circuitry."
  },
  {
   "id": "L8-042",
@@ -4555,7 +8063,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "In a BCD adder, if the binary sum is ≥16, 0110 must be added twice in succession to obtain the correct BCD sum.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "The correction adds 0110 only once; the maximum of two BCD numbers is 9+9+1=19, and after adding 6 it does not exceed 25, so a single correction is sufficient."
  },
  {
   "id": "L8-043",
@@ -4570,7 +8084,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "A magnitude comparator compares starting from the most significant bit: if the high bits differ, the order is decided; only when they are equal are the next bits compared.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "Every term of (A<B) requires all higher bits to be equal (the x's are multiplied together), and once a bit decides the outcome, no further bits are examined."
  },
  {
   "id": "L8-044",
@@ -4585,7 +8105,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "A demultiplexer is equivalent to a decoder with an enable input: connecting the data D to the enable input E of the decoder is sufficient.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "Demultiplexer is similar to decoder with enable: the enabled output equals D and the others are 0; conversely, a decoder with enable is a demultiplexer."
  },
  {
   "id": "L8-045",
@@ -4600,7 +8126,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "MSI decoders mostly use zero-enable (0-enable), that is, the device works when E'=0 and all outputs are 0 when E'=1.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "0-enable and 1-enable are logically equivalent, with only the enable column inverted: the valid rows of the two truth tables are exactly the same."
  },
  {
   "id": "L8-046",
@@ -4615,7 +8147,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Because a 2:1 MUX has only one select line, an 8:1 multiplexer cannot be built from 2:1 MUXes alone.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "They can be cascaded as a tree: a 2ⁿ:1 MUX needs only 2ⁿ−1 2:1 MUXes, so 8:1 uses 7 of them in 3 levels."
  },
  {
   "id": "L8-047",
@@ -4630,7 +8168,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "After programming, a PROM can be erased by ultraviolet light and then rewritten.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "A PROM is written by blowing fuses and cannot be erased after programming (one-time programmable); the device that can be erased entirely by ultraviolet light is an EPROM."
  },
  {
   "id": "L8-048",
@@ -4645,7 +8189,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "The internal structure of a PROM is a programmable AND array plus a fixed (hard-wired) OR array.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "A PROM is exactly the opposite: the AND array is fixed (that is, an n:2ⁿ decoder generating all 2ⁿ minterms) and the OR array is programmable; the device with both arrays programmable is a PLA."
  },
  {
   "id": "L8-049",
@@ -4660,7 +8210,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "An encoder has 2ⁿ input lines and n output lines, its input/output line-count relationship is exactly the reverse of a decoder's.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "Encoding is 2ⁿ→n (e.g., 8-to-3) and decoding is n→2ⁿ (e.g., 3-to-8); the two are inverse processes."
  },
  {
   "id": "L8-050",
@@ -4675,7 +8231,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "In an adder/subtractor, connecting the control signal S only to the control inputs of the XOR gates is enough to perform subtraction; it need not also be connected to the Cin of the adder.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "Subtraction requires complementing and adding 1, so S must drive both the control inputs of all XOR gates and the Cin of the adder; without the +1 it is not two's-complement subtraction."
  },
  {
   "id": "L8-051",
@@ -4690,7 +8252,14 @@ window.QUESTION_BANK = [
    "X'Y",
    "X'·Y",
    "X′Y"
-  ]
+  ],
+  "stem_en": "The borrow output of a half subtractor is B = ___ (expressed with X, Y and NOT/AND operations).",
+  "answers_en": [
+   "X'Y",
+   "X'·Y",
+   "X′Y"
+  ],
+  "explain_en": "A borrow from the higher position is needed only when X=0 and Y=1 (0−1), so B=X'Y; the difference D=X⊕Y is exactly the same as the sum of a half adder."
  },
  {
   "id": "L8-052",
@@ -4699,14 +8268,22 @@ window.QUESTION_BANK = [
   "type": "fill",
   "difficulty": 2,
   "stem": "全加器进位输出的最小项之和（与或式）为 C = ___（用 X、Y、Z 的与/或表示）。",
-  "explain": "卡诺图中 C 的三个 1 格两两相邻，圈得 XY、XZ、YZ；等价写法为 C=XY+(X⊕Y)Z。",
+  "explain": "C 的四个 1 格是 m3、m5、m6、m7，可圈成三个相邻对：XY、XZ、YZ；等价写法为 C=XY+(X⊕Y)Z。",
   "ref": "L8 p011",
   "answers": [
    "XY + XZ + YZ",
    "XY+(X⊕Y)Z",
    "X'YZ+XY'Z+XYZ'+XYZ",
    "XY+XZ+YZ"
-  ]
+  ],
+  "stem_en": "The sum-of-minterms (sum-of-products) form of the full-adder carry output is C = ___ (expressed with AND/OR of X, Y, Z).",
+  "answers_en": [
+   "XY + XZ + YZ",
+   "XY+(X⊕Y)Z",
+   "X'YZ+XY'Z+XYZ'+XYZ",
+   "XY+XZ+YZ"
+  ],
+  "explain_en": "The four 1-cells of C are m3, m5, m6 and m7, which can be circled as three adjacent pairs XY, XZ and YZ; an equivalent form is C=XY+(X⊕Y)Z."
  },
  {
   "id": "L8-053",
@@ -4720,7 +8297,13 @@ window.QUESTION_BANK = [
   "answers": [
    "X⊕Y⊕Z",
    "X'Y'Z+X'YZ'+XY'Z'+XYZ"
-  ]
+  ],
+  "stem_en": "The difference output of a full subtractor is D = ___ (in terms of X, Y, Z).",
+  "answers_en": [
+   "X⊕Y⊕Z",
+   "X'Y'Z+X'YZ'+XY'Z'+XYZ"
+  ],
+  "explain_en": "D has exactly the same expression as the sum S of a full adder (the pairwise XOR of three 1s); the borrow is B=X'Y+X'Z+YZ."
  },
  {
   "id": "L8-054",
@@ -4734,7 +8317,13 @@ window.QUESTION_BANK = [
   "answers": [
    "1000",
    "1000B"
-  ]
+  ],
+  "stem_en": "The Excess-3 code of the decimal number 5 is ___ (give 4 binary bits).",
+  "answers_en": [
+   "1000",
+   "1000B"
+  ],
+  "explain_en": "Excess-3 = decimal + 3: 5+3=8=1000, which can also be seen as the BCD code 0101 plus 0011."
  },
  {
   "id": "L8-055",
@@ -4749,7 +8338,14 @@ window.QUESTION_BANK = [
    "0110",
    "0110B",
    "6"
-  ]
+  ],
+  "stem_en": "When a BCD adder finds that the result is ≥10, it must add ___ to the binary sum to obtain a valid BCD code (give 4 binary bits).",
+  "answers_en": [
+   "0110",
+   "0110B",
+   "6"
+  ],
+  "explain_en": "The correction value is 0110 (decimal 6), and it can be added only once; for example, 9+9 gives the binary sum 10010, and adding 0110 to the low four bits 0010 gives 1000 and produces a carry."
  },
  {
   "id": "L8-056",
@@ -4766,7 +8362,14 @@ window.QUESTION_BANK = [
    "K+Z8Z4+Z8Z2",
    "K + Z₈Z₄ + Z₈Z₂",
    "K+Z₈·Z₄+Z₈·Z₂"
-  ]
+  ],
+  "stem_en": "The correction condition of a BCD adder is C = ___ (in terms of K, Z₈, Z₄, Z₂).",
+  "answers_en": [
+   "K + Z₈Z₄ + Z₈Z₂",
+   "K+Z8Z4+Z8Z2",
+   "K+Z8·Z4+Z8·Z2"
+  ],
+  "explain_en": "K is the carry of the first 4-bit adder, and Z₈/Z₄/Z₂ are the bits of the binary sum; the correction logic uses only these four signals and is independent of Z₁."
  },
  {
   "id": "L8-057",
@@ -4780,7 +8383,13 @@ window.QUESTION_BANK = [
   "answers": [
    "7",
    "七个"
-  ]
+  ],
+  "stem_en": "Building an 8:1 multiplexer from 2:1 multiplexers alone requires ___ 2:1 MUXes (give a number).",
+  "answers_en": [
+   "7",
+   "seven"
+  ],
+  "explain_en": "A 2ⁿ:1 MUX built only from 2:1 MUXes needs 2ⁿ−1 of them, arranged as a tree with n=3 levels."
  },
  {
   "id": "L8-058",
@@ -4794,7 +8403,12 @@ window.QUESTION_BANK = [
   "answers": [
    "128",
    "128个"
-  ]
+  ],
+  "stem_en": "The whole array of a 32×4 ROM requires ___ fuses in total (give a number).",
+  "answers_en": [
+   "128"
+  ],
+  "explain_en": "There are 32 minterm lines, each carrying 4 fuses (one for each of the 4 OR gates), so 32×4=128 in total."
  },
  {
   "id": "L8-059",
@@ -4809,7 +8423,13 @@ window.QUESTION_BANK = [
    "D4 + D5 + D6 + D7",
    "D4+D5+D6+D7",
    "D₄+D₅+D₆+D₇"
-  ]
+  ],
+  "stem_en": "For an 8-to-3 encoder (octal to binary), the most significant output is x = ___ (in terms of D₀~D₇).",
+  "answers_en": [
+   "D₄ + D₅ + D₆ + D₇",
+   "D4+D5+D6+D7"
+  ],
+  "explain_en": "x=D₄+D₅+D₆+D₇, y=D₂+D₃+D₆+D₇ and z=D₁+D₃+D₅+D₇: indices ≥4 go to x, indices whose residue mod 4 is ≥2 go to y, and odd indices go to z."
  },
  {
   "id": "L8-060",
@@ -4826,7 +8446,14 @@ window.QUESTION_BANK = [
    "1、3、5、6",
    "1356",
    "i1 i3 i5 i6"
-  ]
+  ],
+  "stem_en": "To implement F(A,B,C)=Σm(1,3,5,6) with an 8:1 MUX (A, B, C on the select lines), which data lines should be tied to 1?",
+  "answers_en": [
+   "I₁, I₃, I₅, I₆",
+   "I1, I3, I5, I6",
+   "1, 3, 5, 6"
+  ],
+  "explain_en": "The output is Σ m_i·I_i; tie the data lines corresponding to the minterms of the function to 1 and the rest to 0, so I₁, I₃, I₅ and I₆ are tied to 1 (the wiring pattern is 0,1,0,1,0,1,1,0)."
  },
  {
   "id": "L8-061",
@@ -4843,7 +8470,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 2,
   "explain": "p068：PLD 以 ROM 为代表，ROM/PROM 属于 PLD。p072：PROM 由硬连线的与阵列（n:2ⁿ 译码器，产生全部 2ⁿ 个最小项）+ 可编程的或阵列组成，即与阵列固定、或阵列可编程。与 PAL/PLA 的区别：PAL 的或阵列固定；PLA 的与、或阵列皆可编程。",
-  "ref": "L8 p072"
+  "ref": "L8 p072",
+  "stem_en": "Programmable logic devices (PLDs) are represented by read-only memories. Which statement about the AND-array/OR-array programmability of PROM, PAL and PLA is correct?",
+  "options_en": [
+   "PROM: AND array programmable, OR array fixed; PAL: both arrays programmable; PLA: OR array fixed",
+   "The AND arrays of PROM, PAL and PLA are all fixed and only the OR array is programmable",
+   "PROM: AND array fixed, OR array programmable; PAL: OR array fixed; PLA: both arrays programmable",
+   "PROM: both arrays programmable; PAL: AND array fixed; PLA: OR array fixed"
+  ],
+  "explain_en": "p068: PLDs are represented by ROM, and ROM/PROM belong to PLDs. p072: a PROM consists of a hard-wired AND array (an n:2ⁿ decoder generating all 2ⁿ minterms) plus a programmable OR array, i.e., the AND array is fixed and the OR array is programmable. The difference from PAL/PLA: the OR array of a PAL is fixed, while both arrays of a PLA are programmable."
  },
  {
   "id": "L8-062",
@@ -4860,24 +8495,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 1,
   "explain": "p054：F₀=1 时输出 00，与「全部输入为 0」的未定义情况共用 00，所以 F₀ 项被 don't care 化简掉，普通编码器无法区分「无输入」。p055：普通编码器还要求同一时刻只有一条输入为 1（输入互斥），多条输入同时为 1 时输出无定义，因此大多数情况下需要优先编码器。",
-  "ref": "L8 p054"
- },
- {
-  "id": "L8-063",
-  "lecture": "L8",
-  "topic": "竞态与亚稳态",
-  "type": "mcq",
-  "difficulty": 3,
-  "stem": "关于 SR 与 JK 触发器中的亚稳态（metastability）与 race-around（绕圈竞争），下列哪项正确？",
-  "options": [
-   "SR 的 S=R=1 是禁止输入，会使锁存器中 Q 与 Q̅ 同时为 0、触发器中产生亚稳态；电平触发的 JK 锁存器可能出现 race-around，主从结构把采样（主相）与输出更新（从相）分成两个阶段来缓解",
-   "SR 的 S=R=1 是合法翻转态，不会产生亚稳态；race-around 只出现在主从 SR 中",
-   "JK 的 J=K=1 是禁止输入，必然产生亚稳态，因此主从结构无法缓解 race-around",
-   "亚稳态只与时钟频率有关，与 S、R 的输入组合无关"
+  "ref": "L8 p054",
+  "stem_en": "The output equations of a 4-to-2 plain encoder are D₀ = F₁ + F₃ and D₁ = F₂ + F₃, so the input F₀ appears in no output equation. Which explanation is correct?",
+  "options_en": [
+   "The F₀ line is floating and damaged inside the chip, so it takes part in no output equation",
+   "When F₀=1 the output is 00, which is shared with the undefined case of all inputs 0, so the F₀ term is eliminated by don't-care simplification; a plain encoder also cannot handle several inputs being 1 at the same time, so a priority encoder is mostly used in practice",
+   "The output of F₀ is taken by the decoder, so the encoder cannot use that input line",
+   "A plain encoder can uniquely represent “no input” with 00, so no priority encoder is needed"
   ],
-  "answer": 0,
-  "explain": "p038 对比表：SR 的 S=R=1 是非法/禁止输入，锁存器中 Q 与 Q̅ 都为 0、触发器中产生亚稳态（metastability）；JK 的 J=K=1 合法，进入翻转模式。电平触发的 JK 锁存器可能出现 race-around，主从结构把采样（master 相）与输出更新（slave 相）分成两个阶段，从而缓解该问题。",
-  "ref": "L9 p038"
+  "explain_en": "p054: when F₀=1 the output is 00, which is shared with the undefined case of all inputs 0, so the F₀ term is eliminated by don't-care simplification and a plain encoder cannot distinguish “no input”. p055: a plain encoder also requires only one input to be 1 at a time (mutually exclusive inputs), and with several inputs at 1 the output is undefined, so a priority encoder is needed in most cases."
  },
  {
   "id": "L8-064",
@@ -4894,7 +8520,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 2,
   "explain": "p009 给出 S 的四种等价实现：xy'+x'y、(C+x'y')'（C=xy）、(x+y)(x'+y')、x⊕y。选项 (x+y')(x'+y) 展开为 xy + x'y'，是 XNOR（同或），等于 S 的反，不是 S。",
-  "ref": "L8 p009"
+  "ref": "L8 p009",
+  "stem_en": "The sum S of a half adder has four equivalent forms: S = xy' + x'y = (C + x'y')' = (x+y)(x'+y') = x⊕y, where C = xy. Which of the following is not equivalent to S?",
+  "options_en": [
+   "xy' + x'y",
+   "(xy + x'y')'",
+   "(x + y')(x' + y)",
+   "(x + y)(x' + y')"
+  ],
+  "explain_en": "p009 gives four equivalent implementations of S: xy'+x'y, (C+x'y')' with C=xy, (x+y)(x'+y') and x⊕y. The expression (x+y')(x'+y) expands to xy + x'y', which is XNOR (equivalence), the complement of S rather than S."
  },
  {
   "id": "L8-065",
@@ -4911,7 +8545,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "先把 POS 展开成最大项之积 f₂ = ΠM(2,4,5)，ΠM 的补集就是 Σm(0,1,3,6,7)；8×3 ROM 的地址即最小项编号，在这些地址存 1，其余存 0。",
-  "ref": "L8 p075"
+  "ref": "L8 p075",
+  "stem_en": "To implement three 3-variable functions with an 8×3 ROM, each function is first converted into standard sum-of-products form. If f₂(A,B,C) = (A+B'+C)·(A'+B), at which addresses (minterms) should f₂ store 1?",
+  "options_en": [
+   "Σm(0,1,3,6,7)",
+   "Σm(2,4,5)",
+   "Σm(0,2,4,5)",
+   "Σm(1,2,4,5)"
+  ],
+  "explain_en": "First expand the POS form into a product of maxterms f₂ = ΠM(2,4,5); the complement of ΠM is Σm(0,1,3,6,7). The addresses of the 8×3 ROM are the minterm numbers, so 1 is stored at those addresses and 0 at the others."
  },
  {
   "id": "L8-066",
@@ -4928,7 +8570,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "p070：ROM 靠掩膜编程（mask programming）在制造过程中写入，量大才便宜；PROM 属半定制芯片，靠烧断熔丝一次性编程，小批量成本高且编程后不能擦除；能擦除的是 EPROM（紫外光）与 EEPROM（电信号）。",
-  "ref": "L8 p070"
+  "ref": "L8 p070",
+  "stem_en": "Which statement about how mask ROM and PROM are written is correct?",
+  "options_en": [
+   "A mask ROM is programmed during manufacture according to the mask, which has a high startup cost but is economical for large-volume production; a PROM is written by the user, who uses dedicated hardware (a programming unit) to blow the fuses, and it cannot be erased after programming",
+   "A mask ROM is written by the user in the field by blowing fuses; a PROM can only be written by the manufacturer during production",
+   "After programming, a PROM can be erased by ultraviolet light, so it can be rewritten repeatedly",
+   "Both are semi-custom chips, and both can be electrically erased and reprogrammed"
+  ],
+  "explain_en": "p070: a ROM is written during manufacture by mask programming and is cheap only in large quantities; a PROM is a semi-custom chip programmed once by blowing fuses, has a high cost for small batches and cannot be erased after programming; the erasable devices are the EPROM (ultraviolet light) and the EEPROM (electrical signals)."
  },
  {
   "id": "L8-067",
@@ -4943,7 +8593,13 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "p042：编码器若同时有两位输入为 1，输出无定义（记 X），所以要求输入互斥；2-to-4 译码器按输入码只让一条输出线为 1，其余为 0，这正是独热编码名称的来源。",
-  "ref": "L8 p042"
+  "ref": "L8 p042",
+  "stem_en": "One-hot encoding requires that only one bit of a group of codes is 1 at any time: therefore the inputs of a plain encoder must be mutually exclusive, and the outputs of a decoder are also a set of one-hot codes — only one output line is 1 at a time.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "p042: if two encoder inputs are 1 at the same time, the output is undefined (marked X), so the inputs must be mutually exclusive; a 2-to-4 decoder makes only one output line 1 for a given input code and the others 0, which is exactly where the name one-hot comes from."
  },
  {
   "id": "L8-068",
@@ -4960,7 +8616,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "p005 四步：Mark input and output、逐门写出函数、Draw TT、Get the function；例中 F1 = (A+B)(A'+B') = A⊕B、F2 = A·B，据此判出半加器。",
-  "ref": "L8 p005"
+  "ref": "L8 p005",
+  "stem_en": "When analyzing a given combinational logic circuit to determine which function it implements, the correct order of the four-step method given in the handbook is:",
+  "options_en": [
+   "Label the inputs and outputs of the circuit → write the function of each gate starting from the gate nearest the inputs and work toward the output → draw the truth table → obtain the circuit function",
+   "Draw the truth table first → then draw the Karnaugh map → write the minimal sum-of-products expression → redraw the circuit from that expression",
+   "Write the next-state equations first → list the state table → draw the state diagram → decide which type of flip-flop it is",
+   "Implement it with a decoder first → then sum with OR gates → finally output through a multiplexer"
+  ],
+  "explain_en": "The four steps on p005 are: mark input and output, write the function of each gate, draw the TT, get the function; in the example F1 = (A+B)(A'+B') = A⊕B and F2 = A·B, from which a half adder is identified."
  },
  {
   "id": "L8-069",
@@ -4977,7 +8641,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "Excess-3 = BCD + 0011，故合法输入是 0011–1100 共 10 个（对应十进制 0–9）；小于 0011 的 0000/0001/0010 与大于 1100 的 1101/1110/1111 共 6 个作无关项处理。",
-  "ref": "L8 p030"
+  "ref": "L8 p030",
+  "stem_en": "When designing an Excess-3 → BCD converter, the 4 input variables give 16 combinations in total. Which 6 inputs never appear as valid Excess-3 codes and are therefore marked X (don't care) at the BCD outputs?",
+  "options_en": [
+   "0000, 0001, 0010, 1101, 1110, 1111",
+   "0011, 0100, 0101, 1010, 1011, 1100",
+   "0000, 0001, 0010, 0011, 0100, 0101",
+   "1010, 1011, 1100, 1101, 1110, 1111"
+  ],
+  "explain_en": "Excess-3 = BCD + 0011, so the valid inputs are 0011–1100, ten codes in total (corresponding to decimal 0–9); the 0000/0001/0010 below 0011 and the 1101/1110/1111 above 1100, six in total, are treated as don't-cares."
  },
  {
   "id": "L8-070",
@@ -4992,7 +8664,248 @@ window.QUESTION_BANK = [
    "优先编码器（priority encoder）"
   ],
   "explain": "p055：普通编码器的前提是输入互斥，所以大多数情况下需要优先编码器；p054 还指出全 0 时输出 00 与 F₀=1 时相同，普通编码器无法区分「无输入」，这一歧义也由优先编码器解决。",
-  "ref": "L8 p055"
+  "ref": "L8 p055",
+  "stem_en": "An 8-to-3 (octal to binary) plain encoder requires that only one input line be 1 at any time; if several inputs are 1 simultaneously, the output has no definite meaning (marked X in the truth table). Practical circuits therefore mostly use a ______ encoder.",
+  "answers_en": [
+   "priority",
+   "priority encoder"
+  ],
+  "explain_en": "p055: the premise of a plain encoder is mutually exclusive inputs, so a priority encoder is needed in most cases; p054 also points out that the output is 00 both when all inputs are 0 and when F₀=1, so a plain encoder cannot distinguish “no input”, an ambiguity that the priority encoder also resolves."
+ },
+ {
+  "id": "L8-071",
+  "lecture": "L8",
+  "topic": "组合/时序区别",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "对同一个逻辑电路，先后两次施加完全相同的输入组合（两次之间把输入撤到全 0 并保持足够长时间），两次测得的输出却不相同。仅凭这一现象可以断定：",
+  "options": [
+   "该电路一定含有记忆元件（锁存器、触发器等）与反馈通路，属于时序逻辑",
+   "该电路仍是组合逻辑，两次输出不同只是门延迟造成的",
+   "该电路仍是组合逻辑，只要把输入保持更久，两次输出就会相同",
+   "该电路一定是异步时序电路，因为同步时序电路的输出不会改变"
+  ],
+  "answer": 0,
+  "explain": "组合逻辑的每个输出只取决于当前输入（solely on the current input），同一输入必然给出同一输出；若输出还取决于“之前的输入”（当前状态），说明电路中有记忆，而记忆由反馈回路实现，故属时序逻辑。门延迟只影响输出变化的时刻，不会让相同输入的稳态输出不同；同步电路照样会改变输出，故“一定是异步”也不成立。",
+  "ref": "L8 p003",
+  "stem_en": "The same logic circuit is driven twice with exactly the same input combination (between the two trials the inputs are held at all 0 long enough). The output measured the second time differs from the first. From this observation alone we can conclude that:",
+  "options_en": [
+   "The circuit must contain memory elements (latches, flip-flops, etc.) and a feedback path; it is a sequential circuit",
+   "The circuit is still combinational, and the difference is caused only by gate delays",
+   "The circuit is still combinational; the two outputs will agree if the inputs are simply held longer",
+   "The circuit must be an asynchronous sequential circuit, because a synchronous one could never change its output"
+  ],
+  "explain_en": "In combinational logic each output depends solely on the current input, so identical inputs must always produce an identical output. If the output also depends on previous inputs (the current state), memory exists, and memory is implemented by a feedback loop, so the circuit is sequential. Gate delay only affects when a change appears, not the steady-state value for the same input; a synchronous circuit also changes its output, so “it must be asynchronous” is wrong too."
+ },
+ {
+  "id": "L8-072",
+  "lecture": "L8",
+  "topic": "卡诺图化简",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "4 变量卡诺图的行变量为 AB、列变量为 CD，行与列都按 00、01、11、10 排列。若函数 F(A,B,C,D) 的 1 只落在四个角上的格子（AB=00/CD=00、AB=00/CD=10、AB=10/CD=00、AB=10/CD=10），把这 4 格圈成一组后得到的最简项是：",
+  "options": [
+   "A'C'",
+   "B'D",
+   "B'D'",
+   "四个角互不相邻，根本不能圈成一组"
+  ],
+  "answer": 2,
+  "explain": "卡诺图四条边都能“卷起”：最左列与最右列相邻、最上行与最下行相邻，所以四个角上的格子彼此相邻，可以圈成 4 格一组。圈 2ᵐ 个格消去 m 个变量，4 格消去 2 个变量；这四格中 B 恒为 0、D 恒为 0，而 A、C 在圈内都变化过被消去，故最简项为 B'D'。",
+  "ref": "L8 p027",
+  "stem_en": "A 4-variable Karnaugh map has AB as the row variable and CD as the column variable, with both rows and columns ordered 00, 01, 11, 10. If the 1s of F(A,B,C,D) fall only in the four corner cells (AB=00/CD=00, AB=00/CD=10, AB=10/CD=00, AB=10/CD=10), the minimal term obtained by grouping these 4 cells is:",
+  "options_en": [
+   "A'C'",
+   "B'D",
+   "B'D'",
+   "The four corners are not adjacent, so they cannot form a group at all"
+  ],
+  "explain_en": "All four edges of a Karnaugh map wrap around: the leftmost column is adjacent to the rightmost column, and the top row is adjacent to the bottom row. The four corner cells are therefore adjacent and can form a group of 4. Grouping 2ᵐ cells eliminates m variables, so 4 cells eliminate 2 variables. In these four cells B is always 0 and D is always 0, while A and C change within the group and are eliminated, giving the minimal term B'D'."
+ },
+ {
+  "id": "L8-073",
+  "lecture": "L8",
+  "topic": "并行加法器",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "4 位并行加法器用 4 个全加器一次相加两组 4 位数，进位为逐级传递（ripple carry）。若位数从 4 位增加到 32 位而结构不变，最坏情况下从最低位进位输入到最高位进位输出的延迟大约：",
+  "options": [
+   "变为原来的 8 倍，因为最坏情况下进位仍要从最低位逐级传到最高位",
+   "保持不变，因为并行加法器的所有位是同时相加的",
+   "变为原来的 2³² 倍，因为要枚举 32 位的进位组合",
+   "约减半，因为位数增加后每个全加器负担变轻"
+  ],
+  "answer": 0,
+  "explain": "并行加法器用 n 个全加器处理 n 位、所有位同时相加，但进位是逐位传递的：关键延迟来自进位的逐级传递（ripple），位数越多越慢。4 位到 32 位是 8 倍位数，最坏进位延迟约为原来的 8 倍（随位数线性增长），既不会因“同时相加”而消失，也不是指数增长。",
+  "ref": "L8 p032",
+  "stem_en": "A 4-bit parallel adder uses four full adders to add two 4-bit numbers at once, with ripple carry propagation. If the word length is increased from 4 bits to 32 bits with the same structure, the worst-case delay from the least significant carry input to the most significant carry output approximately:",
+  "options_en": [
+   "Becomes 8 times larger, because in the worst case the carry must still ripple from the least significant bit to the most significant bit",
+   "Stays the same, because all bits of a parallel adder are added simultaneously",
+   "Becomes 2³² times larger, because the 32-bit carry combinations must be enumerated",
+   "Halves, because each full adder carries a lighter load as the word length grows"
+  ],
+  "explain_en": "A parallel adder uses n full adders to handle n bits, and all bits are added at the same time, but the carry is passed bit by bit: the critical delay comes from the ripple of the carry, so the more bits, the slower the circuit. Going from 4 bits to 32 bits means 8 times as many bits, so the worst-case carry delay is about 8 times larger (it grows linearly with the number of bits); it neither disappears because the bits are added simultaneously nor grows exponentially."
+ },
+ {
+  "id": "L8-074",
+  "lecture": "L8",
+  "topic": "级联加法器",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "两个 4 位 BCD 数相加，再加一个进位输入，共 9 个输入变量。若不采用分块级联，而直接用真值表法设计这个电路，真值表需要 ______ 行（填数字）。",
+  "answers": [
+   "512",
+   "512行"
+  ],
+  "ref": "L8 p033",
+  "stem_en": "Adding two 4-bit BCD numbers plus a carry input involves 9 input variables in total. If this circuit were designed directly from a truth table instead of by block cascading, the truth table would need ______ rows (give a number).",
+  "answers_en": [
+   "512"
+  ],
+  "explain": "9 个输入变量用真值表法需要 2⁹ = 512 行，变量一多真值表就“爆炸”，这正是改用级联（分块）方法的理由。级联法把 16 位加法器拆成 4 个 4 位加法器，用进位 C1、C5、C9、C13、C17 串起来，可扩展到任意更大位数。",
+  "explain_en": "A 9-variable design based on a truth table needs 2⁹ = 512 rows, and the truth table explodes as variables increase; that is exactly why the cascading (block) method is used. Cascading splits a 16-bit adder into four 4-bit adders chained by the carries C1, C5, C9, C13 and C17, and it can be extended to any larger word length."
+ },
+ {
+  "id": "L8-075",
+  "lecture": "L8",
+  "topic": "MSI 器件",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "手册把“一块芯片上集成 10–100 个逻辑门”的器件称为 MSI（中规模集成电路）。下列各组器件中，全部属于本讲所列 MSI 器件的是：",
+  "options": [
+   "与门、或门、非门、异或门",
+   "译码器、编码器、多路复用器/解复用器、加法器、比较器",
+   "PROM、EPROM、EEPROM、掩膜 ROM",
+   "SR 锁存器、D 触发器、JK 触发器、T 触发器"
+  ],
+  "answer": 1,
+  "explain": "MSI = 一块芯片集成 10–100 个门，本讲列出的常用 MSI 器件是编码器/译码器、MUX/DEMUX（本讲速记还包括加法器、比较器）。与门、或门、非门、异或门只是门级器件（SSI，少于 10 个门）；PROM/EPROM/EEPROM/掩膜 ROM 属可编程逻辑器件 PLD 一类；锁存器与触发器是时序逻辑的记忆元件，都不是本讲所列的 MSI 组合器件。另外 MUX/DEMUX 一定带 select 选择线，而编码器/译码器不带。",
+  "ref": "L8 p040",
+  "stem_en": "The handbook defines MSI (medium-scale integration) as a chip containing 10–100 logic gates. Which group below consists entirely of the MSI devices listed in this lecture?",
+  "options_en": [
+   "AND gates, OR gates, NOT gates, XOR gates",
+   "Decoders, encoders, multiplexers/demultiplexers, adders, comparators",
+   "PROM, EPROM, EEPROM, mask ROM",
+   "SR latches, D flip-flops, JK flip-flops, T flip-flops"
+  ],
+  "explain_en": "MSI means 10–100 gates on one chip; the common MSI devices listed in this lecture are encoders/decoders and MUX/DEMUX (the lecture summary also lists adders and comparators). AND, OR, NOT and XOR gates are only gate-level devices (SSI, fewer than 10 gates); PROM/EPROM/EEPROM/mask ROM belong to the programmable logic device (PLD) family; latches and flip-flops are the memory elements of sequential logic. None of those are the MSI combinational devices listed here. Note also that MUX/DEMUX always have select lines, whereas encoders/decoders do not."
+ },
+ {
+  "id": "L8-076",
+  "lecture": "L8",
+  "topic": "译码器",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "手册把线译码器记作 n to m、n:m 或 n×m 译码器，并要求 m ≤ 2ⁿ。按这一约束，下列规格中不可能实现的是：",
+  "options": [
+   "2:4",
+   "3:8",
+   "4:16",
+   "3:16"
+  ],
+  "answer": 3,
+  "explain": "n 条输入线的线译码器最多只能有 2ⁿ 条输出线，即 m ≤ 2ⁿ。3 位输入最多 2³ = 8 条输出线，做不出 3:16；而 2:4 = 2²、3:8 = 2³、4:16 = 2⁴ 都是“满译码”，每条输出线正好是一个最小项。",
+  "ref": "L8 p043",
+  "stem_en": "The handbook denotes a line decoder as n-to-m, n:m or n×m, with the requirement m ≤ 2ⁿ. Under this constraint, which specification cannot be built?",
+  "options_en": [
+   "2:4",
+   "3:8",
+   "4:16",
+   "3:16"
+  ],
+  "explain_en": "A line decoder with n input lines can have at most 2ⁿ output lines, that is, m ≤ 2ⁿ. Three input bits allow at most 2³ = 8 output lines, so a 3:16 decoder is impossible, whereas 2:4 = 2², 3:8 = 2³ and 4:16 = 2⁴ are all full decoders in which each output line is exactly one minterm."
+ },
+ {
+  "id": "L8-077",
+  "lecture": "L8",
+  "topic": "MUX",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "按手册，多路复用器的输出等于“数据线与选择线的乘积之和”（SOP 形式）。据此，一个 8:1 MUX 的内部结构应描述为：",
+  "options": [
+   "8 个或门各接一条数据线，再用一个 3:8 译码器选通其中一个或门的输出",
+   "一个 3:8 译码器产生 8 个最小项，8 个与门各把一条数据线与对应的最小项相与，再用一个或门把 8 个与门的输出相加",
+   "3 个异或门把 3 条选择线两两异或，直接选出 8 路输入中的一路",
+   "一个 8:3 编码器把 8 条数据线压缩成 3 位选择码送到输出"
+  ],
+  "answer": 1,
+  "explain": "2ⁿ:1 MUX 的输出 = Σ（数据线 × 选择线构成的最小项），因此它由一个 n:2ⁿ 译码器加 2ⁿ 条输入线构成，每条数据线对应一个与门，最后再用一个或门求和——AND 阵列“与”数据、OR 阵列求和，天然实现 SOP。把或门放在前面、用译码器选通其中一个或门的说法，把与门/或门的位置颠倒了；用异或门或 8:3 编码器来描述 MUX 的说法，则把多路复用器与编码器混为一谈。",
+  "ref": "L8 p059",
+  "stem_en": "According to the handbook, the output of a multiplexer equals the sum of the products of the data lines and the selection lines (a sum-of-products form). Accordingly, the internal structure of an 8:1 MUX should be described as:",
+  "options_en": [
+   "Eight OR gates each connected to one data line, plus a 3:8 decoder that enables the output of one of those OR gates",
+   "A 3:8 decoder that generates eight minterms, eight AND gates that each AND one data line with the corresponding minterm, and one OR gate that sums the outputs of the eight AND gates",
+   "Three XOR gates that XOR the three select lines pairwise and directly pick one of the eight inputs",
+   "An 8:3 encoder that compresses the eight data lines into a 3-bit select code at the output"
+  ],
+  "explain_en": "The output of a 2ⁿ:1 MUX is Σ (data line × minterm formed by the select lines). It therefore consists of an n:2ⁿ decoder plus 2ⁿ input lines, with one AND gate per data line, followed by a single OR gate: the AND array multiplies the data by the minterms and the OR array sums them, which naturally realizes a sum of products. Putting the OR gates first and using the decoder to enable one of them swaps the AND and OR positions, while describing the MUX with XOR gates or an 8:3 encoder confuses the multiplexer with an encoder."
+ },
+ {
+  "id": "L8-078",
+  "lecture": "L8",
+  "topic": "ROM 实现逻辑函数",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "把布尔函数存进 ROM 来实现时，输入变量数直接决定 ROM 的字数。手册给出的规模示例是：10 输入 → 1K、16 输入 → 64K、20 输入 → ______（填 1K、64K 这一类的容量写法）。",
+  "answers": [
+   "1M",
+   "1M字",
+   "1024K"
+  ],
+  "ref": "L8 p069",
+  "stem_en": "When a Boolean function is stored in a ROM to implement it, the number of input variables directly determines the number of ROM words. The handbook's size examples are: 10 inputs → 1K, 16 inputs → 64K, 20 inputs → ______ (give the capacity in the same style as 1K or 64K).",
+  "answers_en": [
+   "1M",
+   "1M words"
+  ],
+  "explain": "2¹⁰ = 1K、2¹⁶ = 64K、2²⁰ = 1M：输入线每增加 1 条，ROM 字数就翻倍。这正是 ROM 实现逻辑函数的两大缺点——输入变量数目有限（指数爆炸），且没有利用无关项（don't care），无法化简、浪费存储空间。",
+  "explain_en": "2¹⁰ = 1K, 2¹⁶ = 64K and 2²⁰ = 1M: every extra input line doubles the number of ROM words. This is exactly the two drawbacks of implementing logic with a ROM — the number of input variables is limited (exponential growth), and the don't-care conditions are not used, so no simplification is possible and storage space is wasted."
+ },
+ {
+  "id": "L8-079",
+  "lecture": "L8",
+  "topic": "半加器/全加器",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "全加器可由两个半加器加一个或门构成，而每个半加器由 1 个 XOR 门和 1 个 AND 门组成。按这种接法，一个全加器共需 ______ 个逻辑门（填数字）。",
+  "answers": [
+   "5",
+   "五"
+  ],
+  "ref": "L8 p013",
+  "stem_en": "A full adder can be built from two half adders plus one OR gate, and each half adder consists of one XOR gate and one AND gate. With this construction, one full adder needs ______ logic gates in total (give a number).",
+  "answers_en": [
+   "5",
+   "five"
+  ],
+  "explain": "2 个半加器（各 1 个 XOR + 1 个 AND）+ 1 个 OR = 2 个 XOR + 2 个 AND + 1 个 OR，共 5 个门。半加器只有两个输入、没有进位输入，所以不能直接级联成多位加法器；全加器多出的输入 Z 正是为接收低位进位而设。",
+  "explain_en": "Two half adders (one XOR and one AND each) plus one OR give 2 XOR + 2 AND + 1 OR, that is 5 gates in total. A half adder has only two inputs and no carry input, so it cannot be cascaded directly into a multi-bit adder; the extra input Z of the full adder exists precisely to accept the carry from the lower bit."
+ },
+ {
+  "id": "L8-080",
+  "lecture": "L8",
+  "topic": "PROM 结构",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "一片 PROM 有 n 条输入线、m 条输出线，可用它同时实现 K 个布尔函数。关于它的内部结构，下列正确的是：",
+  "options": [
+   "与阵列固定为 n:2ⁿ 译码器，为 n 个输入产生全部 2ⁿ 个最小项；可编程的或阵列让每条输出线（或门）挑选若干最小项相加，因此 K 等于输出线数 m",
+   "与阵列可编程，由用户烧入全部最小项；或阵列固定为 2ⁿ 个或门",
+   "与阵列固定为 n:2ⁿ 译码器；或阵列也固定，每条输出只能选 1 个最小项，所以 K 恒为 1",
+   "与阵列、或阵列都可编程，因此 PROM 与 PLA 的内部结构完全相同"
+  ],
+  "answer": 0,
+  "explain": "PROM = 硬连线的与阵列（即 n:2ⁿ 译码器，execute 2ⁿ minterm product combination，产生全部 2ⁿ 个最小项）+ 可编程的或阵列。输入位的组合就是地址（address），每条输出线对应一个字（含 m 位），所以能同时实现 K 个函数、K 就等于输出线条数；与、或阵列皆可编程的是 PLA，而 PAL 是或阵列固定。",
+  "ref": "L8 p073",
+  "stem_en": "A PROM has n input lines and m output lines and can implement K Boolean functions at the same time. Which statement about its internal structure is correct?",
+  "options_en": [
+   "The AND array is a fixed n:2ⁿ decoder that generates all 2ⁿ minterms for the n inputs; the programmable OR array lets each output line (OR gate) select several minterms and sum them, so K equals the number of output lines m",
+   "The AND array is programmable and the user burns in all the minterms; the OR array is fixed as 2ⁿ OR gates",
+   "The AND array is a fixed n:2ⁿ decoder and the OR array is also fixed, each output selecting only one minterm, so K is always 1",
+   "Both the AND array and the OR array are programmable, so a PROM has exactly the same internal structure as a PLA"
+  ],
+  "explain_en": "A PROM consists of a hard-wired AND array (an n:2ⁿ decoder that executes the 2ⁿ minterm product combinations) plus a programmable OR array. A combination of input bits is an address, and each output line corresponds to a word of m bits, so the device implements K functions simultaneously and K equals the number of output lines. A device with both arrays programmable is a PLA, while a PAL has a fixed OR array."
  },
  {
   "id": "L9-001",
@@ -5009,7 +8922,15 @@ window.QUESTION_BANK = [
    "锁存器 3 种（SR、D、JK）；触发器 3 种（SR、D、T）",
    "两者都只有 SR 与 D 两种"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "According to the classification in this lecture's outline, which types do latches and flip-flops each include?",
+  "options_en": [
+   "Latches: 4 types (SR, D, JK, T); flip-flops: 2 types (SR, D)",
+   "Latches: 2 types (SR, D); flip-flops: 4 types (SR, D, JK, T)",
+   "Latches: 3 types (SR, D, JK); flip-flops: 3 types (SR, D, T)",
+   "Both have only two types: SR and D"
+  ],
+  "explain_en": "The manual outline (p002) states explicitly that latches come in only two types, SR and D, while flip-flops come in four: SR, D, JK and T. Treating JK and T as latches is a common distractor."
  },
  {
   "id": "L9-002",
@@ -5026,7 +8947,15 @@ window.QUESTION_BANK = [
    "由时钟发生器与计数器两级串联构成",
    "由若干触发器直接串接而成，不含组合逻辑"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Which statement about the composition of a sequential circuit is correct?",
+  "options_en": [
+   "It consists of combinational logic and memory elements, and the outputs of the memory elements are fed back to the combinational logic as the current state",
+   "It consists only of combinational logic and needs no feedback",
+   "It is formed by cascading a clock generator and a counter",
+   "It is formed by directly connecting several flip-flops in series and contains no combinational logic"
+  ],
+  "explain_en": "p003: a sequential circuit = combinational logic + memory elements. The wiring from the memory elements back to the combinational logic forms the feedback (current state → next state)."
  },
  {
   "id": "L9-003",
@@ -5043,7 +8972,15 @@ window.QUESTION_BANK = [
    "状态改变直接基于输入、不需要时钟，运行更快但时序不可靠",
    "既不需要输入也不需要时钟，只靠反馈维持状态"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "Compared with a synchronous sequential circuit, an asynchronous sequential circuit is characterized by:",
+  "options_en": [
+   "State changes are synchronized by a clock, so it is faster and its timing is more reliable",
+   "State changes are based directly on the inputs; it runs more slowly but its timing is more reliable",
+   "State changes are based directly on the inputs and need no clock, so it runs faster but its timing is unreliable",
+   "It needs neither inputs nor a clock and maintains its state only through feedback"
+  ],
+  "explain_en": "p004: in an asynchronous circuit the state changes directly based on the inputs. Its advantage is that it operates faster; its drawback is that timing is unreliable."
  },
  {
   "id": "L9-004",
@@ -5060,7 +8997,15 @@ window.QUESTION_BANK = [
    "正脉冲指波形由高变低的那一段电平",
    "边沿只出现在方波的低电平期间，高电平期间没有边沿"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Which understanding of the difference between a pulse and an edge in a clock waveform is correct?",
+  "options_en": [
+   "A pulse is an instant, while an edge lasts for a period of time",
+   "A pulse lasts for a period of time, while an edge is an instant; a rising edge is the instant at which the waveform goes from low to high",
+   "A positive pulse is the high-level segment during which the waveform goes from high to low",
+   "Edges occur only during the low level of a square wave; there are no edges during the high level"
+  ],
+  "explain_en": "p006: a high-level pulse segment is a positive pulse (it lasts a period of time); the instant the waveform goes from low to high is the positive (rising) edge, and the instant it goes from high to low is the negative (falling) edge. Latches therefore look at pulses (levels), while flip-flops look at edges."
  },
  {
   "id": "L9-005",
@@ -5077,7 +9022,15 @@ window.QUESTION_BANK = [
    "锁存器 = 脉冲触发，激活与定时更可靠，并能降低毛刺风险",
    "触发器 = 脉冲触发，只响应时钟跳变，多用于传感器、报警系统等连续监视场合"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "According to the manual's \"edge-triggered vs pulse-triggered\" comparison table, which correspondence is entirely correct?",
+  "options_en": [
+   "Latch = pulse (level) triggered: simple circuit, no clock required, but sensitive to input changes and unreliable in timing",
+   "Latch = edge-triggered: complex circuit that requires a clock; flip-flop = pulse-triggered: simple circuit that needs no clock",
+   "Latch = pulse-triggered: activation and timing are more reliable and glitch risk is reduced",
+   "Flip-flop = pulse-triggered: responds only to clock transitions and is mostly used for continuous monitoring such as sensors and alarm systems"
+  ],
+  "explain_en": "In the right-hand column of the six-dimension comparison table on p008, pulse-triggered (latch) devices are active throughout the entire HIGH/LOW enable interval and are more prone to glitches because they keep monitoring the signal. Their advantages are a simple circuit and no clock requirement, while their drawbacks are sensitivity to input changes and unreliable timing. Options that call the latch edge-triggered or the flip-flop pulse-triggered reverse the two."
  },
  {
   "id": "L9-006",
@@ -5094,7 +9047,15 @@ window.QUESTION_BANK = [
    "Q=1、Q'=0，处于置位状态",
    "Q 与 Q' 保持前一状态不变"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "In an active-HIGH SR latch built from NOR gates, when S = 1 and R = 1:",
+  "options_en": [
+   "Both Q and Q' become 0, which is an invalid state, and the next state is still uncertain when both inputs return to 0 simultaneously",
+   "Q = 0 and Q' = 1, which is the reset state",
+   "Q = 1 and Q' = 0, which is the set state",
+   "Q and Q' hold their previous states unchanged"
+  ],
+  "explain_en": "p011: among the four input combinations of the active-HIGH SR latch, \"both HIGH → both Q and Q' become LOW (invalid)\", and if both inputs return to 0 at the same time the final state is unpredictable (race)."
  },
  {
   "id": "L9-007",
@@ -5111,7 +9072,15 @@ window.QUESTION_BANK = [
    "S̅ = 0、R̅ = 1",
    "S̅ = 1、R̅ = 0"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "In an active-LOW S̄R̄ latch built from NAND gates, the input condition that keeps the output unchanged (NC) is:",
+  "options_en": [
+   "S̄ = R̄ = 1",
+   "S̄ = R̄ = 0",
+   "S̄ = 0, R̄ = 1",
+   "S̄ = 1, R̄ = 0"
+  ],
+  "explain_en": "p012/p032: in an active-LOW latch, 0 is the active command; when both inputs are HIGH (1,1) the present state is held, and only S̄ = 0, R̄ = 1 sets the latch. Recording the hold condition as 00 is the classic reversal."
  },
  {
   "id": "L9-008",
@@ -5128,7 +9097,15 @@ window.QUESTION_BANK = [
    "输出被强制清零为 0",
    "立即进入 S=R=1 的无效状态"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "For a gated SR latch with an enable input EN, when EN = 0:",
+  "options_en": [
+   "The output holds (is frozen) regardless of the values of S and R",
+   "The latch still sets/resets according to S and R",
+   "The output is forced to 0",
+   "The latch immediately enters the invalid state S = R = 1"
+  ],
+  "explain_en": "p014: the output changes (when needed) only while EN is HIGH; when EN = 0 the latch is frozen and no value of S or R affects the output."
  },
  {
   "id": "L9-009",
@@ -5145,7 +9122,15 @@ window.QUESTION_BANK = [
    "Q(t+1) = S·R + Q，约束 S·R = 1",
    "Q(t+1) = S + R'Q，约束 S·R = 0"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "The next-state equation of a gated SR latch and the constraint it must obey are:",
+  "options_en": [
+   "Q(t+1) = S + R'Q, with no constraint",
+   "Q(t+1) = S' + RQ, with the constraint S + R = 1",
+   "Q(t+1) = S·R + Q, with the constraint S·R = 1",
+   "Q(t+1) = S + R'Q, with the constraint S·R = 0"
+  ],
+  "explain_en": "p014 gives Q(t+1) = S + R'·Q together with the constraint S·R = 0 (S = R = 1 is not allowed). The constraint must not be omitted, otherwise the equation is meaningless when S = R = 1."
  },
  {
   "id": "L9-010",
@@ -5162,7 +9147,15 @@ window.QUESTION_BANK = [
    "它由 JK 触发器加一个反相器得到，EN=1 时输出翻转",
    "EN=0 时 Q 跟随 D，EN=1 时锁存保持"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Which statement about the gated D latch is correct?",
+  "options_en": [
+   "It has two data inputs, D and D', and still keeps the invalid state",
+   "It is obtained from the gated SR latch by making R identical to S'; when EN = 1, Q(t+1) = D, so the invalid state is eliminated",
+   "It is obtained by adding an inverter to a JK flip-flop; when EN = 1 the output toggles",
+   "When EN = 0, Q follows D; when EN = 1, the latch holds"
+  ],
+  "explain_en": "p015: changing input R so that it equals S' turns the gated SR latch into a D latch, whose main purpose is to eliminate the invalid state of SR. When EN = 1, D = 1 sets and D = 0 resets, so Q follows D; when EN = 0 the latch holds."
  },
  {
   "id": "L9-011",
@@ -5179,7 +9172,15 @@ window.QUESTION_BANK = [
    "它的 Q 与 Q' 允许同时为 1，故称双稳态",
    "它的状态可以在任意时刻随输入连续变化"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "A flip-flop is called a \"bistable synchronous device\". This means that:",
+  "options_en": [
+   "It has only two stable states, 0 and 1, which is exactly why it can store one bit of data",
+   "It has two clock inputs and can receive positive and negative edges at the same time",
+   "Its Q and Q' may both be 1, which is why it is called bistable",
+   "Its state can change continuously with the inputs at any time"
+  ],
+  "explain_en": "p017: bistable means there are only two stable states, 0 and 1, and the state changes only on the positive or negative edge of the clock."
  },
  {
   "id": "L9-012",
@@ -5196,7 +9197,15 @@ window.QUESTION_BANK = [
    "高电平透明（锁存器）",
    "异步置位（PRE）端"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "A flip-flop symbol has a \">\" triangle at its clock input, with a small circle drawn just outside the triangle. This indicates:",
+  "options_en": [
+   "Negative-edge (falling-edge) triggering",
+   "Positive-edge (rising-edge) triggering",
+   "High-level transparency (latch)",
+   "Asynchronous preset (PRE) input"
+  ],
+  "explain_en": "p018: a \">\" triangle alone means positive-edge triggering; a \">\" triangle with a small circle outside means negative-edge triggering. The small circle denotes inversion/active-LOW."
  },
  {
   "id": "L9-013",
@@ -5213,7 +9222,15 @@ window.QUESTION_BANK = [
    "无效/不确定（真值表中记作 ?）",
    "Q(t)（保持）"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "For an edge-triggered SR flip-flop with S = 1, R = 1 and a rising clock edge, the next state Q(t+1) is:",
+  "options_en": [
+   "1 (set)",
+   "0 (reset)",
+   "Invalid/undefined (denoted ? in the truth table)",
+   "Q(t) (hold)"
+  ],
+  "explain_en": "p019: among the four cases of the SR flip-flop, both inputs HIGH is still \"invalid\", and Q(t+1) is written as \"?\". SR is the only flip-flop that retains an invalid state."
  },
  {
   "id": "L9-014",
@@ -5230,7 +9247,15 @@ window.QUESTION_BANK = [
    "Q(t)",
    "1"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "When J = 1, K = 1 and an active clock edge arrives, the next state Q(t+1) of a JK flip-flop equals:",
+  "options_en": [
+   "0",
+   "Q(t)'",
+   "Q(t)",
+   "1"
+  ],
+  "explain_en": "p024: with J = K = 1, Q(t+1) = Q(t)', i.e., toggle. Note that Q(t)' is the complement of the present state, not the next state."
  },
  {
   "id": "L9-015",
@@ -5247,7 +9272,15 @@ window.QUESTION_BANK = [
    "Q(t+1) = JQ + K'Q'",
    "Q(t+1) = J + K + Q"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "The next-state equation of a JK flip-flop is:",
+  "options_en": [
+   "Q(t+1) = J'Q + KQ'",
+   "Q(t+1) = JQ' + K'Q",
+   "Q(t+1) = JQ + K'Q'",
+   "Q(t+1) = J + K + Q"
+  ],
+  "explain_en": "p024 gives Q(t+1) = J·Q' + K'·Q; substituting J = K = 1 yields Q', i.e., toggle. Options that swap J, K with Q, Q' are wrong."
  },
  {
   "id": "L9-016",
@@ -5264,7 +9297,15 @@ window.QUESTION_BANK = [
    "Q(t+1) = TQ；T=1 时保持",
    "Q(t+1) = T'Q + TQ' = T⊕Q；T=1 时每来一个有效沿输出翻转"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "The next-state equation and the function of a T flip-flop are:",
+  "options_en": [
+   "Q(t+1) = T + Q; it sets when T = 1",
+   "Q(t+1) = T'Q; it toggles when T = 0",
+   "Q(t+1) = TQ; it holds when T = 1",
+   "Q(t+1) = T'Q + TQ' = T⊕Q; the output toggles on every active edge when T = 1"
+  ],
+  "explain_en": "p025: Q(t+1) = T·Q' + T'·Q, i.e., T⊕Q; T = 0 holds and T = 1 toggles. The T flip-flop results from merging the two inputs of a JK flip-flop into a single input."
  },
  {
   "id": "L9-017",
@@ -5281,7 +9322,15 @@ window.QUESTION_BANK = [
    "f/6",
    "f/8"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "Three T flip-flops (or JK flip-flops with J and K tied HIGH) are cascaded as a frequency divider. If the input clock frequency is f, the output frequency of the last stage is:",
+  "options_en": [
+   "f/2",
+   "f/3",
+   "f/6",
+   "f/8"
+  ],
+  "explain_en": "p026: each flip-flop stage halves the frequency, so n cascaded stages give f/2ⁿ and three stages give f/8. The same division can be obtained by feeding Q̅ of a D flip-flop back to D."
  },
  {
   "id": "L9-018",
@@ -5298,7 +9347,15 @@ window.QUESTION_BANK = [
    "PRE=HIGH 时 Q 立即变 LOW，CLR=HIGH 时 Q 立即变 HIGH",
    "二者可同时为 HIGH，此时触发器进入翻转状态"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Which statement about the behavior of the asynchronous inputs PRE and CLR is correct?",
+  "options_en": [
+   "They take effect only after the rising clock edge arrives",
+   "When PRE = HIGH, Q immediately goes HIGH; when CLR = HIGH, Q immediately goes LOW; the flip-flop works normally under the clock only when both are LOW",
+   "When PRE = HIGH, Q immediately goes LOW; when CLR = HIGH, Q immediately goes HIGH",
+   "Both may be HIGH at the same time, in which case the flip-flop enters the toggle state"
+  ],
+  "explain_en": "p027: asynchronous inputs can change the state freely and are not constrained by the clock. PRE (= SD, direct set) HIGH makes Q immediately 1, and CLR (= RD, direct reset) HIGH makes Q immediately 0; only when both are LOW does the flip-flop work normally under the clock."
  },
  {
   "id": "L9-019",
@@ -5315,7 +9372,15 @@ window.QUESTION_BANK = [
    "PRE̅ = LOW 使 Q=1，CLR̅ = LOW 使 Q=0，且都不必等时钟、立即生效",
    "两端只在时钟有效沿才起作用，因此属于同步输入"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "For a JK flip-flop with active-LOW preset/clear inputs (PRE̅, CLR̅), which description is correct?",
+  "options_en": [
+   "PRE̅ = LOW makes Q = 0, and CLR̅ = LOW makes Q = 1",
+   "Both terminals must be LOW at the same time for either of them to act",
+   "PRE̅ = LOW makes Q = 1, and CLR̅ = LOW makes Q = 0; both act immediately without waiting for the clock",
+   "The two terminals act only on the active clock edge and are therefore synchronous inputs"
+  ],
+  "explain_en": "p028: a name with an overbar and a small circle at the terminal means active-LOW. Pulling PRE̅ LOW forces Q = 1 (preset), and pulling CLR̅ LOW forces Q = 0 (clear); only when both are HIGH does the flip-flop work normally under J and K on the clock."
  },
  {
   "id": "L9-020",
@@ -5332,7 +9397,15 @@ window.QUESTION_BANK = [
    "时钟端画小三角形（dynamic indicator）的是边沿触发；主从触发器时钟端无三角形，靠输出端小钩（postponed output）识别",
    "时钟端有台阶符号的一定是主从触发器，边沿触发器不会出现台阶"
   ],
-  "answer": 2
+  "answer": 2,
+  "stem_en": "When reading standard graphic symbols, the correct basis for distinguishing an edge-triggered flip-flop from a master-slave flip-flop is:",
+  "options_en": [
+   "A triangle at the clock input means level-triggered, while a step symbol means edge-triggered",
+   "A small circle at the output means master-slave, while a small hook means active-LOW",
+   "A small triangle (dynamic indicator) at the clock input means edge-triggered; a master-slave flip-flop has no triangle at the clock input and is identified by the small hook (postponed output) at the output",
+   "A step symbol at the clock input always means master-slave, and edge-triggered flip-flops never show a step"
+  ],
+  "explain_en": "p030: a triangle means edge triggering; a master-slave device is recognized by the small hook at the output and the absence of a triangle at the clock input. The step (square-wave) symbol appears in both the (b) master-slave and (c) edge-triggered figures, so it cannot be used alone as a criterion; a small circle denotes active-LOW/negative-edge operation."
  },
  {
   "id": "L9-021",
@@ -5349,7 +9422,15 @@ window.QUESTION_BANK = [
    "Q = Q̅ = 0，非法",
    "Q = Q̅ = 1，非法（undefined）"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "In an active-LOW SR latch built from NAND gates, when S̄ = R̄ = 0, the values of Q and Q̅ are:",
+  "options_en": [
+   "Q = 0, Q̅ = 1",
+   "Q = 1, Q̅ = 0",
+   "Q = Q̅ = 0, invalid",
+   "Q = Q̅ = 1, invalid (undefined)"
+  ],
+  "explain_en": "p032: when S̄ = R̄ = 0, both NAND outputs are 1 at the same time, so Q and Q̅ are no longer complementary and the state is illegal/undefined. This is exactly dual to the NOR type, where 11 makes both outputs 0."
  },
  {
   "id": "L9-022",
@@ -5366,7 +9447,15 @@ window.QUESTION_BANK = [
    "使输出只能在时钟边沿改变一次，速度太慢",
    "使 Q 与 Q̅ 可能同时为 1，出现非法态"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "The problem caused by the transparency of a D latch is:",
+  "options_en": [
+   "While the enable is active, any change on D appears immediately at the output, so Q may change several times within one clock period and produce a glitch",
+   "While the enable is inactive, the input still passes straight to the output and the output cannot hold",
+   "The output can change only once per clock edge, which is too slow",
+   "Q and Q̅ may both be 1, producing an illegal state"
+  ],
+  "explain_en": "p035/p036: while C is active the latch is transparent, so any change on D immediately changes the output; if the stored value changes several times within one clock period, a hazard arises and produces a glitch. The remedy is to let the state change only once per clock period."
  },
  {
   "id": "L9-023",
@@ -5383,7 +9472,15 @@ window.QUESTION_BANK = [
    "主、从锁存器都不变，输出保持不变",
    "从锁存器先更新，主锁存器滞后半个周期"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "For a master-slave SR flip-flop, while the clock is High (with S and R at normal values):",
+  "options_en": [
+   "Only the master latch changes; the slave latch holds and the output does not change yet. When the clock goes Low, the slave follows the master and the output is updated",
+   "The master and slave latches change at the same time and the output is updated immediately",
+   "Neither the master nor the slave changes, and the output remains unchanged",
+   "The slave updates first and the master lags by half a cycle"
+  ],
+  "explain_en": "p040: while the clock is High only the master latch changes, the slave latch shows \"No Change\" and the output stays as it was; while the clock is Low the master holds and the slave \"Follows Master\", so the output is updated only then."
  },
  {
   "id": "L9-024",
@@ -5400,7 +9497,15 @@ window.QUESTION_BANK = [
    "无法存储数据，只能做组合逻辑",
    "输出的改变被一个脉冲宽度延迟，使电路变慢"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "The main disadvantage of the master-slave structure is:",
+  "options_en": [
+   "It has the illegal state S = R = 1 and cannot be used in synchronous circuits",
+   "It can work only with the asynchronous inputs PRE/CLR",
+   "It cannot store data and can only perform combinational logic",
+   "Changes at the output are delayed by one pulse width, which slows the circuit down"
+  ],
+  "explain_en": "p043: the flip-flop output is delayed by the pulse width, which slows the circuit down; the remedy is to use edge-triggered flip-flops (realized directly at the electronic-circuit level, or a master-slave D flip-flop made to exhibit edge behavior)."
  },
  {
   "id": "L9-025",
@@ -5417,7 +9522,15 @@ window.QUESTION_BANK = [
    "负边沿触发的 D 触发器",
    "主从 JK 触发器"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Identify the device from its waveform: if Q follows every change of D almost immediately, regardless of where the clock edges occur, the device is:",
+  "options_en": [
+   "A positive-edge-triggered D flip-flop",
+   "A D latch (transparent)",
+   "A negative-edge-triggered D flip-flop",
+   "A master-slave JK flip-flop"
+  ],
+  "explain_en": "The three simulations on p048 show that a D flip-flop samples D only on the positive edge, an uncontrolled D latch always follows D (with a slight delay), and a controlled D latch is transparent only while C is high. A Q that changes immediately with D is a latch."
  },
  {
   "id": "L9-026",
@@ -5434,7 +9547,15 @@ window.QUESTION_BANK = [
    "Y 是 EN（使能），X 是 D（数据）；Y=1 时 Q 次态 = X",
    "X 是 EN（使能），Y 是 D（数据）；X=0 时 Q 次态 = Y̅"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Activity on p049: the circuit consists of two cross-coupled NOR gates; Y drives the first input of both NOR gates through an inverter, while X goes directly into the upper NOR gate and through an inverter into the lower one. Use a truth table to prove that it is a D latch and determine the roles of X and Y.",
+  "options_en": [
+   "X is EN (enable) and Y is D (data); when X = 1, the next state of Q is Y",
+   "Y is EN (enable) and X is D (data); when Y = 1 the circuit is transparent and the next state of Q is X̅",
+   "Y is EN (enable) and X is D (data); when Y = 1 the next state of Q is X",
+   "X is EN (enable) and Y is D (data); when X = 0 the next state of Q is Y̅"
+  ],
+  "explain_en": "p049: when Y = 1 (Ȳ = 0), S = (X + Ȳ)' = X̅ and R = (X̅ + Ȳ)' = X; X = 0 sets Q = 1 and X = 1 resets Q = 0, so the next state of Q is X̅, while Y = 0 gives S = R = 0 and holds. The input that lets the other input pass straight to the output is EN, so Y is EN and X is D."
  },
  {
   "id": "L9-027",
@@ -5451,7 +9572,15 @@ window.QUESTION_BANK = [
    "SR 两行，含 SET/RESET；JK 两行，含 HOLD/TOGGLE",
    "SR 四行，含 HOLD/SET/RESET/invalid；JK 四行，含 HOLD/SET/RESET/TOGGLE"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "Which statement about the number of rows in the characteristic tables and the functions of the four flip-flops is correct?",
+  "options_en": [
+   "All four characteristic tables have four rows and their functions are identical",
+   "D has four rows, including HOLD and TOGGLE; T has two rows, including SET and RESET",
+   "SR has two rows, including SET/RESET; JK has two rows, including HOLD/TOGGLE",
+   "SR has four rows, including HOLD/SET/RESET/invalid; JK has four rows, including HOLD/SET/RESET/TOGGLE"
+  ],
+  "explain_en": "p051: SR and JK each have four rows (2 inputs × present state), while D and T each have two rows (1 input × present state). The fourth case of SR is invalid and the fourth case of JK is TOGGLE; D has only SET/RESET and T has only HOLD/TOGGLE."
  },
  {
   "id": "L9-028",
@@ -5468,7 +9597,15 @@ window.QUESTION_BANK = [
    "为 Q(t) 构造卡诺图；变量数 = 输入个数 − 1",
    "为 Q(t+1) 构造卡诺图；变量数 = 输入个数 + 1（JK 型为 J、K、Q 三个变量）"
   ],
-  "answer": 3
+  "answer": 3,
+  "stem_en": "In the three-step method for deriving a next-state equation, what are step 2 and the number of Karnaugh-map variables when deriving the next-state equation of a JK flip-flop?",
+  "options_en": [
+   "Draw the state diagram directly; the number of K-map variables equals the number of inputs",
+   "Simplify with Boolean algebra first and then draw a K-map for verification; the number of variables equals the number of inputs + 2",
+   "Construct a K-map for Q(t); the number of variables equals the number of inputs − 1",
+   "Construct a K-map for Q(t+1); the number of variables equals the number of inputs + 1 (for JK, the three variables J, K and Q)"
+  ],
+  "explain_en": "The three-step method on p052 is: build a truth table (inputs + Q(t) + Q(t+1)) → construct a Karnaugh map for Q(t+1) → solve and simplify. The extra dimension is the present state Q(t), so a JK map has three variables."
  },
  {
   "id": "L9-029",
@@ -5483,7 +9620,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "Latches are edge-triggered devices, and flip-flops are level (pulse) triggered devices.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "It is exactly the reverse: latches are level/pulse-triggered (the output follows the input while the enable is active), whereas flip-flops are edge-triggered (they update only on the rising or falling edge). See the comparison table on p008."
  },
  {
   "id": "L9-030",
@@ -5498,7 +9641,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "In an active-HIGH SR latch built from NOR gates, the state is held (NC, No Change) when S = 0 and R = 0.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "p011/p031: with S = R = 0 the latch holds its present state (NC), which is exactly its memory function; the output stays unchanged after the inputs are removed."
  },
  {
   "id": "L9-031",
@@ -5513,7 +9662,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "In an SR NAND latch with control input C, when C = 0 the output does not change for any values (X) of S and R.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "p033: when C = 0 the first-stage NAND outputs are always 1, so S and R are masked and the latch state does not change, which is why the table shows X. This is the essence of gating/enabling."
  },
  {
   "id": "L9-032",
@@ -5528,7 +9683,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "J = 1, K = 1 is an illegal (forbidden) input for a JK flip-flop and must be avoided in design, just as with an SR flip-flop.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "p023: the two main features of the JK flip-flop are that it has no invalid state and that it has a toggle state; J = K = 1 is a legal toggle (Q(t+1) = Q(t)'). Calling 11 illegal confuses JK with SR."
  },
  {
   "id": "L9-033",
@@ -5543,7 +9704,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "An edge-triggered flip-flop continues to respond to input changes while the clock remains at a constant level.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "p043: an edge-triggered flip-flop ignores its inputs while the clock is at a constant level and triggers only when the clock makes a transition; it is the level-triggered latch that keeps responding to input changes."
  },
  {
   "id": "L9-034",
@@ -5558,7 +9725,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "The asynchronous inputs PRE and CLR can change the flip-flop state only after the active clock edge arrives.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "p027: asynchronous inputs can change the state freely and are not constrained by the pulse clock; PRE/CLR take effect immediately and therefore take priority over the clock, and are often used for power-on initialization/clearing."
  },
  {
   "id": "L9-035",
@@ -5573,7 +9746,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "The SR flip-flop is the only one of the four flip-flops that still retains an invalid state.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "p016/p019: JK and T have no invalid state, and D has none because S and R are always complementary; only SR records Q(t+1) as \"?\" when S = R = 1."
  },
  {
   "id": "L9-036",
@@ -5588,7 +9767,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 0
+  "answer": 0,
+  "stem_en": "Connecting D to R through an inverter — that is, adding one inverter to an SR flip-flop — produces a D flip-flop, so a D flip-flop has no invalid state.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "p021: a D flip-flop is built from an SR flip-flop plus one inverter, with D connected to S and through the inverter to R. S and R are therefore always complementary, S = R = 1 cannot occur, and there is no invalid state."
  },
  {
   "id": "L9-037",
@@ -5603,7 +9788,13 @@ window.QUESTION_BANK = [
    "正确",
    "错误"
   ],
-  "answer": 1
+  "answer": 1,
+  "stem_en": "In the p049 circuit (Y drives the first input of both NOR gates through an inverter, while X goes directly into the upper NOR gate and through an inverter into the lower one), X is the enable input EN and Y is the data input D.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "The conclusion on p049 is that Y = EN (enable) and X = D (data): the circuit is transparent only when Y = 1, and then the next state of Q is X̅. A general method is to find the input that lets the other input pass straight to the output; that input is EN."
  },
  {
   "id": "L9-038",
@@ -5620,7 +9811,13 @@ window.QUESTION_BANK = [
    "Memory Element",
    "Memory Elements",
    "存储元件"
-  ]
+  ],
+  "stem_en": "A sequential circuit consists of combinational logic and ______ (the latter feeds the current state back to the combinational logic to produce the next state).",
+  "answers_en": [
+   "memory element",
+   "memory elements"
+  ],
+  "explain_en": "p003: a sequential circuit = combinational logic + memory elements; the output of the memory elements is the current state, and the combinational logic computes the next state."
  },
  {
   "id": "L9-039",
@@ -5636,7 +9833,12 @@ window.QUESTION_BANK = [
    "00",
    "全为0",
    "均为0"
-  ]
+  ],
+  "stem_en": "In an active-LOW SR latch built from NAND gates, the forbidden (invalid) input condition is S̄ = R̄ = ______ (enter 0 or 1).",
+  "answers_en": [
+   "0"
+  ],
+  "explain_en": "p032: when S̄ = R̄ = 0, Q and Q̅ are both 1, which is undefined; the hold condition is S̄ = R̄ = 1, exactly dual to the NOR type, where 11 is forbidden."
  },
  {
   "id": "L9-040",
@@ -5653,7 +9855,13 @@ window.QUESTION_BANK = [
    "S + R'·Q",
    "S+R'·Q",
    "S + R' Q"
-  ]
+  ],
+  "stem_en": "The next-state equation of a gated SR latch is Q(t+1) = ______ (R' denotes the complement of R; note the constraint S·R = 0).",
+  "answers_en": [
+   "S + R'Q",
+   "S + R'·Q"
+  ],
+  "explain_en": "The formula on p014 is Q(t+1) = S + R'·Q with the constraint S·R = 0. It is simplified from the function table: S=0, R=1 → 0; S=1, R=0 → 1; S=R=0 → Q(t)."
  },
  {
   "id": "L9-041",
@@ -5669,7 +9877,13 @@ window.QUESTION_BANK = [
    "JQ'+K'Q",
    "J·Q' + K'·Q",
    "J·Q'+K'·Q"
-  ]
+  ],
+  "stem_en": "The next-state equation of a JK flip-flop is Q(t+1) = ______.",
+  "answers_en": [
+   "JQ' + K'Q",
+   "J·Q' + K'·Q"
+  ],
+  "explain_en": "p024: Q(t+1) = J·Q' + K'·Q; with J = K = 1 it reduces to Q' (toggle), and with J = K = 0 it reduces to Q (hold)."
  },
  {
   "id": "L9-042",
@@ -5683,7 +9897,13 @@ window.QUESTION_BANK = [
   "answers": [
    "T⊕Q",
    "Q⊕T"
-  ]
+  ],
+  "stem_en": "The next-state equation of a T flip-flop can be written as Q(t+1) = T'Q + TQ', or as Q(t+1) = ______ (in XOR form).",
+  "answers_en": [
+   "T⊕Q",
+   "Q⊕T"
+  ],
+  "explain_en": "p025: Q(t+1) = T·Q' + T'·Q = T⊕Q, so T = 1 toggles and T = 0 holds; it can be used for frequency division."
  },
  {
   "id": "L9-043",
@@ -5697,7 +9917,13 @@ window.QUESTION_BANK = [
   "answers": [
    "1",
    "一"
-  ]
+  ],
+  "stem_en": "A master-slave SR flip-flop consists of two SR latches and ______ inverter(s) (the clock of the second latch is inverted).",
+  "answers_en": [
+   "1",
+   "one"
+  ],
+  "explain_en": "p039: two SR latches in series plus one inverter; with C = 1 the master latch accepts the inputs, and with C = 0 the slave latch changes the output while the input-to-output path is cut."
  },
  {
   "id": "L9-044",
@@ -5713,7 +9939,14 @@ window.QUESTION_BANK = [
    "K-Map",
    "Karnaugh Map",
    "卡诺图（K-Map）"
-  ]
+  ],
+  "stem_en": "The three steps for deriving a next-state equation are: build a truth table (with the inputs, Q(t) and Q(t+1)) → construct a ______ for Q(t+1) → solve and simplify to the minimal sum-of-products form.",
+  "answers_en": [
+   "Karnaugh map (K-map)",
+   "K-map",
+   "Karnaugh map"
+  ],
+  "explain_en": "p052: truth table → Karnaugh map → simplification. The K-map has one variable more than the number of inputs, and the extra dimension is the present state Q(t)."
  },
  {
   "id": "L9-045",
@@ -5729,7 +9962,13 @@ window.QUESTION_BANK = [
    "低电平",
    "LOW",
    "低"
-  ]
+  ],
+  "stem_en": "For a flip-flop with active-LOW asynchronous inputs, when CLR̅ = LOW, Q is immediately cleared to ______.",
+  "answers_en": [
+   "0",
+   "LOW"
+  ],
+  "explain_en": "p028: when CLR̅ (direct reset RD) is LOW, Q is immediately 0; when PRE̅ is LOW, Q is immediately 1; only when both are HIGH does the flip-flop work normally under the clock."
  },
  {
   "id": "L9-046",
@@ -5746,7 +9985,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 3,
   "explain": "p020：边沿触发 SR 触发器 = NAND 锁存器 + 脉冲引导电路 + 脉冲跳变检测电路（边沿检测器）。边沿检测器检测上升触发或下降触发，只在边沿处产生持续时间极短的尖峰；触发器因此只在边沿瞬间响应，避免电平触发时的毛刺。",
-  "ref": "L9 p020"
+  "ref": "L9 p020",
+  "stem_en": "An edge-triggered SR flip-flop consists of a NAND latch, a pulse-steering circuit and an edge detector. The role of the edge detector (pulse-transition detection circuit) is to:",
+  "options_en": [
+   "Stretch the clock pulse to a level as wide as the pulse width so that the latch is transparent throughout the high level",
+   "Merge the two inputs S and R into a single D input, thereby eliminating the invalid state",
+   "Generate asynchronous set/clear signals that take priority over the clock",
+   "Detect the rising or falling transition of the clock and produce a very short spike only at the edge"
+  ],
+  "explain_en": "p020: an edge-triggered SR flip-flop = NAND latch + pulse-steering circuit + pulse-transition detection circuit (edge detector). The edge detector detects rising or falling triggering and produces a very short spike only at the edge, so the flip-flop responds only at the edge instant and avoids the glitches of level triggering."
  },
  {
   "id": "L9-047",
@@ -5763,7 +10010,15 @@ window.QUESTION_BANK = [
   ],
   "answer": 1,
   "explain": "p047：正沿 D 触发器是在时钟输入端加一个反相器构成；Q 在正时钟沿到来时取加在 D 上的值，并要求 D 在规定的时序约束（timing constraints，如建立/保持时间）内保持稳定。它是大多数时序电路所使用的标准触发器。",
-  "ref": "L9 p047"
+  "ref": "L9 p047",
+  "stem_en": "Which statement about a positive edge-triggered D flip-flop is correct?",
+  "options_en": [
+   "Q follows D throughout the high level of the clock, so no timing constraint is needed",
+   "Q takes the value of D at the positive clock edge, and D must be stable within timing constraints such as the setup/hold time; it is the standard flip-flop used in most sequential circuits",
+   "Q takes the value of D at the negative clock edge and is the standard flip-flop used in most sequential circuits",
+   "It consists of two D latches in series, so the output is delayed by one pulse width relative to the input"
+  ],
+  "explain_en": "p047: a positive-edge D flip-flop is built by adding an inverter at the clock input; Q takes the value on D when the positive clock edge arrives, and D must be stable within the specified timing constraints (e.g., setup/hold time). It is the standard flip-flop used in most sequential circuits."
  },
  {
   "id": "L9-048",
@@ -5778,7 +10033,13 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "p045：两种极性结构相同（D→主级 D 锁存器→从级 SR 锁存器），唯一区别是时钟反相器的接入位置：C 直接进主级、反相后进从级，输出在下降沿改变；C 先反相再进主级，输出在上升沿改变。p046：翻转模式下两条输出波形完全相同，只错开半个脉冲宽度。",
-  "ref": "L9 p045"
+  "ref": "L9 p045",
+  "stem_en": "Negative-edge and positive-edge D flip-flops have the same circuit structure; the only difference is where the clock inverter is connected. In toggle mode their output waveforms are identical, offset by half a pulse width.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "p045: the two polarities have the same structure (D → master D latch → slave SR latch); the only difference is the position of the clock inverter. When C goes directly to the master and inverted to the slave, the output changes on the falling edge; when C is inverted before the master, the output changes on the rising edge. p046: in toggle mode the two output waveforms are identical, offset by half a pulse width."
  },
  {
   "id": "L9-049",
@@ -5793,7 +10054,12 @@ window.QUESTION_BANK = [
    "寄存器（register）"
   ],
   "explain": "p022：同一时钟控制多个 D 触发器＝寄存器（register），并行输入并行输出；图中 Q1 = X*、Q2 = Y*、Q3 = Z*，星号表示时钟负跳变之后才有效。",
-  "ref": "L9 p022"
+  "ref": "L9 p022",
+  "stem_en": "The D inputs of three D flip-flops are connected to the combinational-logic outputs X, Y and Z respectively, and the three CLK terminals are tied together and driven by the same Transfer signal, so the outputs become valid only after the negative clock transition. This structure, in which one clock controls several D flip-flops in parallel and stores several bits at once, is called a ______.",
+  "answers_en": [
+   "register"
+  ],
+  "explain_en": "p022: several D flip-flops controlled by the same clock form a register with parallel input and parallel output; in the figure Q1 = X*, Q2 = Y* and Q3 = Z*, where the asterisk means valid only after the negative clock transition."
  },
  {
   "id": "L9-050",
@@ -5808,6 +10074,278 @@ window.QUESTION_BANK = [
   ],
   "answer": 0,
   "explain": "p037：简单电平触发器件会立即响应输入变化而引起竞争或非预期状态改变，输入毛刺也会让输出意外翻转；主从结构保证每个时钟周期只变一次，使输出只在可预测时刻更新，适合用于同步数字电路。",
-  "ref": "L9 p037"
+  "ref": "L9 p037",
+  "stem_en": "The main purpose of the master-slave structure is to make the output change only once per clock period: it captures the input state only at the clock edge, thereby suppressing unexpected toggling caused by races and glitches.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "p037: a simple level-triggered device responds immediately to input changes and can cause races or unexpected state changes, and input glitches can also make the output toggle unexpectedly. The master-slave structure guarantees only one change per clock period, so the output updates only at predictable times, which suits synchronous digital circuits."
+ },
+ {
+  "id": "L9-051",
+  "lecture": "L9",
+  "topic": "竞态与亚稳态",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "关于 SR 与 JK 触发器中的亚稳态（metastability）与 race-around（绕圈竞争），下列哪项正确？",
+  "options": [
+   "SR 的 S=R=1 是禁止输入，会使锁存器中 Q 与 Q̅ 同时为 0、触发器中产生亚稳态；电平触发的 JK 锁存器可能出现 race-around，主从结构把采样（主相）与输出更新（从相）分成两个阶段来缓解",
+   "SR 的 S=R=1 是合法翻转态，不会产生亚稳态；race-around 只出现在主从 SR 中",
+   "JK 的 J=K=1 是禁止输入，必然产生亚稳态，因此主从结构无法缓解 race-around",
+   "亚稳态只与时钟频率有关，与 S、R 的输入组合无关"
+  ],
+  "answer": 0,
+  "explain": "p038 对比表：SR 的 S=R=1 是非法/禁止输入，锁存器中 Q 与 Q̅ 都为 0、触发器中产生亚稳态（metastability）；JK 的 J=K=1 合法，进入翻转模式。电平触发的 JK 锁存器可能出现 race-around，主从结构把采样（master 相）与输出更新（slave 相）分成两个阶段，从而缓解该问题。",
+  "ref": "L9 p038",
+  "stem_en": "Which statement about metastability and race-around in SR and JK flip-flops is correct?",
+  "options_en": [
+   "S = R = 1 is a forbidden input for SR: in the latch it makes both Q and Q̅ 0, and in the flip-flop it produces metastability. A level-triggered JK latch may exhibit race-around, which the master-slave structure mitigates by separating sampling (master phase) and output update (slave phase)",
+   "S = R = 1 is a legal toggle state for SR and does not produce metastability; race-around occurs only in master-slave SR devices",
+   "J = K = 1 is a forbidden input for JK and necessarily produces metastability, so the master-slave structure cannot mitigate race-around",
+   "Metastability depends only on the clock frequency and is unrelated to the S, R input combination"
+  ],
+  "explain_en": "p038 comparison table: S = R = 1 is an illegal/forbidden input for SR; in the latch both Q and Q̅ become 0, and in the flip-flop it produces metastability. J = K = 1 is legal for JK and enters toggle mode. A level-triggered JK latch may exhibit race-around, and the master-slave structure mitigates it by splitting sampling (master phase) and output update (slave phase) into two stages."
+ },
+ {
+  "id": "L9-052",
+  "lecture": "L9",
+  "topic": "记忆元件",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "手册把记忆元件画成一个方框：左侧是命令（command）输入、下方是时钟（clock）输入、右侧输出 Q。下列理解正确的是：",
+  "options": [
+   "命令端是数据输出端，Q 才是命令输入端，时钟只负责供电",
+   "记忆元件必须同时具备两个命令端（set 与 reset）和一个时钟端，才可能记住 1 位数据",
+   "命令（如 set、reset）决定把值改成什么，时钟决定何时接受命令，Q 就是被记住的值；锁存器与触发器都是记忆元件",
+   "记忆元件与组合门电路的区别只是多了一根时钟线，输出仍然只取决于当前输入"
+  ],
+  "answer": 2,
+  "explain": "记忆元件是能在一定时间内记住某个值、或根据输入命令改变该值的器件；锁存器使用的命令包括 set 与 reset，另有 clock 输入，输出 Q 即存储的值（stored value）。锁存器与触发器是记忆元件的两个例子。而“输出仍然只取决于当前输入”恰好说反了——那正是组合逻辑的特征。",
+  "ref": "L9 p005",
+  "stem_en": "The handbook draws a memory element as a block: a command input on the left, a clock input at the bottom, and the output Q on the right. Which interpretation is correct?",
+  "options_en": [
+   "The command terminal is the data output, Q is the command input, and the clock only supplies power",
+   "A memory element must have two command terminals (set and reset) and one clock terminal at the same time before it can store one bit",
+   "The command (such as set or reset) determines what the value is changed to, the clock determines when the command is accepted, and Q is the value that is remembered; both latches and flip-flops are memory elements",
+   "A memory element differs from combinational gates only by one extra clock line, and its output still depends solely on the current input"
+  ],
+  "explain_en": "A memory element can remember a value for a certain period or change that value according to an input command; the commands used by a latch include set and reset, there is also a clock input, and the output Q is the stored value. Latches and flip-flops are the two examples of memory elements. Saying that the output still depends only on the current input is exactly backwards: that is the hallmark of combinational logic."
+ },
+ {
+  "id": "L9-053",
+  "lecture": "L9",
+  "topic": "同步与异步",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "手册指出异步时序电路“运行更快但定时不可靠”。若为了让定时可靠而把一个异步时序电路改造成同步时序电路，主要代价是：",
+  "options": [
+   "必须增加一个异步输入端 PRE，用它代替时钟",
+   "电路会失去记忆能力，退化成组合逻辑电路",
+   "状态改变将不再基于输入，因此电路再也无法存储数据",
+   "需要引入时钟信号并按统一节拍分配它，状态只能在时钟规定的时刻改变，速度因此受时钟节拍限制"
+  ],
+  "answer": 3,
+  "explain": "同步时序电路依靠时钟信号来同步状态的改变，异步时序电路的状态改变直接基于输入、不需要时钟，所以“更快但定时不可靠”。改成同步后必须有时钟、状态只能等节拍改变，速度受时钟限制；换来的好处是激活与定时更可靠、降低误触发与毛刺风险（边沿触发的代价也正是“电路复杂、需要时钟信号”）。",
+  "ref": "L9 p004",
+  "stem_en": "The handbook notes that an asynchronous sequential circuit “operates faster but its timing is unreliable.” If such a circuit is converted into a synchronous sequential circuit in order to make its timing reliable, the main cost is:",
+  "options_en": [
+   "An additional asynchronous input PRE must be added to replace the clock",
+   "The circuit loses its memory capability and degenerates into combinational logic",
+   "State changes are no longer based on the inputs, so the circuit can no longer store data",
+   "A clock signal must be introduced and distributed as a common beat, state can change only at the instants defined by the clock, and the speed is therefore limited by the clock rate"
+  ],
+  "explain_en": "A synchronous sequential circuit relies on a clock signal to synchronize state changes, whereas in an asynchronous one the state changes directly based on the inputs and needs no clock, which is why it is faster but has unreliable timing. After conversion a clock is required and the state can change only on the beat, so speed is limited by the clock; in exchange, activation and timing become more reliable and the risk of false triggering and glitches is reduced (the price of edge triggering is likewise “a complex circuit that needs a clock signal”)."
+ },
+ {
+  "id": "L9-054",
+  "lecture": "L9",
+  "topic": "时钟脉冲与边沿",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "手册用四个符号说明触发方式：高电平触发（High Level Triggering）、低电平触发（Low Level Triggering）、正边沿触发（Positive Edge Triggering）、负边沿触发（Negative Edge Triggering）。下列对应正确的是：",
+  "options": [
+   "四种方式都属于边沿触发，区别只是 CLK 端小圆圈的位置不同",
+   "高/低电平触发属于电平（脉冲）触发、用于锁存器，CLK 端不画三角形（低电平触发在 CLK 端加小圆圈）；正/负边沿触发属于边沿触发、用于触发器，CLK 端画“>”三角形（负边沿再加小圆圈）",
+   "高/低电平触发在 CLK 端画“>”三角形，而正/负边沿触发只在 CLK 端画小圆圈",
+   "低电平触发与负边沿触发完全等价，都是在时钟由高变低的那一刻触发"
+  ],
+  "answer": 1,
+  "explain": "脉冲触发（Pulse triggered）对应锁存器，有效电平约定 ON=1、OFF=0，在整个 HIGH 或 LOW 使能期间都有效；边沿触发（Edge triggered）对应触发器，正边沿 ON=“0 变 1”的那一刻，负边沿 ON=“1 变 0”的那一刻。符号上画“>”三角＝边沿触发，三角外再加小圈＝负边沿，输入端或时钟端的小圆圈＝低电平有效。把低电平触发当成“在时钟由高变低的那一刻触发”是最典型的混淆：低电平触发在整个低电平期间都有效（一段电平），负边沿只在 1→0 那一瞬间有效（一个瞬间）。",
+  "ref": "L9 p007",
+  "stem_en": "The handbook uses four symbols to illustrate triggering: High Level Triggering, Low Level Triggering, Positive Edge Triggering and Negative Edge Triggering. Which correspondence is correct?",
+  "options_en": [
+   "All four modes are edge triggering; only the position of the small circle at CLK differs",
+   "High/low level triggering is level (pulse) triggering used by latches, with no triangle at CLK (low level triggering adds a small circle at CLK); positive/negative edge triggering is edge triggering used by flip-flops, with a “>” triangle at CLK (negative edge adds a small circle as well)",
+   "High/low level triggering draws a “>” triangle at CLK, while positive/negative edge triggering only draws a small circle at CLK",
+   "Low level triggering and negative edge triggering are completely equivalent; both trigger at the instant the clock goes from high to low"
+  ],
+  "explain_en": "Pulse triggering corresponds to latches, with ON = 1 and OFF = 0, and is active throughout the entire HIGH or LOW enable interval; edge triggering corresponds to flip-flops, where the positive edge is ON at the instant of 0→1 and the negative edge is ON at the instant of 1→0. In symbols, a “>” triangle means edge triggering, an extra small circle outside the triangle means negative edge, and a small circle at an input or at the clock means active-LOW. Treating low level triggering as “triggering at the instant the clock goes from high to low” is the classic confusion: low level triggering is active for the whole low level (a period of time), whereas the negative edge is active only at the 1→0 instant (an instant)."
+ },
+ {
+  "id": "L9-055",
+  "lecture": "L9",
+  "topic": "门控 D 锁存器",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "带使能 C 的 D 锁存器内部：D 直接进上方 NAND（另一输入为 C），D 经反相器后进下方 NAND（另一输入为 C），两个 NAND 的输出分别为 S̅、R̅，再驱动 NAND 型 SR 锁存器。当 C=1 时，S̅ 与 R̅ 分别是：",
+  "options": [
+   "S̅ = D̅、R̅ = D",
+   "S̅ = D、R̅ = D̅",
+   "S̅ = R̅ = 1",
+   "S̅ = R̅ = 0"
+  ],
+  "answer": 0,
+  "explain": "上方 NAND 的输入是 D 与 C，C=1 时 S̅ = (D·C)' = D̅；下方 NAND 的输入是 D̅ 与 C，故 R̅ = (D̅·C)' = D。两者永远互补，S̅、R̅ 不会同时有效，从根上消除了 S=R=1 的非法情况。C=0 时两个 NAND 输出恒为 1（即 S̅、R̅ 都为 1 的情形），锁存器保持。",
+  "ref": "L9 p034",
+  "stem_en": "Inside a D latch with enable C, D goes directly into the upper NAND (whose other input is C) and through an inverter into the lower NAND (whose other input is also C). The two NAND outputs are S̅ and R̅, which drive an SR NAND latch. When C = 1, S̅ and R̅ are respectively:",
+  "options_en": [
+   "S̅ = D̅, R̅ = D",
+   "S̅ = D, R̅ = D̅",
+   "S̅ = R̅ = 1",
+   "S̅ = R̅ = 0"
+  ],
+  "explain_en": "The upper NAND receives D and C, so with C = 1, S̅ = (D·C)' = D̅; the lower NAND receives D̅ and C, so R̅ = (D̅·C)' = D. The two are always complementary, so S̅ and R̅ can never be active at the same time, which removes the illegal S = R = 1 case at its root. When C = 0 both NAND outputs are always 1 (the case where S̅ = R̅ = 1) and the latch holds."
+ },
+ {
+  "id": "L9-056",
+  "lecture": "L9",
+  "topic": "双稳态",
+  "type": "tf",
+  "difficulty": 2,
+  "stem": "NOR 门构成的 SR 锁存器在 S=R=1 时 Q 与 Q̅ 同时为 0，这可以看作双稳态器件允许的第三个稳定状态。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": 1,
+  "explain": "双稳态（bistable）指只有 0 和 1 两个稳定状态，这正是它能存 1 位数据的原因。NOR 型 SR 锁存器在 S=R=1 时 Q 与 Q̅ 都变成 LOW，属无效（invalid）状态：两者不再互补，且两个输入同时回到 0 时最终状态不可预测（race），所以它不是稳定的第三个状态。",
+  "ref": "L9 p011",
+  "stem_en": "In an SR latch built from NOR gates, S = R = 1 makes both Q and Q̅ equal 0, which can be regarded as a third stable state permitted by a bistable device.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "Bistable means there are only two stable states, 0 and 1, which is exactly why the device can store one bit. In a NOR-type SR latch, S = R = 1 makes both Q and Q̅ LOW, which is an invalid state: the two are no longer complementary, and if both inputs return to 0 at the same time the final state is unpredictable (a race condition). It is therefore not a third stable state."
+ },
+ {
+  "id": "L9-057",
+  "lecture": "L9",
+  "topic": "触发器符号",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "某个触发器符号中，S、R 两个输入端各带一个小圆圈，时钟端画有“>”三角形且三角形外没有小圆圈，输出端为 Q 与 Q̅。关于该符号，正确的是：",
+  "options": [
+   "它是负边沿触发的 SR 触发器，S、R 为高电平有效",
+   "它是主从 SR 触发器，因为只有主从器件才同时给出 Q 与 Q̅",
+   "它是正边沿触发的 SR 触发器，S、R 为低电平有效：S̅=0 时置位、R̅=0 时复位",
+   "它是电平触发的 SR 锁存器，S、R 为高电平有效"
+  ],
+  "answer": 2,
+  "explain": "时钟端只有“>”三角＝正边沿触发，三角外再加小圆圈才是负边沿触发；输入端的小圆圈表示低电平有效，所以 S̅=0、R̅=1 置位，S̅=1、R̅=0 复位，S̅=R̅=1 保持，S̅=R̅=0 为无效。Q̅ 端并不能用来判断器件类别——所有锁存器和触发器都给出互补的 Q 与 Q̅。",
+  "ref": "L9 p018",
+  "stem_en": "In a certain flip-flop symbol, the S and R inputs each carry a small circle, the clock input has a “>” triangle with no small circle outside it, and the outputs are Q and Q̅. Which statement about this symbol is correct?",
+  "options_en": [
+   "It is a negative-edge-triggered SR flip-flop, and S and R are active-HIGH",
+   "It is a master-slave SR flip-flop, because only a master-slave device provides both Q and Q̅",
+   "It is a positive-edge-triggered SR flip-flop with active-LOW S and R: S̅ = 0 sets and R̅ = 0 resets",
+   "It is a level-triggered SR latch with active-HIGH S and R"
+  ],
+  "explain_en": "A “>” triangle alone at the clock means positive-edge triggering; only when a small circle is added outside the triangle is it negative-edge triggering. A small circle at an input means active-LOW, so S̅ = 0, R̅ = 1 sets, S̅ = 1, R̅ = 0 resets, S̅ = R̅ = 1 holds and S̅ = R̅ = 0 is invalid. The Q̅ terminal cannot be used to classify the device, because every latch and flip-flop provides complementary Q and Q̅."
+ },
+ {
+  "id": "L9-058",
+  "lecture": "L9",
+  "topic": "T 触发器与分频",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "把 T 触发器接成 T=1（或把 JK 触发器的 J、K 都接高电平）并串联作分频器，输入时钟为 8 kHz。若要求末级输出为 500 Hz，需要串联 ______ 级触发器（填数字）。",
+  "answers": [
+   "4",
+   "四"
+  ],
+  "ref": "L9 p026",
+  "stem_en": "T flip-flops are held at T = 1 (or JK flip-flops have both J and K tied HIGH) and cascaded as a frequency divider, with an 8 kHz input clock. To obtain 500 Hz at the last stage, ______ stages must be cascaded (give a number).",
+  "answers_en": [
+   "4",
+   "four"
+  ],
+  "explain": "每经过一级触发器频率减半，n 级串联得 f/2ⁿ。8 kHz ÷ 500 Hz = 16 = 2⁴，故 n = 4。用 D 触发器把 Q̅ 接回自己的 D 端也能得到同样的二分频效果。",
+  "explain_en": "Each flip-flop stage halves the frequency, so n cascaded stages give f/2ⁿ. Since 8 kHz ÷ 500 Hz = 16 = 2⁴, n = 4. The same divide-by-two effect can be obtained with a D flip-flop by feeding Q̅ back to its own D input."
+ },
+ {
+  "id": "L9-059",
+  "lecture": "L9",
+  "topic": "图形符号识别",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "标准符号图中有一个矩形符号，内部只有 D（在上）与 C（在下）两个输入端，时钟端没有画“>”三角形，而 C 端带一个小圆圈，输出为 Q 与 Q̅。该符号表示：",
+  "options": [
+   "正边沿触发的 D 触发器，在 C 的上升沿采样 D",
+   "带低电平有效预置端的 D 触发器，C=0 时 Q 立即置 1",
+   "负边沿触发的 D 触发器，在 C 的下降沿采样 D",
+   "带低电平有效使能端的 D 锁存器：C=0（低电平）期间透明、Q 跟随 D，C=1 时保持"
+  ],
+  "answer": 3,
+  "explain": "锁存器一类的四个标准符号中，“D with 1 Control”只有 D 与 C 两个输入，C 端带小圆圈表示低有效使能；时钟端不画“>”三角就不是边沿触发（画三角才是边沿触发）。高有效版本是 C=1 时透明、Q 跟随 D，低有效版本把极性反过来，故 C=0 期间透明、C=1 时锁存。",
+  "ref": "L9 p030",
+  "stem_en": "In the standard symbol chart there is a rectangular symbol with only two inputs inside, D (top) and C (bottom); the clock terminal has no “>” triangle, but the C terminal carries a small circle. The outputs are Q and Q̅. This symbol represents:",
+  "options_en": [
+   "A positive-edge-triggered D flip-flop that samples D on the rising edge of C",
+   "A D flip-flop with an active-LOW preset that forces Q to 1 immediately when C = 0",
+   "A negative-edge-triggered D flip-flop that samples D on the falling edge of C",
+   "A D latch with an active-LOW enable: transparent and following D while C = 0 (low), holding when C = 1"
+  ],
+  "explain_en": "Among the four standard latch symbols, “D with 1 Control” has only the two inputs D and C, and a small circle at C means an active-LOW enable. With no “>” triangle at the clock terminal it is not edge-triggered (the triangle is what marks edge triggering). In the active-HIGH version the latch is transparent and Q follows D while C = 1; the active-LOW version reverses the polarity, so it is transparent while C = 0 and holds when C = 1."
+ },
+ {
+  "id": "L9-060",
+  "lecture": "L9",
+  "topic": "D 锁存器与毛刺",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "D 锁存器在使能有效期间是透明的，若一个时钟周期内 D 多次变化，输出 Q 就会出现多次跳变而形成毛刺（glitch）。按手册，解决这个问题的方向是：",
+  "options": [
+   "提高使能信号的频率，把透明的时间窗缩短到可以忽略",
+   "让每个时钟周期内状态只能改变一次，例如改用主从结构或边沿触发器，只在时钟边沿采样",
+   "在输出端串一个反相器，把毛刺反相抵消",
+   "取消使能端，让 D 锁存器一直透明，输出直接跟随 D"
+  ],
+  "answer": 1,
+  "explain": "透明性使 D 一变输出立刻跟着变；若在一个时钟脉冲期间被存的值多次改变，就形成冒险（hazard）并可能引入毛刺，因此“必须把电路设计成每个时钟周期内状态只能改变一次”。主从结构保证输出每个时钟周期只变化一次；边沿触发器在时钟处于恒定电平时忽略输入、只在跳变时触发，同样能避免毛刺。提高使能频率只会增加采样次数，反相器不能抵消毛刺，取消使能则彻底失去锁存能力。",
+  "ref": "L9 p035",
+  "stem_en": "A D latch is transparent while its enable is active, so if D changes several times within one clock cycle the output Q jumps several times and produces a glitch. According to the handbook, the way to solve this problem is:",
+  "options_en": [
+   "Increase the frequency of the enable signal so that the transparent window becomes negligibly short",
+   "Let the state change only once per clock cycle, for example by using a master-slave structure or an edge-triggered flip-flop that samples only on the clock edge",
+   "Put an inverter in series with the output to cancel the glitch by inversion",
+   "Remove the enable terminal so that the D latch stays transparent and the output simply follows D"
+  ],
+  "explain_en": "Transparency means any change on D appears immediately at the output; if the stored value changes several times during one clock pulse, a hazard arises and may introduce a glitch, so the circuit “must be designed so that the state can change only once per clock cycle.” A master-slave structure guarantees that the output changes only once per clock cycle, and an edge-triggered flip-flop ignores its inputs while the clock is at a constant level and triggers only on a transition, which also avoids glitches. Raising the enable frequency only increases the number of sampling instants, an inverter cannot cancel a glitch, and removing the enable destroys the latching function altogether."
+ },
+ {
+  "id": "L9-061",
+  "lecture": "L9",
+  "topic": "边沿触发",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "正边沿触发的 D 触发器只在时钟上升沿取 D 的值，手册指出 D 必须在规定的时序约束（timing constraints，如建立时间、保持时间）内保持稳定。其原因是：",
+  "options": [
+   "触发器只在边沿那一瞬间采样，若 D 在这段窗口内还在变化，沿上采到的值就不可靠，电路可能出错",
+   "触发器在整个高电平期间都跟随 D，所以 D 必须一直保持稳定",
+   "建立时间指时钟由低变高所需的时间，保持时间指时钟由高变低所需的时间",
+   "只要时钟频率足够低，D 就可以在边沿处任意变化而不影响结果"
+  ],
+  "answer": 0,
+  "explain": "边沿触发器在时钟处于恒定电平时忽略输入，只在时钟发生跳变（transition）时触发，因此采样只发生在极短的瞬间；D 若在边沿前后这段窗口内变化，沿上取到的值就不可靠，所以必须在建立/保持时间等时序约束内保持稳定。正沿 D 触发器是大多数时序电路使用的标准触发器。“触发器在整个高电平期间都跟随 D”描述的是锁存器的透明性；把时序约束解释为时钟边沿的上升/下降时间，则混淆了约束时间与边沿时间；而“频率够低就可以让 D 在边沿处任意变化”忽略了边沿采样只发生在极短瞬间、与频率无关这一点。",
+  "ref": "L9 p047",
+  "stem_en": "A positive-edge-triggered D flip-flop takes the value of D only on the rising clock edge, and the handbook states that D must be stable within the specified timing constraints (such as setup and hold time). The reason is:",
+  "options_en": [
+   "The flip-flop samples only at the edge instant, so if D is still changing within that window the value captured at the edge is unreliable and the circuit may fail",
+   "The flip-flop follows D throughout the whole high level, so D must stay stable all the time",
+   "Setup time is the time the clock needs to go from low to high, and hold time is the time it needs to go from high to low",
+   "As long as the clock frequency is low enough, D may change arbitrarily at the edge without affecting the result"
+  ],
+  "explain_en": "An edge-triggered flip-flop ignores its inputs while the clock is at a constant level and triggers only when the clock makes a transition, so sampling happens in a very short instant. If D changes within the window around the edge, the value captured at the edge is unreliable, which is why D must be stable within timing constraints such as the setup and hold times. The positive-edge D flip-flop is the standard flip-flop for most sequential circuits. “The flip-flop follows D throughout the whole high level” describes the transparency of a latch, reading the timing constraints as the rise/fall times of the clock edge confuses constraint time with edge time, and “a low enough frequency lets D change arbitrarily at the edge” ignores the fact that edge sampling occurs in a very short instant and is independent of the clock frequency."
  }
 ];

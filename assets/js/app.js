@@ -20,6 +20,16 @@
     L8: '第 8 讲 · 组合逻辑电路',
     L9: '第 9–10 讲 · 触发器与锁存器'
   };
+  const LECTURE_META_EN = {
+    L12: 'Lectures 1–2 · Introduction & Basic Structure',
+    L3: 'Lecture 3 · Input/Output Units',
+    L4: 'Lecture 4 · Number Code and Representation',
+    L5: 'Lecture 5 · Boolean Algebra',
+    L6: 'Lecture 6 · Function Simplification I',
+    L7: 'Lecture 7 · Function Simplification II & Logic Gates',
+    L8: 'Lecture 8 · Combinational Circuits',
+    L9: 'Lectures 9–10 · Flip-Flops and Latches'
+  };
   const LECTURE_ORDER = ['L12', 'L3', 'L4', 'L5', 'L6', 'L7', 'L8', 'L9'];
   const LECTURES = (() => {
     const ids = [];
@@ -58,24 +68,46 @@
     .replace(/[，,。.;；:：、（）()【】\[\]"“”]/g, '')
     .replace(/[·*]/g, '')
     .replace(/×/g, 'x').replace(/÷/g, '/').replace(/[−－]/g, '-');
-  const lectureName = id => (LECTURES.find(l => l.id === id) || { name: id }).name;
+  const lang = () => (Store.settings && Store.settings.questionLang === 'en') ? 'en' : 'zh';
+  const lectureName = id => {
+    const en = lang() === 'en';
+    return (en ? (LECTURE_META_EN[id] || LECTURE_META[id]) : (LECTURE_META[id] || LECTURE_META_EN[id])) || id;
+  };
   const typeName = t => TYPE_NAME[t] || t;
-  const GRADE = pct => pct >= 90 ? { g: 'A', label: '优' } : pct >= 80 ? { g: 'B', label: '良' }
-    : pct >= 70 ? { g: 'C', label: '中' } : pct >= 60 ? { g: 'D', label: '及格' } : { g: 'F', label: '不及格' };
+  const stemOf = q => (lang() === 'en' && q.stem_en) ? q.stem_en : q.stem;
+  const optsOf = q => {
+    const zh = Array.isArray(q.options) ? q.options : [];
+    return (lang() === 'en' && Array.isArray(q.options_en) && q.options_en.length === zh.length) ? q.options_en : zh;
+  };
+  const expOf = q => (lang() === 'en' && q.explain_en) ? q.explain_en : q.explain;
+  const ansOf = q => {
+    const a1 = Array.isArray(q.answers) ? q.answers : [];
+    const a2 = Array.isArray(q.answers_en) ? q.answers_en : [];
+    return a1.concat(a2);
+  };
+  const GRADE = pct => {
+    const en = lang() === 'en';
+    const L = (zh, e) => en ? e : zh;
+    return pct >= 90 ? { g: 'A', label: L('优', 'Excellent') }
+      : pct >= 80 ? { g: 'B', label: L('良', 'Good') }
+        : pct >= 70 ? { g: 'C', label: L('中', 'Fair') }
+          : pct >= 60 ? { g: 'D', label: L('及格', 'Pass') }
+            : { g: 'F', label: L('不及格', 'Fail') };
+  };
 
   function checkQuestion(q) {
     if (!q || typeof q !== 'object') return '不是对象';
     if (!q.id || typeof q.id !== 'string') return '缺少 id';
-    if (!q.stem || String(q.stem).trim().length < 6) return '题干过短';
+    if (!stemOf(q) || String(stemOf(q)).trim().length < 6) return '题干过短';
     if (!['mcq', 'tf', 'fill'].includes(q.type)) return 'type 必须是 mcq/tf/fill';
     if (!q.lecture || !/^[A-Za-z0-9_-]{1,12}$/.test(q.lecture)) return 'lecture 必须是 1–12 位的字母/数字（如 L4、M1）';
     if (q.type === 'fill') {
-      if (!Array.isArray(q.answers) || !q.answers.length) return '填空题缺 answers';
+      if (!Array.isArray(ansOf(q)) || !ansOf(q).length) return '填空题缺 answers';
     } else {
-      if (!Array.isArray(q.options) || q.options.length < 2) return '选项不足';
-      if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= q.options.length) return 'answer 越界';
+      if (!Array.isArray(optsOf(q)) || optsOf(q).length < 2) return '选项不足';
+      if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= optsOf(q).length) return 'answer 越界';
     }
-    if (!q.explain) return '缺 explain';
+    if (!expOf(q)) return '缺 explain';
     return '';
   }
 
@@ -100,14 +132,14 @@
       if (!q.id) { issues.push('存在缺 id 的题'); return; }
       if (ids.has(q.id)) issues.push(q.id + '：id 重复');
       ids.add(q.id);
-      if (!q.stem || q.stem.length < 6) issues.push(q.id + '：题干过短');
-      if (!q.explain) issues.push(q.id + '：缺解析');
+      if (!stemOf(q) || stemOf(q).length < 6) issues.push(q.id + '：题干过短');
+      if (!expOf(q)) issues.push(q.id + '：缺解析');
       if (q.type === 'fill') {
-        if (!Array.isArray(q.answers) || !q.answers.length) issues.push(q.id + '：填空题缺答案');
+        if (!Array.isArray(ansOf(q)) || !ansOf(q).length) issues.push(q.id + '：填空题缺答案');
       } else {
-        if (!Array.isArray(q.options) || q.options.length < 2) issues.push(q.id + '：选项不足');
-        else if (!(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.options.length)) issues.push(q.id + '：答案下标越界');
-        if (Array.isArray(q.options) && new Set(q.options).size !== q.options.length) issues.push(q.id + '：选项重复');
+        if (!Array.isArray(optsOf(q)) || optsOf(q).length < 2) issues.push(q.id + '：选项不足');
+        else if (!(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < optsOf(q).length)) issues.push(q.id + '：答案下标越界');
+        if (Array.isArray(optsOf(q)) && new Set(optsOf(q)).size !== optsOf(q).length) issues.push(q.id + '：选项重复');
       }
     });
     return issues;
@@ -137,7 +169,7 @@
       (!difficulty || difficulty === 'mixed' || Number(q.difficulty) === Number(difficulty))
     );
     if (Array.isArray(qids) && qids.length) pool = qids.map(id => BY_ID.get(id)).filter(Boolean);
-    pool = pool.filter(q => q && (Array.isArray(q.options) || q.type === 'fill'));
+    pool = pool.filter(q => q && (Array.isArray(optsOf(q)) || q.type === 'fill'));
 
     const want = Math.min(count || pool.length, pool.length);
     if (avoidRecent && !(qids && qids.length)) {
@@ -178,7 +210,7 @@
   function saveSession() { Store.saveSession(session); }
 
   function optionOrder(q) {
-    const n = q.options.length;
+    const n = optsOf(q).length;
     const order = Array.from({ length: n }, (_, i) => i);
     if (Store.settings.shuffleOptions) shuffle(order);
     return order;
@@ -193,7 +225,7 @@
   function isCorrect(q, ans) {
     if (ans == null) return false;
     if (q.type === 'fill') {
-      const list = q.answers || (q.answer != null ? [q.answer] : []);
+      const list = ansOf(q);
       const u = norm(ans);
       return list.some(a => norm(a) === u);
     }
@@ -203,7 +235,7 @@
   function answerText(q, ans) {
     if (ans == null || ans === '') return '（未作答）';
     if (q.type === 'fill') return String(ans);
-    return q.options[ans];
+    return optsOf(q)[ans];
   }
 
   function gradeSession(s) {
@@ -356,7 +388,7 @@
         <div class="list">
           ${LECTURES.map(l => {
             const n = BANK.filter(q => q.lecture === l.id).length;
-            return `<div class="item"><div class="l"><b>${esc(l.name)}</b><span>${n} 题</span></div>
+            return `<div class="item"><div class="l"><b>${esc(lectureName(l.id))}</b><span>${n} 题</span></div>
               <button class="btn sm" data-quick="${l.id}">练这一讲</button></div>`;
           }).join('')}
         </div>
@@ -403,7 +435,7 @@
         <div class="grid g2">
           ${LECTURES.map(l => `
             <label class="row"><input type="checkbox" class="lec" value="${l.id}" ${presetLecture === l.id ? 'checked' : ''}>
-              <span>${esc(l.name)} <span class="muted tiny">（${avail(l.id)} 题）</span></span></label>`).join('')}
+              <span>${esc(lectureName(l.id))} <span class="muted tiny">（${avail(l.id)} 题）</span></span></label>`).join('')}
         </div>
         <div class="flex" style="margin-top:8px">
           <button class="btn sm" id="allLec">全选</button>
@@ -451,6 +483,7 @@
         <label class="row" style="margin-top:8px"><input type="checkbox" id="shuffleOpt" ${Store.settings.shuffleOptions ? 'checked' : ''}> 打乱选项顺序</label>
         <label class="row"><input type="checkbox" id="balancedOpt" ${mode === 'exam' ? 'checked' : ''}> 按讲平均分配（选了多讲时，每讲出题数尽量相同）</label>
         <label class="row"><input type="checkbox" id="avoidOpt" checked> 避开最近 3 次做过的题（题池足够时生效）</label>
+        <p class="tiny muted" style="margin:2px 0 0 12px">题目语言：点右上角 <b>EN / 中</b> 切换（题库为中英双语）。</p>
         <p class="tiny muted" style="margin:2px 0 0 12px">想再刷最近做过的题：取消勾选，或到「历史记录」点「重做」按原题重开一套。</p>
       </div>
 
@@ -531,14 +564,14 @@
             else if (chosen === orig) cls += ' wrong';
           } else if (chosen === orig) cls += ' sel';
           return `<button class="${cls}" data-opt="${orig}">
-            <span class="k">${String.fromCharCode(65 + pos)}</span><span>${esc(q.options[orig])}</span></button>`;
+            <span class="k">${String.fromCharCode(65 + pos)}</span><span>${esc(optsOf(q)[orig])}</span></button>`;
         }).join('')}</div>`;
 
     const explain = revealed ? `
       <div class="explain">
         <div><b>${isCorrect(q, chosen) ? '✓ 答对了' : '✗ 答错了'}</b>
-        <span class="muted small">　正确答案：${esc(q.type === 'fill' ? (q.answers || []).join(' / ') : q.options[q.answer])}</span></div>
-        <p style="margin:8px 0 0">${esc(q.explain || '')}</p>
+        <span class="muted small">　正确答案：${esc(q.type === 'fill' ? (ansOf(q) || []).join(' / ') : optsOf(q)[q.answer])}</span></div>
+        <p style="margin:8px 0 0">${esc(expOf(q) || '')}</p>
         <p class="tiny muted" style="margin:6px 0 0">来源：${esc(q.ref || '')}${q.topic ? ' · ' + esc(q.topic) : ''}</p>
       </div>` : '';
 
@@ -569,7 +602,7 @@
           <button class="btn sm" id="starBtn">${(Store.stars || []).includes(it.qid) ? '★ 已收藏' : '☆ 收藏'}</button>
           <button class="btn sm ghost" id="reportBtn" title="这题有问题？点一下记录下来">报错</button>
         </div>
-        <div class="qstem">${esc(q.stem)}</div>
+        <div class="qstem">${esc(stemOf(q))}</div>
         ${optsHtml}
         ${explain}
         <div class="toolbar" style="margin-top:16px">
@@ -692,17 +725,17 @@
       const q = BY_ID.get(it.qid);
       if (!q) return '';
       const chosenText = answerText(q, it.chosen);
-      const rightText = q.type === 'fill' ? (q.answers || []).join(' / ') : q.options[q.answer];
+      const rightText = q.type === 'fill' ? (ansOf(q) || []).join(' / ') : optsOf(q)[q.answer];
       return `<div class="review ${it.correct ? 'ok' : 'bad'}">
         <div class="flex"><b>${idx + 1}.</b> <span class="chip">${typeName(q.type)}</span>
           <span class="muted tiny">${esc(lectureName(q.lecture))} · ${esc(q.ref || '')}</span>
           <span class="spacer"></span>
           <span class="chip ${it.correct ? 'ok' : 'bad'}">${it.correct ? '正确' : '错误'}</span></div>
-        <div style="margin:6px 0 8px">${esc(q.stem)}</div>
+        <div style="margin:6px 0 8px">${esc(stemOf(q))}</div>
         <div class="small">你的答案：<b class="${it.correct ? '' : 'muted'}">${esc(chosenText)}</b>
           ${it.correct ? '' : `　正确答案：<b>${esc(rightText)}</b>`}</div>
-        ${q.type !== 'fill' && Array.isArray(q.options) ? `<div class="small muted" style="margin-top:4px">选项：${q.options.map((o, i) => `${String.fromCharCode(65 + i)}. ${esc(o)}`).join('　')}</div>` : ''}
-        <div class="explain" style="margin-top:8px"><b>解析</b>：${esc(q.explain || '')}</div>
+        ${q.type !== 'fill' && Array.isArray(optsOf(q)) ? `<div class="small muted" style="margin-top:4px">选项：${optsOf(q).map((o, i) => `${String.fromCharCode(65 + i)}. ${esc(o)}`).join('　')}</div>` : ''}
+        <div class="explain" style="margin-top:8px"><b>解析</b>：${esc(expOf(q) || '')}</div>
       </div>`;
     }).join('');
   }
@@ -748,7 +781,7 @@
           <div style="flex:1;min-width:230px">
             <p class="muted small">${rec.mode === 'practice' ? '练习' : '考试'} · ${fmtDate(rec.ts)} · 用时 ${fmtDur(rec.durationSec)}</p>
             <div class="flex" style="margin:8px 0 2px">
-              <span class="chip ${gr.g === 'F' ? 'bad' : (gr.g === 'C' || gr.g === 'D') ? 'warn' : 'ok'}">等级 ${gr.g} · ${gr.label}</span>
+              <span class="chip ${gr.g === 'F' ? 'bad' : (gr.g === 'C' || gr.g === 'D') ? 'warn' : 'ok'}">${lang() === 'en' ? 'Grade' : '等级'} ${gr.g} · ${gr.label}</span>
               <span class="chip">正确率 ${pct}%</span>
               <span class="chip">平均每题 ${avgSec} 秒</span>
             </div>
@@ -814,9 +847,9 @@
         lines.push('错题：');
         wrongItems.forEach((it, i) => {
           const q = BY_ID.get(it.qid); if (!q) return;
-          const mine = it.chosen == null ? '（未作答）' : (q.type === 'fill' ? it.chosen : q.options[it.chosen]);
-          const right = q.type === 'fill' ? (q.answers || []).join(' / ') : q.options[q.answer];
-          lines.push(`${i + 1}. [${lectureName(q.lecture)} ${q.ref || ''}] ${q.stem}`);
+          const mine = it.chosen == null ? '（未作答）' : (q.type === 'fill' ? it.chosen : optsOf(q)[it.chosen]);
+          const right = q.type === 'fill' ? (ansOf(q) || []).join(' / ') : optsOf(q)[q.answer];
+          lines.push(`${i + 1}. [${lectureName(q.lecture)} ${q.ref || ''}] ${stemOf(q)}`);
           lines.push('   你的答案：' + mine);
           lines.push('   正确答案：' + right);
         });
@@ -870,7 +903,7 @@
       <div class="card"><div class="flex">
         <select id="fLec" class="fill" style="max-width:250px">
           <option value="">全部讲次</option>
-          ${LECTURES.map(l => `<option value="${l.id}" ${historyFilter.lec === l.id ? 'selected' : ''}>${esc(l.name)}</option>`).join('')}
+          ${LECTURES.map(l => `<option value="${l.id}" ${historyFilter.lec === l.id ? 'selected' : ''}>${esc(lectureName(l.id))}</option>`).join('')}
         </select>
         <select id="fMode" class="fill" style="max-width:150px">
           <option value="">全部模式</option>
@@ -939,7 +972,7 @@
 
     const renderRow = ({ q, w }) => `<div class="item">
         <div class="l" style="flex:1">
-          <b style="font-weight:600">${esc(q.stem).slice(0, 90)}${q.stem.length > 90 ? '…' : ''}</b>
+          <b style="font-weight:600">${esc(stemOf(q)).slice(0, 90)}${stemOf(q).length > 90 ? '…' : ''}</b>
           <span>${esc(lectureName(q.lecture))} · ${esc(q.ref || '')} · 错过 ${w.n} 次${w.mastered ? ' · 已掌握' : ''}</span>
         </div>
         <div class="flex">
@@ -959,7 +992,7 @@
       <div class="card"><div class="flex">
         <select id="wLec" class="fill" style="max-width:250px">
           <option value="">全部讲次</option>
-          ${LECTURES.map(l => `<option value="${l.id}" ${wrongFilter.lec === l.id ? 'selected' : ''}>${esc(l.name)}</option>`).join('')}
+          ${LECTURES.map(l => `<option value="${l.id}" ${wrongFilter.lec === l.id ? 'selected' : ''}>${esc(lectureName(l.id))}</option>`).join('')}
         </select>
         <span class="spacer"></span>
         <span class="muted small">当前显示 ${entries.length} / ${entriesAll.length} 题</span>
@@ -973,7 +1006,7 @@
       ${mastered.length ? `<div class="card"><b>已掌握（${mastered.length}）</b><div class="list">${mastered.map(renderRow).join('')}</div></div>` : ''}
       ${(Store.stars || []).length ? `<div class="card"><h2>收藏的题（${(Store.stars || []).length}）</h2>
         <div class="list">${(Store.stars || []).map(id => BY_ID.get(id)).filter(Boolean).map(q => `<div class="item">
-          <div class="l" style="flex:1"><b>${esc(q.stem).slice(0, 80)}${q.stem.length > 80 ? '…' : ''}</b>
+          <div class="l" style="flex:1"><b>${esc(stemOf(q)).slice(0, 80)}${stemOf(q).length > 80 ? '…' : ''}</b>
           <span>${esc(lectureName(q.lecture))} · ${esc(q.ref || '')}</span></div>
           <div class="flex"><button class="btn sm" data-star-view="${q.id}">看解析</button>
           <button class="btn sm ghost" data-star-del="${q.id}">取消收藏</button></div></div>`).join('')}</div>
@@ -1084,7 +1117,7 @@
         <div class="list">${lecRows.map((r, idx) => {
           const p = r.n ? Math.round(r.ok / r.n * 100) : 0;
           const tag = (idx === 0 && r.n >= 3 && p < 75) ? '<span class="chip bad">最弱</span>' : '';
-          return `<div class="item"><div class="l" style="flex:1"><b>${esc(r.l.name)} ${tag}</b>
+          return `<div class="item"><div class="l" style="flex:1"><b>${esc(lectureName(r.l.id))} ${tag}</b>
             <div class="bar" style="margin-top:6px"><i style="width:${p}%"></i></div></div>
             <span class="muted small">${r.n ? r.ok + '/' + r.n + '（' + p + '%）' : '未练'}</span>
             <button class="btn sm" data-prac="${r.l.id}">练</button></div>`;
@@ -1110,7 +1143,7 @@
 
       <div class="card"><h2>最常做错的题</h2>
         ${wrongTop.length ? `<div class="list">${wrongTop.map(({ q, w }) => `<div class="item">
-            <div class="l" style="flex:1"><b>${esc(q.stem).slice(0, 80)}${q.stem.length > 80 ? '…' : ''}</b>
+            <div class="l" style="flex:1"><b>${esc(stemOf(q)).slice(0, 80)}${stemOf(q).length > 80 ? '…' : ''}</b>
             <span>${esc(lectureName(q.lecture))} · ${esc(q.ref || '')} · 错过 ${w.n} 次${w.mastered ? ' · 已掌握' : ''}</span></div>
             <button class="btn sm" data-look="${q.id}">看解析</button></div>`).join('')}</div>`
           : '<div class="empty">还没有错题记录。</div>'}
@@ -1178,7 +1211,7 @@
     if (er) er.onclick = () => {
       const rows = Store.reports.map(r => {
         const q = BY_ID.get(r.qid) || {};
-        return { id: r.qid, ts: new Date(r.ts).toISOString(), stem: q.stem || '', lecture: q.lecture || '', ref: q.ref || '' };
+        return { id: r.qid, ts: new Date(r.ts).toISOString(), stem: stemOf(q) || '', lecture: q.lecture || '', ref: q.ref || '' };
       });
       const blob = new Blob([JSON.stringify(rows, null, 2)], { type: 'application/json' });
       const a = document.createElement('a');
@@ -1316,7 +1349,7 @@
         <input class="fill" id="tq" placeholder="搜索知识点…" style="max-width:260px" value="${esc(topicFilter.q)}">
         <select id="tLec" class="fill" style="max-width:240px">
           <option value="">全部讲次</option>
-          ${LECTURES.map(l => `<option value="${l.id}" ${topicFilter.lec === l.id ? 'selected' : ''}>${esc(l.name)}</option>`).join('')}
+          ${LECTURES.map(l => `<option value="${l.id}" ${topicFilter.lec === l.id ? 'selected' : ''}>${esc(lectureName(l.id))}</option>`).join('')}
         </select>
         <span class="spacer"></span><span class="muted small">按正确率从低到高</span>
       </div></div>
@@ -1465,6 +1498,15 @@
   }
 
   window.addEventListener('hashchange', () => { stopTimer(); document.onkeydown = null; router(); });
+
+  const langBtn = document.getElementById('langBtn');
+  function syncLangBtn() { if (langBtn) langBtn.textContent = lang() === 'en' ? '中' : 'EN'; }
+  syncLangBtn();
+  if (langBtn) langBtn.onclick = () => {
+    Store.setSetting('questionLang', lang() === 'en' ? 'zh' : 'en');
+    syncLangBtn();
+    router();
+  };
 
   if (!BANK.length) {
     app.innerHTML = `<div class="empty">题库没有加载。请确认 <code>data/questions.js</code> 存在并且先于 app.js 加载。</div>`;

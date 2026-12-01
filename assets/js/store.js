@@ -12,7 +12,7 @@ const Store = (function () {
     reports: [],        // 用户标记“题目有问题”的记录
     knownTerms: [],     // 已掌握的术语
     stars: [],          // 收藏的题目
-    settings: { shuffleOptions: true, autoNext: true }
+    settings: { shuffleOptions: true, autoNext: true, questionLang: 'zh' }
   });
 
   let data;
