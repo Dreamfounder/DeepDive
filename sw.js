@@ -3,7 +3,7 @@ const CACHE = 'deepdive-v4';
 const ASSETS = [
   './', './index.html',
   './assets/css/style.css?v=4', './assets/js/app.js?v=4', './assets/js/store.js?v=4',
-  './data/questions.js?v=4', './data/terms.js?v=4',
+  './data/questions.js?v=4', './data/terms.js?v=4', './data/memory.js?v=4',
   './manifest.webmanifest', './assets/icon-192.png', './assets/icon-512.png'
 ];
 

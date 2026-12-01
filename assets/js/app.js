@@ -377,6 +377,10 @@
           <div class="ico">📈</div><h3>统计与趋势</h3>
           <p class="muted small">看每讲正确率、题型正确率与最近 10 次成绩走势。</p>
         </div>
+        <div class="mode" data-go="#/memory">
+          <div class="ico">📖</div><h3>按章背诵</h3>
+          <p class="muted small">中英简洁版按讲分章，自己定每次记几章，进度可勾选。</p>
+        </div>
         <div class="mode" data-go="#/cards">
           <div class="ico">🃏</div><h3>术语卡</h3>
           <p class="muted small">英中双向翻卡，覆盖 ${TERMS.length} 个术语；已掌握 ${termsKnown} 个。</p>
@@ -1303,6 +1307,122 @@
       ${grid}<polyline points="${pts}" fill="none" style="stroke:var(--accent)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"></polyline>${dots}</svg>`;
   }
 
+  /* ---------- 视图：按章背诵 ---------- */
+  const MEM = Array.isArray(window.MEMORY) ? window.MEMORY : [];
+  const memState = { session: -1, mode: 'both' };
+
+  const memDone = () => new Set(Store.settings.memoryDone || []);
+  const memPer = () => Math.max(1, Math.min(4, Number(Store.settings.memoryPer) || 2));
+  function memSessions() {
+    const per = memPer(), out = [];
+    for (let i = 0; i < MEM.length; i += per) out.push(MEM.slice(i, i + per).map(x => x.id));
+    return out;
+  }
+  function memCurrent() {
+    if (memState.session >= 0) return memState.session;
+    const done = memDone(), ss = memSessions();
+    const idx = ss.findIndex(s => s.some(id => !done.has(id)));
+    return idx < 0 ? Math.max(0, ss.length - 1) : idx;
+  }
+  function memToggle(id) {
+    const done = memDone();
+    if (done.has(id)) done.delete(id); else done.add(id);
+    Store.setSetting('memoryDone', [...done]);
+  }
+  function memTable(tb) {
+    return `<div class="mem-table-wrap"><table class="tb mem-table">${tb.rows.map((row, ri) => `<tr>${row.map(c => {
+      const parts = String(c).split('<br>');
+      const tag = ri === 0 ? 'th' : 'td';
+      return `<${tag}>${parts.map(p => `<div>${esc(p)}</div>`).join('')}</${tag}>`;
+    }).join('')}</tr>`).join('')}</table></div>`;
+  }
+  function viewMemory() {
+    if (!MEM.length) { app.innerHTML = '<div class="empty">背诵内容没有加载（data/memory.js）。</div>'; return; }
+    const done = memDone(), ss = memSessions(), cur = memCurrent();
+    const pct = Math.round(done.size / MEM.length * 100);
+    const session = ss[cur] || [];
+    const byId = {}; MEM.forEach(x => { byId[x.id] = x; });
+    const mode = memState.mode;
+    const showEn = mode !== 'zh';
+    const showZh = mode !== 'en';
+
+    app.innerHTML = `
+      <div class="flex" style="margin-bottom:12px"><h1 style="margin:0">按章背诵</h1>
+        <span class="chip">已记完 ${done.size}/${MEM.length} 章</span>
+        <span class="spacer"></span>
+        <a class="btn ghost sm" href="#/">返回首页</a></div>
+
+      <div class="card">
+        <div class="progress" style="margin-bottom:14px"><i style="width:${pct}%"></i></div>
+        <div class="flex">
+          <b>每次记</b>
+          <div class="seg" id="memPerSeg">${[1, 2, 3, 4].map(n => `<button data-n="${n}" class="${memPer() === n ? 'on' : ''}">${n} 章</button>`).join('')}</div>
+          <span class="spacer"></span>
+          <div class="seg" id="memModeSeg">
+            <button data-m="both" class="${mode === 'both' ? 'on' : ''}">双语</button>
+            <button data-m="en" class="${mode === 'en' ? 'on' : ''}">只看英文</button>
+            <button data-m="zh" class="${mode === 'zh' ? 'on' : ''}">只看中文</button>
+          </div>
+        </div>
+        <p class="muted small" style="margin:10px 0 0">共 ${MEM.length} 章，按每次 ${memPer()} 章分成 ${ss.length} 次；当前第 ${cur + 1} 次：${session.map(id => esc(byId[id].title)).join(' + ')}。</p>
+        <div class="list" style="margin-top:10px">${ss.map((ids, i) => {
+          const allDone = ids.every(id => done.has(id));
+          return `<div class="item"><div class="l"><b>第 ${i + 1} 次</b><span>${ids.map(id => esc(byId[id].title)).join(' + ')}</span></div>
+            <div class="flex"><span class="chip ${allDone ? 'ok' : ''}">${allDone ? '已完成' : ids.filter(id => done.has(id)).length + '/' + ids.length}</span>
+            <button class="btn sm" data-jump="${i}">背这一组</button></div></div>`;
+        }).join('')}</div>
+      </div>
+
+      <div id="memReader">
+        ${session.map(id => {
+          const ch = byId[id];
+          const isDone = done.has(id);
+          return `<div class="card mem-chapter">
+            <div class="flex" style="margin-bottom:6px">
+              <h2 style="margin:0">${esc(ch.title)}</h2>
+              <span class="chip ${isDone ? 'ok' : ''}">${isDone ? '已记完' : '未记完'}</span>
+              <span class="spacer"></span>
+              <button class="btn sm ${isDone ? '' : 'primary'}" data-done="${id}">${isDone ? '撤销' : '标记已记完'}</button>
+            </div>
+            <p class="muted small" style="margin:0 0 12px">${esc(ch.title_en)}</p>
+            ${ch.sections.map(sec => `
+              <div class="mem-sec">
+                <h3 class="mem-h">${esc(sec.h)}</h3>
+                ${(sec.items || []).map(it => `<div class="mem-item">
+                  ${showEn && it.en ? `<div class="mem-en">${esc(it.en)}</div>` : ''}
+                  ${showZh && it.zh ? `<div class="mem-zh">${esc(it.zh)}</div>` : ''}
+                </div>`).join('')}
+                ${(sec.tables || []).map(tb => memTable(tb)).join('')}
+              </div>`).join('')}
+          </div>`;
+        }).join('')}
+      </div>
+
+      <div class="flex" style="margin-top:6px">
+        <button class="btn" id="memPrev" ${cur === 0 ? 'disabled' : ''}>← 上一组</button>
+        <button class="btn" id="memNext" ${cur >= ss.length - 1 ? 'disabled' : ''}>下一组 →</button>
+        <span class="spacer"></span>
+        <button class="btn ghost sm" id="memReset">重置背诵进度</button>
+      </div>
+      <p class="tiny muted" style="margin-top:10px">进度只保存在本机浏览器；「只看英文 / 只看中文」适合自测。</p>`;
+
+    app.querySelectorAll('#memPerSeg button').forEach(b => b.onclick = () => {
+      Store.setSetting('memoryPer', Number(b.dataset.n));
+      memState.session = -1;
+      viewMemory();
+    });
+    app.querySelectorAll('#memModeSeg button').forEach(b => b.onclick = () => { memState.mode = b.dataset.m; viewMemory(); });
+    app.querySelectorAll('[data-jump]').forEach(b => b.onclick = () => { memState.session = Number(b.dataset.jump); viewMemory(); window.scrollTo(0, 0); });
+    app.querySelectorAll('[data-done]').forEach(b => b.onclick = () => { memToggle(b.dataset.done); memState.session = cur; viewMemory(); });
+    const prev = document.getElementById('memPrev');
+    if (prev) prev.onclick = () => { memState.session = Math.max(0, cur - 1); viewMemory(); window.scrollTo(0, 0); };
+    const next = document.getElementById('memNext');
+    if (next) next.onclick = () => { memState.session = Math.min(ss.length - 1, cur + 1); viewMemory(); window.scrollTo(0, 0); };
+    document.getElementById('memReset').onclick = () => {
+      if (confirmBox('重置全部背诵进度？')) { Store.setSetting('memoryDone', []); memState.session = -1; viewMemory(); }
+    };
+  }
+
   /* ---------- 视图：知识点 ---------- */
   function topicRows() {
     const meta = {};
@@ -1493,6 +1613,7 @@
       case 'stats': viewStats(); break;
       case 'cards': viewCards(); break;
       case 'topics': viewTopics(); break;
+      case 'memory': viewMemory(); break;
       default: viewHome();
     }
   }

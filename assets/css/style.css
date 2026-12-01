@@ -557,3 +557,27 @@ svg.spark { width: 100%; height: 130px; }
   box-shadow: var(--shadow);
 }
 .pause-num { font-size: 44px; font-weight: 800; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+
+/* ---------- memory ---------- */
+.mem-chapter { padding-bottom: 8px; }
+.mem-sec { margin: 16px 0 6px; }
+.mem-h {
+  font-size: 13px; letter-spacing: .08em; color: var(--accent);
+  text-transform: none; margin: 0 0 8px; padding-bottom: 6px;
+  border-bottom: 1px dashed var(--line);
+}
+.mem-item {
+  padding: 9px 0 9px 12px; border-left: 2px solid var(--line);
+  margin: 6px 0;
+}
+.mem-item:hover { border-left-color: var(--accent); }
+.mem-en { font-size: 14.5px; color: var(--ink); line-height: 1.6; }
+.mem-zh { font-size: 13.5px; color: var(--muted); line-height: 1.65; margin-top: 2px; }
+.mem-table-wrap { overflow-x: auto; margin: 10px 0 4px; }
+.mem-table { font-size: 12.5px; min-width: 520px; }
+.mem-table th, .mem-table td { vertical-align: top; }
+.mem-table td div, .mem-table th div { padding: 1px 0; }
+@media (max-width: 640px) {
+  .mem-en { font-size: 14px; }
+  .mem-zh { font-size: 13px; }
+}
