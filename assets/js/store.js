@@ -8,6 +8,8 @@ const Store = (function () {
     seen: {},           // qid -> {n, ok}
     custom: [],         // 用户导入的题目
     reports: [],        // 用户标记“题目有问题”的记录
+    knownTerms: [],     // 已掌握的术语
+    stars: [],          // 收藏的题目
     settings: { shuffleOptions: true, autoNext: true }
   });
 
@@ -18,6 +20,8 @@ const Store = (function () {
   if (!data.wrong) data.wrong = {};
   if (!Array.isArray(data.custom)) data.custom = [];
   if (!Array.isArray(data.reports)) data.reports = [];
+  if (!Array.isArray(data.knownTerms)) data.knownTerms = [];
+  if (!Array.isArray(data.stars)) data.stars = [];
   if (!data.seen) data.seen = {};
   if (!data.settings) data.settings = DEFAULTS().settings;
 
@@ -32,6 +36,8 @@ const Store = (function () {
     get seen() { return data.seen; },
     get custom() { return data.custom; },
     get reports() { return data.reports; },
+    get knownTerms() { return data.knownTerms; },
+    get stars() { return data.stars; },
     get settings() { return data.settings; },
     save,
 
@@ -82,6 +88,20 @@ const Store = (function () {
     setSetting(k, v) { data.settings[k] = v; save(); },
 
     addCustom(list) { data.custom = (data.custom || []).concat(list); save(); },
+    toggleStar(qid) {
+      if (data.stars.includes(qid)) data.stars = data.stars.filter(x => x !== qid);
+      else data.stars.push(qid);
+      save();
+    },
+    addKnownTerm(term) {
+      if (!data.knownTerms.includes(term)) data.knownTerms.push(term);
+      save();
+    },
+    removeKnownTerm(term) {
+      data.knownTerms = data.knownTerms.filter(x => x !== term);
+      save();
+    },
+    clearKnownTerms() { data.knownTerms = []; save(); },
     addReport(qid) {
       if (!data.reports.some(r => r.qid === qid)) data.reports.push({ qid, ts: Date.now() });
       save();

@@ -7,6 +7,8 @@
   const CUSTOM = (Store.custom || []).slice();
   const BANK = BUILTIN.concat(CUSTOM);
   const BY_ID = new Map(BANK.map(q => [q.id, q]));
+  const TERMS = Array.isArray(window.TERMS) ? window.TERMS.slice() : [];
+  const TERM_BY = new Map(TERMS.map(x => [x.t, x]));
 
   const LECTURES = [
     { id: 'L12', name: '第 1–2 讲 · 导论与基本结构' },
@@ -113,6 +115,8 @@
   let timerHandle = null;
   const historyFilter = { lec: '', mode: '' };
   const wrongFilter = { lec: '' };
+  const cards = { order: [], i: 0, flip: false, mode: 'en2zh' };
+  const topicFilter = { lec: '', q: '' };
 
   function newSession(opts) {
     const { lectures, types, difficulty, count, mode, minutes, qids, balanced, avoidRecent } = opts;
@@ -154,7 +158,7 @@
       mode: mode === 'practice' ? 'practice' : 'exam',
       lectures: lectures || [], types: types || [],
       items, answers: {}, marks: {}, revealed: {}, orders: {}, recorded: {},
-      i: 0, startedAt: Date.now(),
+      i: 0, startedAt: Date.now(), paused: false, pauseRemain: 0,
       limitSec: minutes > 0 ? Math.round(minutes * 60) : 0,
       deadline: minutes > 0 ? Date.now() + Math.round(minutes * 60) * 1000 : 0,
       submitted: false
@@ -231,6 +235,7 @@
     if (!session || !session.deadline) return;
     timerHandle = setInterval(() => {
       if (!session) { stopTimer(); return; }
+      if (session.paused) return;
       const left = Math.max(0, Math.round((session.deadline - Date.now()) / 1000));
       const el = document.getElementById('timer');
       if (el) {
@@ -250,6 +255,14 @@
     const acc = answered ? Math.round(correct / answered * 100) : 0;
     const wrongN = Object.values(Store.wrong).filter(w => !w.mastered).length;
     const due = dueQuestions(20);
+    const examDate = Store.settings.examDate || '';
+    let examChip = '', target = 0;
+    if (examDate) {
+      const days = Math.ceil((new Date(examDate + 'T00:00:00') - new Date()) / 86400000);
+      if (days >= 0) { examChip = '距考试 ' + days + ' 天'; target = Math.max(10, Math.min(60, Math.ceil(BANK.length / Math.max(1, days)))); }
+      else examChip = '考试已过';
+    }
+    const termsKnown = Store.knownTerms.length;
     const saved = Store.loadSession();
     const resume = saved && !saved.submitted && saved.items && saved.items.length
       ? `<div class="card" style="border-color:var(--line-strong)">
@@ -272,6 +285,7 @@
           <a class="btn ghost" href="#/wrong">错题本 ${wrongN ? `<span class="chip bad">${wrongN}</span>` : ''}</a>
         </div>
         ${a.length ? `<p class="muted small" style="margin:16px 0 0">上次：${a[0].count ? Math.round(a[0].correct / a[0].count * 100) : 0}%（等级 ${GRADE(a[0].count ? Math.round(a[0].correct / a[0].count * 100) : 0).g}）· ${ago(a[0].ts)}</p>` : ''}
+        ${examChip ? `<p class="muted small" style="margin:10px 0 0"><span class="chip warn">${examChip}</span>${target ? `　今天建议做 <b>${target}</b> 题` : ''}</p>` : ''}
       </section>
 
       ${resume}
@@ -308,6 +322,10 @@
         <div class="mode" data-go="#/stats">
           <div class="ico">📈</div><h3>统计与趋势</h3>
           <p class="muted small">看每讲正确率、题型正确率与最近 10 次成绩走势。</p>
+        </div>
+        <div class="mode" data-go="#/cards">
+          <div class="ico">🃏</div><h3>术语卡</h3>
+          <p class="muted small">英中双向翻卡，覆盖 ${TERMS.length} 个术语；已掌握 ${termsKnown} 个。</p>
         </div>
       </div>
 
@@ -498,15 +516,22 @@
       </div>` : '';
 
     app.innerHTML = `
-      <div class="flex" style="margin-bottom:10px">
+      <div class="quiz-top">
+      <div class="flex" style="margin-bottom:8px">
         <span class="chip">${session.mode === 'practice' ? '练习模式' : '考试模式'}</span>
         <span class="chip">${typeName(q.type)}</span>
         <span class="chip">${DIFF_NAME[q.difficulty] || '进阶'}</span>
         <span class="spacer"></span>
-        ${session.limitSec ? `<span class="timer" id="timer">${fmtDur(Math.max(0, Math.round((session.deadline - Date.now()) / 1000)))}</span>` : ''}
+        ${session.limitSec ? `<button class="btn sm ghost" id="pauseBtn">暂停</button><span class="timer" id="timer">${fmtDur(Math.max(0, Math.round(((session.paused ? session.pauseRemain : session.deadline - Date.now())) / 1000)))}</span>` : ''}
         <span class="muted small">已答 ${answeredN}/${total}</span>
       </div>
-      <div class="progress" style="margin-bottom:14px"><i style="width:${Math.round(answeredN / total * 100)}%"></i></div>
+      <div class="progress"><i style="width:${Math.round(answeredN / total * 100)}%"></i></div>
+      </div>
+      ${session.paused ? `<div class="pause-mask"><div class="pause-box">
+        <div class="pause-num">${fmtDur(Math.round(session.pauseRemain / 1000))}</div>
+        <p class="muted">已暂停 · 计时已锁定</p>
+        <button class="btn primary" id="resumeBtn">继续作答</button>
+      </div></div>` : ''}
 
       <div class="card">
         <div class="qhead">
@@ -514,6 +539,7 @@
           <span class="muted small">${esc(lectureName(q.lecture))}</span>
           <span class="spacer"></span>
           <button class="btn sm ${session.marks[it.qid] ? 'primary' : ''}" id="flagBtn">${session.marks[it.qid] ? '已标记' : '标记'}</button>
+          <button class="btn sm" id="starBtn">${Store.stars.includes(it.qid) ? '★ 已收藏' : '☆ 收藏'}</button>
           <button class="btn sm ghost" id="reportBtn" title="这题有问题？点一下记录下来">报错</button>
         </div>
         <div class="qstem">${esc(q.stem)}</div>
@@ -581,14 +607,32 @@
     document.getElementById('flagBtn').onclick = () => {
       session.marks[it.qid] = !session.marks[it.qid]; saveSession(); viewQuiz();
     };
+    document.getElementById('starBtn').onclick = () => {
+      Store.toggleStar(it.qid); viewQuiz();
+    };
+    const pb = document.getElementById('pauseBtn');
+    if (pb) pb.onclick = () => {
+      session.pauseRemain = Math.max(0, session.deadline - Date.now());
+      session.paused = true;
+      saveSession(); stopTimer(); viewQuiz();
+    };
+    const rb2 = document.getElementById('resumeBtn');
+    if (rb2) rb2.onclick = () => {
+      session.paused = false;
+      session.deadline = Date.now() + session.pauseRemain;
+      saveSession(); viewQuiz();
+    };
     document.getElementById('reportBtn').onclick = () => {
       Store.addReport(it.qid);
       toast('已记录为“题目有问题”');
     };
     const sb = document.getElementById('submitBtn');
     if (sb) sb.onclick = () => {
-      const un = session.items.filter(x => session.answers[x.qid] == null || session.answers[x.qid] === '').length;
-      if (confirmBox(un ? `还有 ${un} 题未作答，确定交卷吗？` : '确定交卷吗？')) finishSession(false);
+      const un = session.items
+        .map((x, idx) => ({ x, idx }))
+        .filter(o => session.answers[o.x.qid] == null || session.answers[o.x.qid] === '');
+      const list = un.slice(0, 10).map(o => o.idx + 1).join('、') + (un.length > 10 ? ' …' : '');
+      if (confirmBox(un.length ? `还有 ${un.length} 题未作答（第 ${list} 题），确定交卷吗？` : '确定交卷吗？')) finishSession(false);
     };
     document.querySelectorAll('#navq button').forEach(b => b.onclick = () => {
       session.i = Number(b.dataset.i); saveSession(); viewQuiz();
@@ -596,6 +640,7 @@
 
     // 键盘
     document.onkeydown = e => {
+      if (session.paused) return;
       if (e.target && /INPUT|TEXTAREA/.test(e.target.tagName)) return;
       const k = e.key.toLowerCase();
       if (['1', '2', '3', '4'].includes(k) && q.type !== 'fill') {
@@ -611,7 +656,7 @@
         document.getElementById('flagBtn')?.click();
       }
     };
-    if (session.limitSec) startTimer();
+    if (session.limitSec && !session.paused) startTimer();
   }
 
   /* ---------- 视图：结果 ---------- */
@@ -621,7 +666,7 @@
       if (!q) return '';
       const chosenText = answerText(q, it.chosen);
       const rightText = q.type === 'fill' ? (q.answers || []).join(' / ') : q.options[q.answer];
-      return `<div class="review">
+      return `<div class="review ${it.correct ? 'ok' : 'bad'}">
         <div class="flex"><b>${idx + 1}.</b> <span class="chip">${typeName(q.type)}</span>
           <span class="muted tiny">${esc(lectureName(q.lecture))} · ${esc(q.ref || '')}</span>
           <span class="spacer"></span>
@@ -715,10 +760,19 @@
       </div>
 
       <div class="card">
-        <h2>逐题解析（${rec.count} 题）</h2>
-        ${renderReviewItems(rec)}
+        <div class="flex" style="margin-bottom:8px"><h2 style="margin:0">逐题解析（${rec.count} 题）</h2>
+          <span class="spacer"></span>
+          <button class="btn sm" id="onlyWrong">只看错题（${wrongItems.length}）</button></div>
+        <div id="reviewWrap">${renderReviewItems(rec)}</div>
       </div>`;
 
+    const ow = document.getElementById('onlyWrong');
+    if (ow) ow.onclick = () => {
+      const wrap = document.getElementById('reviewWrap');
+      wrap.classList.toggle('only-wrong');
+      const on = wrap.classList.contains('only-wrong');
+      ow.textContent = on ? '显示全部（' + rec.count + '）' : '只看错题（' + wrongItems.length + '）';
+    };
     const copyBtn = document.getElementById('copyReport');
     if (copyBtn) copyBtn.onclick = () => {
       const lines = [];
@@ -840,6 +894,14 @@
     const active = entries.filter(x => !x.w.mastered);
     const mastered = entries.filter(x => x.w.mastered);
 
+    const topicMap = {};
+    entriesAll.forEach(({ q, w }) => {
+      const k = (q.topic || '未分类').trim() || '未分类';
+      topicMap[k] = topicMap[k] || { n: 0, wrong: 0, qids: [] };
+      topicMap[k].n++; topicMap[k].wrong += w.n; topicMap[k].qids.push(q.id);
+    });
+    const topicGroups = Object.entries(topicMap).sort((a, b) => b[1].wrong - a[1].wrong);
+
     const renderRow = ({ q, w }) => `<div class="item">
         <div class="l" style="flex:1">
           <b style="font-weight:600">${esc(q.stem).slice(0, 90)}${q.stem.length > 90 ? '…' : ''}</b>
@@ -873,7 +935,19 @@
           <button class="btn primary sm" id="practiceWrong">重练这 ${active.length} 题</button></div>
           <div class="list">${active.map(renderRow).join('')}</div></div>`
         : `<div class="empty">没有待消灭的错题。${mastered.length ? '已掌握的题在下面。' : '继续加油！'}</div>`}
-      ${mastered.length ? `<div class="card"><b>已掌握（${mastered.length}）</b><div class="list">${mastered.map(renderRow).join('')}</div></div>` : ''}`;
+      ${mastered.length ? `<div class="card"><b>已掌握（${mastered.length}）</b><div class="list">${mastered.map(renderRow).join('')}</div></div>` : ''}
+      ${Store.stars.length ? `<div class="card"><h2>收藏的题（${Store.stars.length}）</h2>
+        <div class="list">${Store.stars.map(id => BY_ID.get(id)).filter(Boolean).map(q => `<div class="item">
+          <div class="l" style="flex:1"><b>${esc(q.stem).slice(0, 80)}${q.stem.length > 80 ? '…' : ''}</b>
+          <span>${esc(lectureName(q.lecture))} · ${esc(q.ref || '')}</span></div>
+          <div class="flex"><button class="btn sm" data-star-view="${q.id}">看解析</button>
+          <button class="btn sm ghost" data-star-del="${q.id}">取消收藏</button></div></div>`).join('')}</div>
+      </div>` : ''}
+      ${topicGroups.length ? `<div class="card"><h2>按知识点聚合</h2>
+        <div class="list">${topicGroups.slice(0, 12).map(([k, v], gi) => `<div class="item">
+          <div class="l" style="flex:1"><b>${esc(k)}</b><span>${v.n} 题 · 累计错 ${v.wrong} 次</span></div>
+          <button class="btn sm" data-tg="${gi}">练这一组</button></div>`).join('')}</div>
+      </div>` : ''}`;
 
     const wLec = document.getElementById('wLec');
     if (wLec) wLec.onchange = () => { wrongFilter.lec = wLec.value; viewWrong(); };
@@ -885,6 +959,20 @@
     };
     app.querySelectorAll('[data-master]').forEach(b => b.onclick = () => { Store.setMastered(b.dataset.master, true); viewWrong(); });
     app.querySelectorAll('[data-unmaster]').forEach(b => b.onclick = () => { Store.setMastered(b.dataset.unmaster, false); viewWrong(); });
+    app.querySelectorAll('[data-star-view]').forEach(b => b.onclick = () => {
+      const s = newSession({ lectures: [], types: [], difficulty: 'mixed', count: 1, mode: 'practice', minutes: 0, qids: [b.dataset.starView] });
+      session = s; saveSession(); location.hash = '#/quiz';
+    });
+    app.querySelectorAll('[data-star-del]').forEach(b => b.onclick = () => {
+      Store.toggleStar(b.dataset.starDel); viewWrong();
+    });
+    app.querySelectorAll('[data-tg]').forEach(b => b.onclick = () => {
+      const g = topicGroups[Number(b.dataset.tg)];
+      if (!g) return;
+      const s = newSession({ lectures: [], types: [], difficulty: 'mixed', count: 9999, mode: 'practice', minutes: 0, qids: g[1].qids });
+      if (!s.items.length) return;
+      session = s; saveSession(); location.hash = '#/quiz';
+    });
     app.querySelectorAll('[data-view]').forEach(b => b.onclick = () => {
       const q = BY_ID.get(b.dataset.view);
       const s = newSession({ lectures: [], types: [], difficulty: 'mixed', count: 9999, mode: 'practice', minutes: 0, qids: [q.id] });
@@ -926,6 +1014,18 @@
     const wrongTop = Object.entries(Store.wrong)
       .map(([qid, w]) => ({ q: BY_ID.get(qid), w })).filter(x => x.q)
       .sort((x, y) => y.w.n - x.w.n).slice(0, 5);
+    const byDiff = {};
+    a.forEach(r => r.items.forEach(it => {
+      const q = BY_ID.get(it.qid); if (!q) return;
+      const d = q.difficulty || 2;
+      byDiff[d] = byDiff[d] || { n: 0, ok: 0 };
+      byDiff[d].n++; if (it.correct) byDiff[d].ok++;
+    }));
+    const daySet = new Set(a.map(r => new Date(r.ts).toDateString()));
+    let streak = 0;
+    const cursor = new Date();
+    if (!daySet.has(cursor.toDateString())) cursor.setDate(cursor.getDate() - 1);
+    while (daySet.has(cursor.toDateString())) { streak++; cursor.setDate(cursor.getDate() - 1); }
     const issues = validateBank();
     const cnt = { mcq: 0, tf: 0, fill: 0 };
     BANK.forEach(q => { cnt[q.type] = (cnt[q.type] || 0) + 1; });
@@ -941,7 +1041,9 @@
       </div>
       <p class="muted small" style="margin:0 0 14px">累计答题 ${answered} 道 · 已覆盖 ${seenN}/${BANK.length} 题 · 总正确率 ${acc}% · 最低 ${worstPct}%</p>
 
-      <div class="card"><h2>最近 10 次得分走势</h2>${last.length ? spark : '<div class="empty">还没有数据</div>'}</div>
+      <div class="card"><div class="flex" style="margin-bottom:8px"><h2 style="margin:0">最近 10 次得分走势</h2>
+        <span class="spacer"></span><span class="chip">连续学习 ${streak} 天</span></div>
+        ${last.length ? spark : '<div class="empty">还没有数据</div>'}</div>
 
       <div class="card"><h2>讲次掌握度（弱项在前）</h2>
         <div class="list">${lecRows.map((r, idx) => {
@@ -951,6 +1053,15 @@
             <div class="bar" style="margin-top:6px"><i style="width:${p}%"></i></div></div>
             <span class="muted small">${r.n ? r.ok + '/' + r.n + '（' + p + '%）' : '未练'}</span>
             <button class="btn sm" data-prac="${r.l.id}">练</button></div>`;
+        }).join('')}</div></div>
+
+      <div class="card"><h2>难度正确率</h2>
+        <div class="list">${[1, 2, 3].map(d => {
+          const v = byDiff[d] || { n: 0, ok: 0 };
+          const p = v.n ? Math.round(v.ok / v.n * 100) : 0;
+          return `<div class="item"><div class="l" style="flex:1"><b>${DIFF_NAME[d]}</b>
+            <div class="bar" style="margin-top:6px"><i style="width:${p}%"></i></div></div>
+            <span class="muted small">${v.n ? v.ok + '/' + v.n + '（' + p + '%）' : '未练'}</span></div>`;
         }).join('')}</div></div>
 
       <div class="card"><h2>分题型正确率</h2>
@@ -975,6 +1086,22 @@
         ${issues.length
           ? `<p class="small">发现 ${issues.length} 处结构异常：${issues.slice(0, 6).map(esc).join('；')}</p>`
           : '<p class="small" style="color:var(--ok)">结构检查通过：id 唯一、选项齐全、答案下标合法、解析完整。</p>'}
+      </div>
+
+      <div class="card"><h2>考试倒计时</h2>
+        <p class="muted small">设置考试日期后，首页会显示剩余天数，并按天数给出每天建议题量。</p>
+        <div class="flex">
+          <input type="date" id="examDate" class="fill" style="max-width:220px" value="${Store.settings.examDate || ''}">
+          <button class="btn sm" id="saveExam">保存</button>
+          ${Store.settings.examDate ? `<button class="btn ghost sm" id="clearExam">清除</button>` : ''}
+          <span class="muted small">${Store.settings.examDate ? (() => { const d = Math.ceil((new Date(Store.settings.examDate + 'T00:00:00') - new Date()) / 86400000); return d >= 0 ? '还有 ' + d + ' 天' : '日期已过'; })() : '尚未设置'}</span>
+        </div>
+      </div>
+
+      <div class="card"><h2>术语卡</h2>
+        <p class="muted small">已掌握 ${Store.knownTerms.length} / ${TERMS.length} 个术语（${TERMS.length ? Math.round(Store.knownTerms.length / TERMS.length * 100) : 0}%）。</p>
+        <div class="bar" style="margin:8px 0 12px"><i style="width:${TERMS.length ? Math.round(Store.knownTerms.length / TERMS.length * 100) : 0}%"></i></div>
+        <a class="btn sm" href="#/cards">去背术语</a>
       </div>
 
       <div class="card"><h2>数据管理</h2>
@@ -1002,6 +1129,15 @@
       const s2 = newSession({ lectures: [], types: [], difficulty: 'mixed', count: 1, mode: 'practice', minutes: 0, qids: [b.dataset.look] });
       session = s2; saveSession(); location.hash = '#/quiz';
     });
+    const se = document.getElementById('saveExam');
+    if (se) se.onclick = () => {
+      const v = document.getElementById('examDate').value;
+      Store.setSetting('examDate', v);
+      toast(v ? '已保存考试日期' : '已清除考试日期');
+      viewStats();
+    };
+    const ce = document.getElementById('clearExam');
+    if (ce) ce.onclick = () => { Store.setSetting('examDate', ''); viewStats(); };
     const er = document.getElementById('exportReports');
     if (er) er.onclick = () => {
       const rows = Store.reports.map(r => {
@@ -1067,7 +1203,7 @@
     };
     const cb = document.getElementById('clearBank');
     if (cb) cb.onclick = () => {
-      if (confirmBox('清空全部自定义题？（内置 315 题不受影响）')) { Store.clearCustom(); location.reload(); }
+      if (confirmBox('清空全部自定义题？（内置题库不受影响）')) { Store.clearCustom(); location.reload(); }
     };
     document.getElementById('resetBtn').onclick = () => {
       if (confirmBox('确定清空全部历史、错题与统计吗？此操作不可恢复。')) { Store.resetAll(); toast('已清空'); viewHome(); }
@@ -1084,6 +1220,176 @@
     const grid = [0, 0.5, 1].map(v => `<line x1="${P}" x2="${W - P}" y1="${ys(v)}" y2="${ys(v)}" style="stroke:var(--line)"></line>`).join('');
     return `<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">
       ${grid}<polyline points="${pts}" fill="none" style="stroke:var(--accent)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"></polyline>${dots}</svg>`;
+  }
+
+  /* ---------- 视图：知识点 ---------- */
+  function topicRows() {
+    const meta = {};
+    BANK.forEach(q => {
+      const k = (q.topic || '未分类').trim() || '未分类';
+      const m = meta[k] || (meta[k] = { n: 0, lec: new Set(), qids: [] });
+      m.n++; m.lec.add(q.lecture); m.qids.push(q.id);
+    });
+    const acc = {};
+    Store.attempts.forEach(r => (r.items || []).forEach(it => {
+      const q = BY_ID.get(it.qid); if (!q) return;
+      const k = (q.topic || '未分类').trim() || '未分类';
+      const a = acc[k] || (acc[k] = { done: 0, ok: 0 });
+      a.done++; if (it.correct) a.ok++;
+    }));
+    const wrongs = {};
+    Object.entries(Store.wrong).forEach(([id, w]) => {
+      const q = BY_ID.get(id); if (!q) return;
+      const k = (q.topic || '未分类').trim() || '未分类';
+      wrongs[k] = (wrongs[k] || 0) + (w.n || 0);
+    });
+    return Object.keys(meta).map(k => ({
+      k, n: meta[k].n, lec: [...meta[k].lec].sort(), qids: meta[k].qids,
+      done: (acc[k] || {}).done || 0, ok: (acc[k] || {}).ok || 0,
+      wrong: wrongs[k] || 0,
+      p: acc[k] && acc[k].done ? Math.round(acc[k].ok / acc[k].done * 100) : null
+    }));
+  }
+
+  function viewTopics() {
+    let rows = topicRows();
+    if (topicFilter.lec) rows = rows.filter(r => r.lec.includes(topicFilter.lec));
+    if (topicFilter.q) {
+      const s = topicFilter.q.toLowerCase();
+      rows = rows.filter(r => r.k.toLowerCase().includes(s));
+    }
+    rows.sort((a, b) => (a.p == null ? 101 : a.p) - (b.p == null ? 101 : b.p) || b.n - a.n);
+
+    app.innerHTML = `
+      <div class="flex" style="margin-bottom:12px"><h1 style="margin:0">知识点</h1>
+        <span class="chip">${rows.length} 个</span><span class="spacer"></span>
+        <a class="btn ghost sm" href="#/">返回首页</a></div>
+      <div class="card"><div class="flex">
+        <input class="fill" id="tq" placeholder="搜索知识点…" style="max-width:260px" value="${esc(topicFilter.q)}">
+        <select id="tLec" class="fill" style="max-width:240px">
+          <option value="">全部讲次</option>
+          ${LECTURES.map(l => `<option value="${l.id}" ${topicFilter.lec === l.id ? 'selected' : ''}>${esc(l.name)}</option>`).join('')}
+        </select>
+        <span class="spacer"></span><span class="muted small">按正确率从低到高</span>
+      </div></div>
+      ${rows.length ? `<div class="card"><div class="list">${rows.map((r, i) => {
+        const p = r.p == null ? 0 : r.p;
+        return `<div class="item">
+          <div class="l" style="flex:1;min-width:0">
+            <b>${esc(r.k)} ${r.wrong ? `<span class="chip bad">错 ${r.wrong}</span>` : ''}</b>
+            <span>${r.lec.map(id => lectureName(id).split(' · ')[0]).join(' / ')} · 共 ${r.n} 题 · ${r.done ? '做过 ' + r.done + ' 题（' + p + '%）' : '未练'}</span>
+            <div class="bar" style="margin-top:6px"><i style="width:${p}%"></i></div>
+          </div>
+          <div class="flex">
+            <button class="btn sm" data-tp="${i}" data-n="10">练 10 题</button>
+            <button class="btn sm primary" data-tp="${i}" data-n="0">练全部</button>
+          </div></div>`;
+      }).join('')}</div></div>` : '<div class="empty">没有匹配的知识点。</div>'}`;
+
+    const tq = document.getElementById('tq');
+    if (tq) tq.oninput = () => {
+      topicFilter.q = tq.value;
+      const pos = tq.selectionStart;
+      viewTopics();
+      const el = document.getElementById('tq');
+      if (el) { el.focus(); el.setSelectionRange(pos, pos); }
+    };
+    const tl = document.getElementById('tLec');
+    if (tl) tl.onchange = () => { topicFilter.lec = tl.value; viewTopics(); };
+    app.querySelectorAll('[data-tp]').forEach(b => b.onclick = () => {
+      const r = rows[Number(b.dataset.tp)]; if (!r) return;
+      const n = Number(b.dataset.n) || r.qids.length;
+      const s2 = newSession({ lectures: [], types: [], difficulty: 'mixed', count: n, mode: 'practice', minutes: 0, qids: r.qids });
+      if (!s2.items.length) return;
+      session = s2; saveSession(); location.hash = '#/quiz';
+    });
+  }
+
+  /* ---------- 视图：术语卡 ---------- */
+  function buildCards() {
+    const known = new Set(Store.knownTerms);
+    const un = TERMS.filter(x => !known.has(x.t));
+    const kn = TERMS.filter(x => known.has(x.t));
+    shuffle(un); shuffle(kn);
+    cards.order = un.concat(kn).map(x => x.t);
+    cards.i = 0; cards.flip = false;
+  }
+
+  function viewCards() {
+    if (!TERMS.length) { app.innerHTML = '<div class="empty">术语表没有加载（data/terms.js）。</div>'; return; }
+    if (!cards.order.length) buildCards();
+    const known = new Set(Store.knownTerms);
+    const total = TERMS.length;
+    const cur = TERM_BY.get(cards.order[cards.i]) || TERMS[0];
+    const isZh = cards.mode === 'zh2en';
+    const front = isZh ? (cur.tz || cur.dz || cur.t) : cur.t;
+    const backTitle = isZh ? cur.t : (cur.tz || '');
+    const pct = total ? Math.round(known.size / total * 100) : 0;
+
+    app.innerHTML = `
+      <div class="flex" style="margin-bottom:12px"><h1 style="margin:0">术语卡</h1>
+        <span class="chip">已掌握 ${known.size}/${total}</span>
+        <span class="spacer"></span>
+        <div class="seg" id="cardMode">
+          <button data-m="en2zh" class="${isZh ? '' : 'on'}">英 → 中</button>
+          <button data-m="zh2en" class="${isZh ? 'on' : ''}">中 → 英</button>
+        </div>
+      </div>
+      <div class="progress" style="margin-bottom:16px"><i style="width:${pct}%"></i></div>
+
+      <div class="flashcard ${cards.flip ? 'flipped' : ''}" id="flashcard">
+        <div class="fc-inner">
+          <div class="fc-face fc-front">
+            <span class="fc-label">${isZh ? '中文' : 'TERM'}</span>
+            <div class="fc-term">${esc(front)}</div>
+            <div class="fc-hint">点击卡片 / 空格 翻面</div>
+          </div>
+          <div class="fc-face fc-back">
+            <span class="fc-label">${isZh ? 'ENGLISH' : '释义'}</span>
+            <div class="fc-title">${esc(backTitle)}</div>
+            ${cur.dz ? `<div class="fc-def">${esc(cur.dz)}</div>` : ''}
+            ${cur.d ? `<div class="fc-def en">${esc(cur.d)}</div>` : ''}
+          </div>
+        </div>
+      </div>
+
+      <div class="flex" style="margin-top:16px">
+        <button class="btn" id="prevCard" ${cards.i === 0 ? 'disabled' : ''}>← 上一个</button>
+        <button class="btn" id="flipCard">翻面</button>
+        <button class="btn danger" id="unknownCard">不认识</button>
+        <button class="btn primary" id="knownCard">认识</button>
+        <span class="spacer"></span>
+        <span class="muted small">${cards.i + 1} / ${total}</span>
+        <button class="btn ghost sm" id="resetCards">重置进度</button>
+      </div>
+      <p class="tiny muted" style="margin-top:10px">快捷键：<span class="kbd">空格</span> 翻面 · <span class="kbd">1</span> 认识 · <span class="kbd">2</span> 不认识 · <span class="kbd">←</span>/<span class="kbd">→</span> 切换</p>`;
+
+    const fc = document.getElementById('flashcard');
+    const flip = () => { cards.flip = !cards.flip; fc.classList.toggle('flipped'); };
+    fc.onclick = flip;
+    document.getElementById('flipCard').onclick = flip;
+    const go = (delta, mark) => {
+      if (mark === true) Store.addKnownTerm(cur.t);
+      else if (mark === false) Store.removeKnownTerm(cur.t);
+      if (delta > 0 && cards.i < cards.order.length - 1) { cards.i++; cards.flip = false; viewCards(); }
+      else if (delta > 0) { buildCards(); viewCards(); }
+      else if (delta < 0 && cards.i > 0) { cards.i--; cards.flip = false; viewCards(); }
+    };
+    document.getElementById('knownCard').onclick = () => go(1, true);
+    document.getElementById('unknownCard').onclick = () => go(1, false);
+    document.getElementById('prevCard').onclick = () => go(-1, null);
+    document.getElementById('resetCards').onclick = () => {
+      if (confirmBox('重置全部术语的掌握进度？')) { Store.clearKnownTerms(); buildCards(); viewCards(); }
+    };
+    app.querySelectorAll('#cardMode button').forEach(b => b.onclick = () => { cards.mode = b.dataset.m; viewCards(); });
+    document.onkeydown = e => {
+      if (e.target && /INPUT|TEXTAREA/.test(e.target.tagName)) return;
+      if (e.key === ' ') { e.preventDefault(); flip(); }
+      else if (e.key === '1') go(1, true);
+      else if (e.key === '2') go(1, false);
+      else if (e.key === 'ArrowRight') go(1, null);
+      else if (e.key === 'ArrowLeft') go(-1, null);
+    };
   }
 
   /* ---------- 路由 ---------- */
@@ -1104,6 +1410,8 @@
       case 'history': viewHistory(); break;
       case 'wrong': viewWrong(); break;
       case 'stats': viewStats(); break;
+      case 'cards': viewCards(); break;
+      case 'topics': viewTopics(); break;
       default: viewHome();
     }
   }
