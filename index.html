@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeepDive · 深度检索 — WIX1003 Computer Systems and Organization</title>
+<meta name="description" content="DeepDive（深度检索）：WIX1003 计算机系统与组织自测站，随机组卷、按讲练习、错题本、历史记录与统计。">
+<meta name="theme-color" content="#060a14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b1224'/%3E%3Cpath d='M32 12 48 32 32 52 16 32Z' fill='none' stroke='%234dd6ff' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%234dd6ff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="mark" aria-hidden="true">
+      <svg viewBox="0 0 64 64" width="30" height="30">
+        <path d="M32 6 54 32 32 58 10 32Z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/>
+        <path d="M32 18 44 32 32 46 20 32Z" fill="none" stroke="currentColor" stroke-width="2" opacity=".55"/>
+        <circle cx="32" cy="32" r="4.5" fill="currentColor"/>
+      </svg>
+    </span>
+    <span class="brand-text">
+      <b>深度检索</b>
+      <small>DeepDive · WIX1003</small>
+    </span>
+  </a>
+  <nav class="nav">
+    <a href="#/" data-nav="home">首页</a>
+    <a href="#/history" data-nav="history">历史</a>
+    <a href="#/wrong" data-nav="wrong">错题本</a>
+    <a href="#/stats" data-nav="stats">统计</a>
+  </nav>
+  <button class="theme-btn" id="themeBtn" title="切换明暗主题" aria-label="切换明暗主题">
+    <span class="th-icon"></span>
+  </button>
+</header>
+
+<main id="app" class="wrap"></main>
+
+<footer class="foot">
+  <span><b>DeepDive</b> · 深度检索</span>
+  <span>WIX1003 Computer Systems and Organization</span>
+  <span>数据只存本机浏览器</span>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="data/questions.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/app.js"></script>
+<script>
+(function () {
+  var KEY = 'deepdive_theme';
+  var root = document.documentElement;
+  try { var saved = localStorage.getItem(KEY); if (saved) root.setAttribute('data-theme', saved); } catch (e) {}
+  var btn = document.getElementById('themeBtn');
+  if (btn) btn.addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem(KEY, next); } catch (e) {}
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', next === 'dark' ? '#060a14' : '#f4f6fc');
+  });
+})();
+</script>
+</body>
+</html>
