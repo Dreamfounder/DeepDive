@@ -1,4 +1,4 @@
-/* 题库：由 368 页双语手册整理 + 真题/模拟卷，499 题（中英双语） */
+/* 题库：由 368 页双语手册 + 历年真题/模拟卷整理，651 题（中英双语） */
 window.QUESTION_BANK = [
  {
   "id": "L12-001",
@@ -4576,6 +4576,77 @@ window.QUESTION_BANK = [
   "paper": "mid2026"
  },
  {
+  "id": "Y17S1-001",
+  "paper": "final2017s1",
+  "lecture": "L4",
+  "topic": "二进制加法与十六进制",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "计算 11101₂ + 101011₂，结果用十六进制表示。",
+  "answers": [
+   "48",
+   "0x48",
+   "48H"
+  ],
+  "explain": "11101₂ = 29，101011₂ = 43，和 = 72。72 = 0100 1000₂ = 48₁₆（按 4 位一组：0100=4，1000=8）。",
+  "ref": "2017S1 Q1(a)",
+  "stem_en": "Compute 11101₂ + 101011₂ and give the result in hexadecimal.",
+  "answers_en": [
+   "48",
+   "0x48",
+   "48H"
+  ],
+  "explain_en": "11101₂ = 29 and 101011₂ = 43, so the sum is 72 = 0100 1000₂ = 48₁₆ (grouped in nibbles: 0100 = 4, 1000 = 8).",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S1-002",
+  "paper": "final2017s1",
+  "lecture": "L4",
+  "topic": "二进制乘法与十六进制",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "计算 1110₂ × 110₂，结果用十六进制表示。",
+  "answers": [
+   "54",
+   "0x54",
+   "54H"
+  ],
+  "explain": "1110₂ = 14，110₂ = 6，积 = 84。84 = 0101 0100₂ = 54₁₆（0101=5，0100=4）。",
+  "ref": "2017S1 Q1(b)",
+  "stem_en": "Compute 1110₂ × 110₂ and give the result in hexadecimal.",
+  "answers_en": [
+   "54",
+   "0x54",
+   "54H"
+  ],
+  "explain_en": "1110₂ = 14 and 110₂ = 6, so the product is 84 = 0101 0100₂ = 54₁₆ (0101 = 5, 0100 = 4).",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S1-003",
+  "paper": "final2017s1",
+  "lecture": "L4",
+  "topic": "带小数点的二进制减法",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "计算 110011.10₂ − 110.11₂，结果用十六进制表示。",
+  "answers": [
+   "2C.C",
+   "0x2C.C",
+   "2c.c"
+  ],
+  "explain": "110011.10₂ = 51.5，110.11₂ = 6.75，差 = 44.75。整数部分 44 = 0010 1100₂ = 2C₁₆；小数部分 0.75 = 0.11₂ = 0.C₁₆（12/16 = 0.75）。故结果为 2C.C₁₆。",
+  "ref": "2017S1 Q1(c)",
+  "stem_en": "Compute 110011.10₂ − 110.11₂ and give the result in hexadecimal.",
+  "answers_en": [
+   "2C.C",
+   "0x2C.C"
+  ],
+  "explain_en": "110011.10₂ = 51.5 and 110.11₂ = 6.75, so the difference is 44.75. The integer part 44 = 0010 1100₂ = 2C₁₆ and the fraction 0.75 = 0.11₂ = 0.C₁₆ (12/16 = 0.75), giving 2C.C₁₆.",
+  "examOnly": true
+ },
+ {
   "id": "L5-001",
   "lecture": "L5",
   "topic": "逻辑电路",
@@ -5712,6 +5783,416 @@ window.QUESTION_BANK = [
   "paper": "mid2026"
  },
  {
+  "id": "Y17S1-004",
+  "paper": "final2017s1",
+  "lecture": "L5",
+  "topic": "布尔代数化简",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "用布尔代数化简（′ 表示取反）：BCDE + BC(DE)′ + (BC)′DE。",
+  "answers": [
+   "BC + DE",
+   "BC+DE",
+   "DE + BC"
+  ],
+  "explain": "令 X = BC，Y = DE，则原式 = XY + XY′ + X′Y = X(Y+Y′) + X′Y = X + X′Y = X + Y = BC + DE。",
+  "ref": "2017S1 Q2",
+  "stem_en": "Simplify using Boolean algebra (′ means complement): BCDE + BC(DE)′ + (BC)′DE.",
+  "answers_en": [
+   "BC + DE",
+   "DE + BC"
+  ],
+  "explain_en": "Let X = BC and Y = DE; the expression becomes XY + XY′ + X′Y = X(Y+Y′) + X′Y = X + X′Y = X + Y = BC + DE.",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S1-005",
+  "paper": "final2017s1",
+  "lecture": "L5",
+  "topic": "布尔代数定律",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "把 XY + XY′ + X′Y 化成 X + Y 的最后一步（X + X′Y → X + Y）主要用到哪条定理？",
+  "options": [
+   "A + A′B = A + B（冗余/吸收律）",
+   "A + A′ = 1",
+   "A·A′ = 0",
+   "A + AB = A"
+  ],
+  "answer": 0,
+  "answers": [
+   "A + A′B = A + B（冗余/吸收律）"
+  ],
+  "explain": "XY + XY′ = X(Y+Y′) = X 用到 A + A′ = 1；随后 X + X′Y = X + Y 用的是冗余律 A + A′B = A + B。A + AB = A 只用来说明吸收，不能消去 Y。",
+  "ref": "2017S1 Q2",
+  "stem_en": "The last step of turning XY + XY′ + X′Y into X + Y (X + X′Y → X + Y) relies mainly on which theorem?",
+  "options_en": [
+   "A + A′B = A + B (redundancy / absorption)",
+   "A + A′ = 1",
+   "A·A′ = 0",
+   "A + AB = A"
+  ],
+  "answers_en": [
+   "A + A′B = A + B (redundancy / absorption)"
+  ],
+  "explain_en": "XY + XY′ = X(Y+Y′) = X uses A + A′ = 1 first; the final step X + X′Y = X + Y is the redundancy law A + A′B = A + B. A + AB = A only absorbs a common factor and cannot remove Y.",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S1-006",
+  "paper": "final2017s1",
+  "lecture": "L5",
+  "topic": "逻辑电路与真值表",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "某 3 输入电路的输出节点记为 Record̄，其逻辑为：VCR 与 CAMI 经反相后送入 2 输入 NOR 门，该 NOR 的输出再与经反相的 RDY 一起送入一个“输入、输出都取反”的 2 输入 AND 门，得到 Record̄，即 Record̄ = [(VCR + CAMI)·RDY]′。在 8 种输入组合中，使 Record̄ = 1 的组合有几个？",
+  "answers": [
+   "5",
+   "5 个",
+   "五"
+  ],
+  "explain": "Record̄ = [(VCR+CAMI)·RDY]′ 只有在 (VCR+CAMI)·RDY = 1 时为 0，即 RDY=1 且 VCR、CAMI 至少一个为 1：(0,0,1)、(0,1,1)、(1,0,1)、(1,1,1) 中有 3 种（(0,0,1) 时 VCR+CAMI=0，Record̄=1）；具体为 Record̄=0 的组合是 (1,0,1)、(0,1,1)、(1,1,1) 共 3 种，其余 8−3 = 5 种使 Record̄=1。",
+  "ref": "2017S1 Q3(a)",
+  "stem_en": "A 3-input circuit has an output node Record̄: VCR and CAMI are inverted and fed to a 2-input NOR gate, whose output together with the inverted RDY drives a 2-input AND gate with inverted inputs and inverted output, so Record̄ = [(VCR + CAMI)·RDY]′. Out of the 8 input combinations, how many make Record̄ = 1?",
+  "answers_en": [
+   "5",
+   "five"
+  ],
+  "explain_en": "Record̄ = [(VCR+CAMI)·RDY]′ is 0 only when (VCR+CAMI)·RDY = 1, i.e. RDY = 1 and at least one of VCR, CAMI is 1: that happens for (1,0,1), (0,1,1) and (1,1,1), three combinations. The remaining 8 − 3 = 5 combinations give Record̄ = 1.",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S1-007",
+  "paper": "final2017s1",
+  "lecture": "L5",
+  "topic": "布尔表达式化简",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "化简 x = A + B[C + D(B + C′)]。",
+  "answers": [
+   "A + B(C + D)",
+   "A + BC + BD",
+   "A+B(C+D)",
+   "A+BC+BD"
+  ],
+  "explain": "先分配外层：B[C + D(B + C′)] = BC + BD(B + C′) = BC + BD；所以 x = A + BC + BD = A + B(C + D)。",
+  "ref": "2017S1 Q3(b)",
+  "stem_en": "Simplify x = A + B[C + D(B + C′)].",
+  "answers_en": [
+   "A + B(C + D)",
+   "A + BC + BD"
+  ],
+  "explain_en": "Distribute the outer B: B[C + D(B + C′)] = BC + BD(B + C′) = BC + BD, so x = A + BC + BD = A + B(C + D).",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S2-005",
+  "paper": "final2017s2",
+  "lecture": "L5",
+  "topic": "NOR通用门",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "只用二输入 NOR 门表示 A·B（AND），写出其表达式（用 NOR 或 ↓ 运算符）。",
+  "answers": [
+   "(A NOR A) NOR (B NOR B)",
+   "(A↓A)↓(B↓B)",
+   "(A NOR A)↓(B NOR B)"
+  ],
+  "explain": "A NOR A = (A+A)' = A'，B NOR B = B'；再把两者 NOR：A' NOR B' = (A'+B')' = A·B。故 A·B = (A NOR A) NOR (B NOR B)，即 (A↓A)↓(B↓B)。",
+  "ref": "2017S2 Q2",
+  "stem_en": "Express A·B (AND) using only 2-input NOR gates (use NOR or ↓ notation).",
+  "answers_en": [
+   "(A NOR A) NOR (B NOR B)",
+   "(A↓A)↓(B↓B)"
+  ],
+  "explain_en": "A NOR A = (A+A)' = A' and B NOR B = B'; NORing these gives A' NOR B' = (A'+B')' = A·B. Hence A·B = (A NOR A) NOR (B NOR B) = (A↓A)↓(B↓B).",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S2-006",
+  "paper": "final2017s2",
+  "lecture": "L5",
+  "topic": "通用门证明",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "为什么 NOR 被称为通用门（universal gate）？",
+  "explain": "通用门指仅用该门即可实现 AND、OR、NOT 全部基本运算，从而可构造任意逻辑函数。NOT：A NOR A；OR：(A NOR B) NOR (A NOR B)；AND：(A NOR A) NOR (B NOR B)。",
+  "ref": "2017S2 Q2",
+  "stem_en": "Why is NOR called a universal gate?",
+  "explain_en": "A universal gate alone can implement AND, OR and NOT, hence any logic function. NOT: A NOR A; OR: (A NOR B) NOR (A NOR B); AND: (A NOR A) NOR (B NOR B).",
+  "options": [
+   "只用 NOR 就能实现 NOT、AND、OR 三种基本运算",
+   "NOR 是所有门中传输延迟最小的",
+   "NOR 的输出恒为 1",
+   "NOR 只能实现 NOT 运算，但速度最快"
+  ],
+  "options_en": [
+   "NOT, AND and OR can all be built using NOR gates only",
+   "NOR has the smallest propagation delay of all gates",
+   "NOR always outputs 1",
+   "NOR can only implement NOT, but it is the fastest"
+  ],
+  "answer": 0,
+  "examOnly": true
+ },
+ {
+  "id": "Y17S2-015",
+  "paper": "final2017s2",
+  "lecture": "L5",
+  "topic": "布尔代数性质",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "等式 A + AB = A 属于布尔代数的哪条性质？",
+  "explain": "A + AB = A(1 + B) = A·1 = A，因 1 + B = 1，故为吸收律（也称覆盖律）。",
+  "ref": "2017S2 Q6",
+  "stem_en": "The identity A + AB = A is an example of which Boolean property?",
+  "explain_en": "A + AB = A(1 + B) = A·1 = A because 1 + B = 1; this is the absorption (covering) law.",
+  "options": [
+   "吸收律（absorption）",
+   "交换律（commutative）",
+   "分配律（distributive）",
+   "德摩根定律（De Morgan）"
+  ],
+  "options_en": [
+   "Absorption",
+   "Commutative",
+   "Distributive",
+   "De Morgan"
+  ],
+  "answer": 0,
+  "examOnly": true
+ },
+ {
+  "id": "Y17S2-016",
+  "paper": "final2017s2",
+  "lecture": "L5",
+  "topic": "布尔代数化简",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "利用布尔代数性质化简 A + A̅B，写出最简结果。",
+  "answers": [
+   "A + B",
+   "A+B",
+   "B + A"
+  ],
+  "explain": "A + A̅B = (A + A̅)(A + B) = 1·(A + B) = A + B（分配律后再用 A + A̅ = 1）。也可理解为：A=1 时结果为 1 = A + B；A=0 时结果为 B = A + B。",
+  "ref": "2017S2 Q6",
+  "stem_en": "Simplify A + A̅B using the properties of Boolean algebra and give the minimal result.",
+  "answers_en": [
+   "A + B",
+   "A+B",
+   "B + A"
+  ],
+  "explain_en": "A + A̅B = (A + A̅)(A + B) = 1·(A + B) = A + B (distributive law, then A + A̅ = 1). Equivalently: if A=1 the result is 1 = A+B; if A=0 it is B = A+B.",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S1-001",
+  "paper": "final2018s1",
+  "lecture": "L5",
+  "topic": "二进制加法",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "把二进制表达式 11101 + 101011 的结果用十六进制写出。",
+  "answers": [
+   "48",
+   "48H",
+   "0x48",
+   "48(16)"
+  ],
+  "explain": "11101₂ = 29，101011₂ = 43，和为 72。72 = 1001000₂，从右向左每 4 位分组：0100 1000 → 4、8，故结果为 48₁₆。",
+  "ref": "2018S1 Q1(a)",
+  "stem_en": "Give the result of the binary expression 11101 + 101011 in hexadecimal.",
+  "answers_en": [
+   "48",
+   "48H",
+   "0x48"
+  ],
+  "explain_en": "11101₂ = 29 and 101011₂ = 43, so the sum is 72. 72 = 1001000₂; grouping four bits from the right gives 0100 1000 = 4 and 8, hence 48₁₆.",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S1-002",
+  "paper": "final2018s1",
+  "lecture": "L5",
+  "topic": "二进制减法",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "把二进制表达式 110011.10 − 110.11 的结果用十六进制写出。",
+  "answers": [
+   "2C.C",
+   "2C.CH",
+   "0x2C.C",
+   "2C.C(16)"
+  ],
+  "explain": "110011.10₂ = 51.5，110.11₂ = 6.75，差为 44.75。整数部分 44 = 101100₂ → 0010 1100 → 2C；小数部分 0.75 = 0.11₂ = 12/16 → C。故结果为 2C.C₁₆。",
+  "ref": "2018S1 Q1(c)",
+  "stem_en": "Give the result of the binary expression 110011.10 − 110.11 in hexadecimal.",
+  "answers_en": [
+   "2C.C",
+   "2C.CH",
+   "0x2C.C"
+  ],
+  "explain_en": "110011.10₂ = 51.5 and 110.11₂ = 6.75, so the difference is 44.75. The integer part 44 = 101100₂ → 0010 1100 → 2C; the fraction 0.75 = 0.11₂ = 12/16 → C. The result is 2C.C₁₆.",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S1-003",
+  "paper": "final2018s1",
+  "lecture": "L5",
+  "topic": "布尔代数化简",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "用布尔代数化简下式并写出最简与或式：BCDE + BC(DE)' + (BC)'DE。",
+  "answers": [
+   "BC + DE",
+   "BC+DE",
+   "B C + D E",
+   "BC + D E"
+  ],
+  "explain": "令 X = BC、Y = DE，则原式 = XY + XY' + X'Y = X(Y + Y') + X'Y = X + X'Y = X + Y = BC + DE。",
+  "ref": "2018S1 Q2",
+  "stem_en": "Simplify the following expression using Boolean algebra and give the minimal sum-of-products: BCDE + BC(DE)' + (BC)'DE.",
+  "answers_en": [
+   "BC + DE",
+   "BC+DE"
+  ],
+  "explain_en": "Let X = BC and Y = DE: XY + XY' + X'Y = X(Y + Y') + X'Y = X + X'Y = X + Y = BC + DE.",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S1-004",
+  "paper": "final2018s1",
+  "lecture": "L5",
+  "topic": "布尔定理",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "把 BC + C̅ 化成 B + C̅，主要依据哪条布尔定理？",
+  "explain": "BC + C̅ = C̅ + CB。令 X = C̅、Y = B，则 C̅ + CB = X + X̅Y = X + Y = C̅ + B，正是定理 A + A̅B = A + B。",
+  "ref": "2018S1 Q2",
+  "stem_en": "Rewriting BC + C̅ as B + C̅ relies mainly on which Boolean theorem?",
+  "explain_en": "BC + C̅ = C̅ + CB. Taking X = C̅ and Y = B gives X + X̅Y = X + Y = C̅ + B, which is exactly A + A̅B = A + B.",
+  "options": [
+   "A + A̅B = A + B",
+   "A + AB = A",
+   "A·A̅ = 0",
+   "A + A̅ = 1"
+  ],
+  "options_en": [
+   "A + A̅B = A + B",
+   "A + AB = A",
+   "A·A̅ = 0",
+   "A + A̅ = 1"
+  ],
+  "answer": 0,
+  "examOnly": true
+ },
+ {
+  "id": "Y18S2-001",
+  "paper": "final2018s2",
+  "lecture": "L5",
+  "topic": "二进制加法",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "把二进制数 11001 与 101111 相加，结果用十六进制表示：______。（两个数都按无符号数处理）",
+  "answers": [
+   "48",
+   "0x48",
+   "48H",
+   "(48)16"
+  ],
+  "explain": "11001₂ = 25，101111₂ = 47，25 + 47 = 72。72 = 1001000₂，按 4 位一组补成 0100 1000，即 4 和 8，所以结果是 48₁₆。也可直接按位加：低位 1+1=10 写 0 进 1，逐位进位后得到 1001000。",
+  "ref": "2018S2 Q1(a)",
+  "stem_en": "Add the binary numbers 11001 and 101111 and give the result in hexadecimal: ______. (Treat both as unsigned numbers.)",
+  "answers_en": [
+   "48",
+   "0x48",
+   "48H",
+   "(48)16"
+  ],
+  "explain_en": "11001₂ = 25 and 101111₂ = 47, so the sum is 72. 72 = 1001000₂, which padded to four-bit groups is 0100 1000, i.e. 4 and 8, so the answer is 48₁₆. Adding bit by bit with carries gives the same 1001000.",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S2-002",
+  "paper": "final2018s2",
+  "lecture": "L5",
+  "topic": "二进制减法",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "计算二进制减法 111011.10 − 100.11，结果用十六进制表示：______。",
+  "answers": [
+   "36.C",
+   "0x36.C",
+   "(36.C)16",
+   "36.CH"
+  ],
+  "explain": "111011.10₂ = 59.5，100.11₂ = 4.75，差为 54.75。整数部分 54 = 110110₂，小数部分 0.75 = 0.11₂，所以结果是 110110.11₂。按 4 位一组：0011 0110 . 1100，即 3、6、C，得到 36.C₁₆（小数位 0.75 × 16 = 12 = C）。",
+  "ref": "2018S2 Q1(c)",
+  "stem_en": "Compute the binary subtraction 111011.10 − 100.11 and give the result in hexadecimal: ______.",
+  "answers_en": [
+   "36.C",
+   "0x36.C",
+   "(36.C)16",
+   "36.CH"
+  ],
+  "explain_en": "111011.10₂ = 59.5 and 100.11₂ = 4.75, so the difference is 54.75. The integer part 54 = 110110₂ and 0.75 = 0.11₂, giving 110110.11₂. Grouped in fours: 0011 0110 . 1100, i.e. 3, 6 and C, so the result is 36.C₁₆ (0.75 × 16 = 12 = C).",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S2-003",
+  "paper": "final2018s2",
+  "lecture": "L5",
+  "topic": "布尔代数化简",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "用布尔代数化简 X = BCD[BC + D'(CD + BD)]，结果为 X = ______（写成最简与或式）。",
+  "answers": [
+   "BCD",
+   "B·C·D",
+   "B*C*D",
+   "B C D"
+  ],
+  "explain": "先化简方括号内：D'(CD + BD) = D'CD + D'BD = (D'D)C + (D'D)B = 0 + 0 = 0。于是 X = BCD·BC = B·C·D（B、C 自乘仍为本身，D 保留），即 X = BCD。",
+  "ref": "2018S2 Q2(a)",
+  "stem_en": "Simplify X = BCD[BC + D'(CD + BD)] using Boolean algebra. The result is X = ______ (give the minimum sum-of-products form).",
+  "answers_en": [
+   "BCD",
+   "B·C·D",
+   "B*C*D",
+   "B C D"
+  ],
+  "explain_en": "Simplify inside the brackets first: D'(CD + BD) = D'CD + D'BD = (D'D)C + (D'D)B = 0 + 0 = 0. Hence X = BCD·BC = B·C·D = BCD.",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S2-004",
+  "paper": "final2018s2",
+  "lecture": "L5",
+  "topic": "布尔代数化简",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "化简 X = BCD[BC + D'(CD + BD)] 时，方括号内的 D'(CD + BD) 可以先化简为：",
+  "options": [
+   "0",
+   "BD'",
+   "CD",
+   "CD + BD"
+  ],
+  "answer": 0,
+  "explain": "D'·CD = CDD' = 0（D·D'=0）；D'·BD = BDD' = 0。两项都为 0，所以 D'(CD + BD) = 0。",
+  "ref": "2018S2 Q2(a)",
+  "stem_en": "When simplifying X = BCD[BC + D'(CD + BD)], the term inside the brackets, D'(CD + BD), first reduces to:",
+  "options_en": [
+   "0",
+   "BD'",
+   "CD",
+   "CD + BD"
+  ],
+  "explain_en": "D'·CD = CDD' = 0 and D'·BD = BDD' = 0, so both terms vanish: D'(CD + BD) = 0.",
+  "examOnly": true
+ },
+ {
   "id": "L6-001",
   "lecture": "L6",
   "topic": "化简目标",
@@ -6658,6 +7139,772 @@ window.QUESTION_BANK = [
   "explain_en": "The listed maxterm numbers make F = 0, and all four satisfy C = 1, D = 1, so F' = CD. Complementing gives F = (CD)' = C' + D'.",
   "examOnly": true,
   "paper": "mk2"
+ },
+ {
+  "id": "MK3-001",
+  "paper": "mk3",
+  "lecture": "L6",
+  "topic": "最小项 Σm",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "已知四变量函数 F(A,B,C,D) = A'B' + AC'D + AB'C，A 为最高位，最小项编号 m = 8A + 4B + 2C + D。把它写成最小项之和 F = Σm(______)，最小项编号按升序排列。",
+  "answers": [
+   "Σm(0,1,2,3,9,10,11,13)",
+   "Σm(0, 1, 2, 3, 9, 10, 11, 13)",
+   "(0,1,2,3,9,10,11,13)",
+   "0,1,2,3,9,10,11,13",
+   "m(0,1,2,3,9,10,11,13)",
+   "∑m(0,1,2,3,9,10,11,13)"
+  ],
+  "explain": "A'B' = 1 要求 A = 0、B = 0，覆盖 m0–m3（C、D 任意）。AC'D = 1 要求 A = 1、C = 0、D = 1，覆盖 m9（B = 0）与 m13（B = 1）。AB'C = 1 要求 A = 1、B = 0、C = 1，覆盖 m10（D = 0）与 m11（D = 1）。三者没有重叠，并集为 {0,1,2,3,9,10,11,13}。",
+  "ref": "L6 p007",
+  "stem_en": "Given the four-variable function F(A,B,C,D) = A'B' + AC'D + AB'C, with A as the most significant bit and minterm index m = 8A + 4B + 2C + D, write it as a sum of minterms F = Σm(______). List the minterm indices in ascending order.",
+  "answers_en": [
+   "Σm(0,1,2,3,9,10,11,13)",
+   "Σm(0, 1, 2, 3, 9, 10, 11, 13)",
+   "(0,1,2,3,9,10,11,13)",
+   "0,1,2,3,9,10,11,13",
+   "m(0,1,2,3,9,10,11,13)"
+  ],
+  "explain_en": "A'B' = 1 requires A = 0 and B = 0, covering m0-m3 (C and D are free). AC'D = 1 requires A = 1, C = 0 and D = 1, covering m9 (B = 0) and m13 (B = 1). AB'C = 1 requires A = 1, B = 0 and C = 1, covering m10 (D = 0) and m11 (D = 1). The three sets do not overlap, so their union is {0,1,2,3,9,10,11,13}.",
+  "examOnly": true
+ },
+ {
+  "id": "MK3-002",
+  "paper": "mk3",
+  "lecture": "L6",
+  "topic": "最大项 ΠM",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "三变量函数 F(A,B,C) = ΠM(0,3,5,6)，A 为最高位。下列哪一项等于 F 的最简表达式？",
+  "options": [
+   "F = (A ⊕ B ⊕ C)'",
+   "F = A'B'C' + ABC",
+   "F = A ⊕ B ⊕ C",
+   "F = A + B + C"
+  ],
+  "answer": 2,
+  "explain": "ΠM 列出的编号是使 F = 0 的最大项：000、011、101、110，它们都含偶数个 1；其余最小项 001、010、100、111 含奇数个 1，使 F = 1，这正是三变量异或 A ⊕ B ⊕ C。它的反（同或）在偶数个 1 时为 1；A'B'C' + ABC 只在 000 与 111 为 1；A + B + C 只在 000 为 0。",
+  "ref": "L6 p008",
+  "stem_en": "For the three-variable function F(A,B,C) = ΠM(0,3,5,6) with A as the MSB, which of the following is the simplest expression equal to F?",
+  "options_en": [
+   "F = (A ⊕ B ⊕ C)'",
+   "F = A'B'C' + ABC",
+   "F = A ⊕ B ⊕ C",
+   "F = A + B + C"
+  ],
+  "explain_en": "The indices listed in ΠM are the maxterms that make F = 0: 000, 011, 101 and 110, all of which contain an even number of 1s. The remaining minterms 001, 010, 100 and 111 contain an odd number of 1s and make F = 1, which is exactly the three-variable XOR A ⊕ B ⊕ C. Its complement (XNOR) is 1 for even parity; A'B'C' + ABC is 1 only for 000 and 111; A + B + C is 0 only for 000.",
+  "examOnly": true
+ },
+ {
+  "id": "MK4-001",
+  "paper": "mk4",
+  "lecture": "L6",
+  "topic": "最小项 Σm",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "三变量函数 F(A,B,C) = AB' + BC' + A'C（A 为最高位，最小项编号 m = 4A + 2B + C）。把它写成最小项之和：F = Σm(______)，编号从小到大排列。",
+  "answers": [
+   "1,2,3,4,5,6",
+   "1, 2, 3, 4, 5, 6",
+   "Σm(1,2,3,4,5,6)",
+   "Σm(1, 2, 3, 4, 5, 6)",
+   "(1,2,3,4,5,6)",
+   "m1+m2+m3+m4+m5+m6",
+   "m1 + m2 + m3 + m4 + m5 + m6"
+  ],
+  "explain": "逐项展开最小项：AB' 要求 A=1、B=0，C 任意 → m4(100)、m5(101)；BC' 要求 B=1、C=0，A 任意 → m2(010)、m6(110)；A'C 要求 A=0、C=1，B 任意 → m1(001)、m3(011)。三组并起来去重即 1,2,3,4,5,6；只有 m0(000) 与 m7(111) 使 F=0。",
+  "ref": "L6 p007",
+  "stem_en": "For the three-variable function F(A,B,C) = AB' + BC' + A'C (A is the most significant variable and the minterms are numbered m = 4A + 2B + C), write it as a sum of minterms: F = Σm(______), with the indices in ascending order.",
+  "answers_en": [
+   "1,2,3,4,5,6",
+   "1, 2, 3, 4, 5, 6",
+   "Σm(1,2,3,4,5,6)",
+   "Σm(1, 2, 3, 4, 5, 6)",
+   "(1,2,3,4,5,6)",
+   "m1+m2+m3+m4+m5+m6",
+   "m1 + m2 + m3 + m4 + m5 + m6"
+  ],
+  "explain_en": "Expand each product term into minterms: AB' requires A=1 and B=0 with C free, giving m4 (100) and m5 (101); BC' requires B=1 and C=0 with A free, giving m2 (010) and m6 (110); A'C requires A=0 and C=1 with B free, giving m1 (001) and m3 (011). Merging the three sets and dropping the duplicate gives 1, 2, 3, 4, 5, 6; only m0 (000) and m7 (111) make F = 0.",
+  "examOnly": true
+ },
+ {
+  "id": "MK4-002",
+  "paper": "mk4",
+  "lecture": "L6",
+  "topic": "最大项 ΠM",
+  "type": "mcq",
+  "difficulty": 4,
+  "stem": "已知四变量函数 F(A,B,C,D) = ΠM(0,2,5,7,8,10,13,15)。它的最简与或式（SOP）是：",
+  "options": [
+   "F = B'C + BD'",
+   "F = BC' + B'D'",
+   "F = B'D + BD'",
+   "F = B'D' + BD"
+  ],
+  "answer": 2,
+  "explain": "ΠM 列出的是 F=0 的 8 个最小项，所以 F=1 于 m1、m3、m4、m6、m9、m11、m12、m14。这 8 个 1 恰好组成两个 4 格组：m1/m3/m9/m11 圈成 B'D（B=0、D=1，A 与 C 任意）；m4/m6/m12/m14 圈成 BD'（B=1、D=0，A 与 C 任意）。每个 4 格组消去 2 个变量，故最简式为 F = B'D + BD'，它其实就是 B ⊕ D。选项中的 B'D' + BD 是它的反函数（正好等于 ΠM 列出的那 8 个最小项）。",
+  "ref": "L6 p008",
+  "stem_en": "A four-variable function is given in maxterm form as F(A,B,C,D) = ΠM(0,2,5,7,8,10,13,15). Its simplest sum-of-products (SOP) form is:",
+  "options_en": [
+   "F = B'C + BD'",
+   "F = BC' + B'D'",
+   "F = B'D + BD'",
+   "F = B'D' + BD"
+  ],
+  "explain_en": "ΠM lists the eight minterms for which F = 0, so F = 1 at m1, m3, m4, m6, m9, m11, m12 and m14. These ones form two groups of four: m1/m3/m9/m11 give B'D (B = 0, D = 1, with A and C free) and m4/m6/m12/m14 give BD' (B = 1, D = 0, with A and C free). Each 4-cell group removes two variables, so the simplest form is F = B'D + BD', which is simply B ⊕ D. The option B'D' + BD is its complement — exactly the eight minterms listed in ΠM.",
+  "examOnly": true
+ },
+ {
+  "id": "MK5-001",
+  "paper": "mk5",
+  "lecture": "L6",
+  "topic": "最小项 Σm",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "三变量函数 F(A,B,C) = (AB + C)'，使 F = 1 的最小项编号集合是下列哪一个？（A 为最高位，最小项编号 m = 4A + 2B + C）",
+  "options": [
+   "F = Σm(0,1,2,4)",
+   "F = Σm(0,2,4)",
+   "F = Σm(2,4,6)",
+   "F = Σm(0,2,4,6)"
+  ],
+  "answer": 1,
+  "explain": "先求补函数：F' = AB + C。AB = 1 覆盖 m6、m7；C = 1 覆盖 m1、m3、m5、m7，所以 F' = Σm(1,3,5,6,7)，F 取其余编号，得 F = Σm(0,2,4)。验证：只有 000、010、100 使 AB = 0 且 C = 0，从而 F = 1。",
+  "ref": "L6 p007",
+  "stem_en": "For the three-variable function F(A,B,C) = (AB + C)', which set of minterm indices makes F = 1? (A is the most significant variable and m = 4A + 2B + C.)",
+  "options_en": [
+   "F = Σm(0,1,2,4)",
+   "F = Σm(0,2,4)",
+   "F = Σm(2,4,6)",
+   "F = Σm(0,2,4,6)"
+  ],
+  "explain_en": "Complement first: F' = AB + C. AB = 1 covers m6 and m7, while C = 1 covers m1, m3, m5 and m7, so F' = Σm(1,3,5,6,7). F therefore contains the remaining indices: F = Σm(0,2,4). Check: only 000, 010 and 100 make AB = 0 and C = 0, which gives F = 1.",
+  "examOnly": true
+ },
+ {
+  "id": "MK5-002",
+  "paper": "mk5",
+  "lecture": "L6",
+  "topic": "最大项 ΠM",
+  "type": "fill",
+  "difficulty": 4,
+  "stem": "四变量函数 F(A,B,C,D) = ΠM(0,1,8,9)，它的最简与或式是 F = ______。",
+  "answers": [
+   "B + C",
+   "B+C",
+   "C + B",
+   "C+B"
+  ],
+  "explain": "ΠM 列出的编号是使 F = 0 的输入组合：0000、0001、1000、1001。这四个组合都满足 B = 0、C = 0，所以 F' = B'C'，取反得 F = B + C。",
+  "ref": "L6 p008",
+  "stem_en": "A four-variable function is given by F(A,B,C,D) = ΠM(0,1,8,9). Its simplest sum-of-products (SOP) form is F = ______.",
+  "answers_en": [
+   "B + C",
+   "B+C",
+   "C + B",
+   "C+B"
+  ],
+  "explain_en": "The maxterm indices listed in ΠM correspond to the input combinations for which F = 0: 0000, 0001, 1000 and 1001. In all four, B = 0 and C = 0, so F' = B'C' and therefore F = B + C.",
+  "examOnly": true
+ },
+ {
+  "id": "MK6-001",
+  "paper": "mk6",
+  "lecture": "L6",
+  "topic": "最小项与最大项",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "三变量函数 F(A,B,C) = A'B + AB'C，其中 A 为最高位，最小项编号按 m = 4A + 2B + C。下列哪一对 (Σm, ΠM) 正确？",
+  "options": [
+   "Σm(2,3,5)，ΠM(0,1,4,6,7)",
+   "Σm(2,3,5)，ΠM(1,4,6,7)",
+   "Σm(2,3,5,7)，ΠM(0,1,4,6)",
+   "Σm(2,5)，ΠM(0,1,3,4,6,7)"
+  ],
+  "answer": 0,
+  "explain": "A'B 在 A = 0、B = 1 时为 1，覆盖 m2 (010) 与 m3 (011)；AB'C 在 A = 1、B = 0、C = 1 时为 1，只覆盖 m5 (101)。所以 F = Σm(2,3,5)，其余 m0、m1、m4、m6、m7 为 0，即 ΠM(0,1,4,6,7)。",
+  "ref": "L6 p009",
+  "stem_en": "For the three-variable function F(A,B,C) = A'B + AB'C, with A as the most significant variable and minterm index m = 4A + 2B + C, which pair (Σm, ΠM) is correct?",
+  "options_en": [
+   "Σm(2,3,5), ΠM(0,1,4,6,7)",
+   "Σm(2,3,5), ΠM(1,4,6,7)",
+   "Σm(2,3,5,7), ΠM(0,1,4,6)",
+   "Σm(2,5), ΠM(0,1,3,4,6,7)"
+  ],
+  "explain_en": "A'B is 1 when A = 0 and B = 1, covering m2 (010) and m3 (011); AB'C is 1 only at A = 1, B = 0, C = 1, covering m5 (101). Hence F = Σm(2,3,5), while m0, m1, m4, m6 and m7 are 0, i.e. ΠM(0,1,4,6,7).",
+  "examOnly": true
+ },
+ {
+  "id": "Y16S1-001",
+  "paper": "final2016s1",
+  "lecture": "L6",
+  "topic": "最小项",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "某 4 变量逻辑函数 Y(A,B,C,D) 的真值表按 ABCD=0000,0001,0010,0011,0100,0101,0110,0111,1000,1001,1010,1011,1100,1101,1110,1111 的顺序，Y 依次为 0,1,0,1,1,0,1,1,0,1,1,1,1,1,0,0。写出 Y=1 的最小项之和（标准 SOP 的 Σm 形式）。",
+  "answers": [
+   "Σm(1,3,4,6,7,9,10,11,12,13)",
+   "∑m(1,3,4,6,7,9,10,11,12,13)",
+   "1,3,4,6,7,9,10,11,12,13"
+  ],
+  "explain": "逐行读出 Y=1 的行：0001(m1)、0011(m3)、0100(m4)、0110(m6)、0111(m7)、1001(m9)、1010(m10)、1011(m11)、1100(m12)、1101(m13)，共 10 个最小项；其余 6 项（m0,m2,m5,m8,m14,m15）为 0，所以 Y = Σm(1,3,4,6,7,9,10,11,12,13)。",
+  "ref": "2016S1 Q1(a)",
+  "stem_en": "For a 4-variable function Y(A,B,C,D) the truth table gives, for ABCD = 0000,0001,0010,0011,0100,0101,0110,0111,1000,1001,1010,1011,1100,1101,1110,1111, the values Y = 0,1,0,1,1,0,1,1,0,1,1,1,1,1,0,0. Write the sum of minterms (standard SOP, Σm form) for Y.",
+  "answers_en": [
+   "Σm(1,3,4,6,7,9,10,11,12,13)",
+   "1,3,4,6,7,9,10,11,12,13"
+  ],
+  "explain_en": "Reading the rows where Y=1 gives m1, m3, m4, m6, m7, m9, m10, m11, m12 and m13, ten minterms in total; the other six (m0, m2, m5, m8, m14, m15) are 0, hence Y = Σm(1,3,4,6,7,9,10,11,12,13).",
+  "examOnly": true
+ },
+ {
+  "id": "Y16S1-002",
+  "paper": "final2016s1",
+  "lecture": "L6",
+  "topic": "卡诺图化简",
+  "type": "fill",
+  "difficulty": 4,
+  "stem": "对 001 题的函数 Y = Σm(1,3,4,6,7,9,10,11,12,13)（无关项不存在），用卡诺图求最简与或式（minimum SOP）。",
+  "answers": [
+   "B'D + A'BD' + A'BC + AB'C + ABC'",
+   "B′D + A′BD′ + A′BC + AB′C + ABC′",
+   "B'D + BC'D' + A'BC + AB'C + ABC'",
+   "B′D + BC′D′ + A′BC + AB′C + ABC′",
+   "B'D + A'CD + A'BD' + AB'C + ABC'",
+   "B'D + BC'D' + A'BC + AC'D + AB'C",
+   "B'D + A'BD' + A'BC + AB'C + ABC'"
+  ],
+  "explain": "m1,m3,m9,m11 构成唯一的 4 格圈 → B′D；其余 6 个 1 格两两配对，m4 与 m6（A′BD′）或 m4 与 m12（BC′D′）有两种选择，m6,m7 → A′BC、m10,m11 → AB′C、m12,m13 → ABC′。最小解共 4 组、每组 5 项 14 字面量，彼此等价。",
+  "ref": "2016S1 Q1(b)",
+  "stem_en": "For the function of Q1, Y = Σm(1,3,4,6,7,9,10,11,12,13) (no don't-cares), use a Karnaugh map to find the minimum SOP expression.",
+  "answers_en": [
+   "B'D + A'BD' + A'BC + AB'C + ABC'",
+   "B′D + A′BD′ + A′BC + AB′C + ABC′",
+   "B'D + BC'D' + A'BC + AB'C + ABC'",
+   "B′D + BC′D′ + A′BC + AB′C + ABC′",
+   "B'D + A'CD + A'BD' + AB'C + ABC'",
+   "B'D + BC'D' + A'BC + AC'D + AB'C",
+   "B'D + A'BD' + A'BC + AB'C + ABC'"
+  ],
+  "explain_en": "m1, m3, m9 and m11 form the only 4-cell group → B'D; the remaining six 1-cells pair up, and m4 can pair with m6 (A'BD') or with m12 (BC'D'). Together with A'BC, AB'C and ABC', this gives four equivalent 5-term, 14-literal minimal solutions.",
+  "examOnly": true
+ },
+ {
+  "id": "Y16S1-003",
+  "paper": "final2016s1",
+  "lecture": "L6",
+  "topic": "卡诺图分组",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "在该函数的卡诺图中，1 格 m1、m3、m9、m11 可以圈成一个四格组。这一组化简后对应哪个乘积项？",
+  "options": [
+   "B′D",
+   "B′C",
+   "A′D",
+   "BD′"
+  ],
+  "answer": 0,
+  "answers": [
+   "B′D"
+  ],
+  "explain": "m1=0001、m3=0011、m9=1001、m11=1011：A 与 C 都在变化，保持不变的是 B=0 与 D=1，因此该组对应 B′D。B′C 会在 C 变化处出错，A′D 会在 A 变化处出错，BD′ 与 D 的取值相反。",
+  "ref": "2016S1 Q1(b)",
+  "stem_en": "In the Karnaugh map of this function, the 1-cells m1, m3, m9 and m11 can be grouped into one four-cell group. Which product term does this group give?",
+  "options_en": [
+   "B′D",
+   "B′C",
+   "A′D",
+   "BD′"
+  ],
+  "answers_en": [
+   "B′D"
+  ],
+  "explain_en": "m1=0001, m3=0011, m9=1001 and m11=1011: A and C both vary while B=0 and D=1 stay fixed, so the group is B′D. B′C fails because C varies, A′D fails because A varies, and BD′ has D inverted.",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S1-008",
+  "paper": "final2017s1",
+  "lecture": "L6",
+  "topic": "最小项",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "某 4 变量函数 Y(A,B,C,D) 的真值表按 ABCD=0000,0001,0010,0011,0100,0101,0110,0111,1000,1001,1010,1011,1100,1101,1110,1111 的顺序，Y 依次为 0,1,1,0,0,0,1,1,1,0,1,0,1,1,0,1。写出 Y 的标准 SOP（Σm 形式）。",
+  "answers": [
+   "Σm(1,2,6,7,8,10,12,13,15)",
+   "∑m(1,2,6,7,8,10,12,13,15)",
+   "1,2,6,7,8,10,12,13,15"
+  ],
+  "explain": "Y=1 的行为 m1(0001)、m2(0010)、m6(0110)、m7(0111)、m8(1000)、m10(1010)、m12(1100)、m13(1101)、m15(1111)，共 9 项。",
+  "ref": "2017S1 Q4(a)",
+  "stem_en": "For a 4-variable function Y(A,B,C,D) the truth table gives, for ABCD = 0000,0001,0010,0011,0100,0101,0110,0111,1000,1001,1010,1011,1100,1101,1110,1111, the values Y = 0,1,1,0,0,0,1,1,1,0,1,0,1,1,0,1. Write the standard SOP (Σm form) of Y.",
+  "answers_en": [
+   "Σm(1,2,6,7,8,10,12,13,15)",
+   "1,2,6,7,8,10,12,13,15"
+  ],
+  "explain_en": "The rows with Y=1 are m1, m2, m6, m7, m8, m10, m12, m13 and m15, nine minterms in total.",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S2-001",
+  "paper": "final2017s2",
+  "lecture": "L6",
+  "topic": "规范与项DNF",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "给定逻辑函数的真值表（A B C D → Y）：0000→0，0001→1，0010→0，0011→1，0100→1，0101→0，0110→1，0111→1，1000→0，1001→1，1010→1，1011→1，1100→1，1101→1，1110→0，1111→0。写出对应 A=1, B=1, C=0, D=1 那一行的规范与项（product term）。",
+  "answers": [
+   "ABC'D",
+   "ABC̅D",
+   "A·B·C'·D",
+   "AB C'D"
+  ],
+  "explain": "该行 A=1、B=1、C=0、D=1 且 Y=1，规范与项为 ABC'D（即最小项 m13）。若变量为 0 则取反，所以 C 写成 C̅。",
+  "ref": "2017S2 Q1(a)",
+  "stem_en": "Given the truth table of a logic function (A B C D → Y): 0000→0, 0001→1, 0010→0, 0011→1, 0100→1, 0101→0, 0110→1, 0111→1, 1000→0, 1001→1, 1010→1, 1011→1, 1100→1, 1101→1, 1110→0, 1111→0. Write the canonical product term (minterm) for the row A=1, B=1, C=0, D=1.",
+  "answers_en": [
+   "ABC'D",
+   "ABC̅D",
+   "A·B·C'·D"
+  ],
+  "explain_en": "That row has A=1, B=1, C=0, D=1 with Y=1, so the canonical product term is ABC'D, i.e. minterm m13 (a variable at 0 is complemented, hence C̅).",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S2-002",
+  "paper": "final2017s2",
+  "lecture": "L6",
+  "topic": "最小项计数",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "同一直值表（0000→0，0001→1，0010→0，0011→1，0100→1，0101→0，0110→1，0111→1，1000→0，1001→1，1010→1，1011→1，1100→1，1101→1，1110→0，1111→0）。该函数的标准与或式（DNF/SOM）共含多少个最小项？",
+  "answers": [
+   "10",
+   "10个",
+   "十"
+  ],
+  "explain": "Y=1 的行是 0001、0011、0100、0110、0111、1001、1010、1011、1100、1101，即 m1, m3, m4, m6, m7, m9, m10, m11, m12, m13，共 10 个最小项。",
+  "ref": "2017S2 Q1(a)",
+  "stem_en": "For the same truth table (0000→0, 0001→1, 0010→0, 0011→1, 0100→1, 0101→0, 0110→1, 0111→1, 1000→0, 1001→1, 1010→1, 1011→1, 1100→1, 1101→1, 1110→0, 1111→0), how many minterms does the canonical sum-of-products (DNF) contain?",
+  "answers_en": [
+   "10",
+   "10 minterms"
+  ],
+  "explain_en": "The rows with Y=1 are 0001, 0011, 0100, 0110, 0111, 1001, 1010, 1011, 1100, 1101, i.e. m1, m3, m4, m6, m7, m9, m10, m11, m12, m13 — 10 minterms.",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S2-003",
+  "paper": "final2017s2",
+  "lecture": "L6",
+  "topic": "卡诺图化简",
+  "type": "mcq",
+  "difficulty": 4,
+  "stem": "同一直值表（0000→0，0001→1，0010→0，0011→1，0100→1，0101→0，0110→1，0111→1，1000→0，1001→1，1010→1，1011→1，1100→1，1101→1，1110→0，1111→0）。用卡诺图化简后，Y 的最简与或式是？",
+  "explain": "B'D 覆盖 m1, m3, m9, m11（四格）；AB'C 覆盖 m10, m11；A'BC 覆盖 m6, m7；A'BD' 覆盖 m4, m6；ABC' 覆盖 m12, m13。10 个最小项全部覆盖。选项 B 的 BD 会使 m5（Y=0）变 1；选项 C 的 ABD' 漏掉 m4；选项 D 的 ABC 会使 m15（Y=0）变 1 且漏掉 m10。",
+  "ref": "2017S2 Q1(b)",
+  "stem_en": "For the same truth table (0000→0, 0001→1, 0010→0, 0011→1, 0100→1, 0101→0, 0110→1, 0111→1, 1000→0, 1001→1, 1010→1, 1011→1, 1100→1, 1101→1, 1110→0, 1111→0), which is the minimal sum-of-products for Y after a Karnaugh-map simplification?",
+  "explain_en": "B'D covers m1, m3, m9, m11 (a group of four); AB'C covers m10, m11; A'BC covers m6, m7; A'BD' covers m4, m6; ABC' covers m12, m13 — all ten minterms are covered. Option B turns m5 (Y=0) into 1; option C misses m4; option D turns m15 (Y=0) into 1 and misses m10.",
+  "options": [
+   "B'D + AB'C + A'BC + A'BD' + ABC'",
+   "BD + AB'C + A'BC + A'BD' + ABC'",
+   "B'D + AB'C + A'BC + ABD' + ABC'",
+   "B'D + ABC + A'BC + A'BD' + ABC'"
+  ],
+  "options_en": [
+   "B'D + AB'C + A'BC + A'BD' + ABC'",
+   "BD + AB'C + A'BC + A'BD' + ABC'",
+   "B'D + AB'C + A'BC + ABD' + ABC'",
+   "B'D + ABC + A'BC + A'BD' + ABC'"
+  ],
+  "answer": 0,
+  "examOnly": true
+ },
+ {
+  "id": "Y17S2-004",
+  "paper": "final2017s2",
+  "lecture": "L6",
+  "topic": "卡诺图分组",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "同一直值表（0000→0，0001→1，0010→0，0011→1，0100→1，0101→0，0110→1，0111→1，1000→0，1001→1，1010→1，1011→1，1100→1，1101→1，1110→0，1111→0）。化简结果中，同时覆盖最小项 m1、m3、m9、m11 的那个乘积项是什么？",
+  "answers": [
+   "B'D",
+   "B̅D",
+   "B' D",
+   "B'·D"
+  ],
+  "explain": "m1=0001、m3=0011、m9=1001、m11=1011 中 B=0、D=1 恒定，A、C 可变，故构成四格组，乘积项为 B'D。",
+  "ref": "2017S2 Q1(b)",
+  "stem_en": "In the same truth table (0000→0, 0001→1, 0010→0, 0011→1, 0100→1, 0101→0, 0110→1, 0111→1, 1000→0, 1001→1, 1010→1, 1011→1, 1100→1, 1101→1, 1110→0, 1111→0), which product term of the simplified expression covers minterms m1, m3, m9 and m11 together?",
+  "answers_en": [
+   "B'D",
+   "B̅D",
+   "B'·D"
+  ],
+  "explain_en": "For m1=0001, m3=0011, m9=1001 and m11=1011 the literals B=0 and D=1 are constant while A and C vary, so they form a group of four with product term B'D.",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S1-005",
+  "paper": "final2018s1",
+  "lecture": "L6",
+  "topic": "最小项与SOM",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "设计一个五输入（A, B, C, D, E）、单输出 Y 的组合逻辑电路：当多数输入为 1 时输出 1，多数输入为 0 时输出 0。该函数的最小项之和（SOM）中共包含多少个最小项？",
+  "answers": [
+   "16",
+   "16个",
+   "十六"
+  ],
+  "explain": "Y=1 需要至少 3 个输入为 1：C(5,3)+C(5,4)+C(5,5) = 10+5+1 = 16。以 A 为最高位，最小项为 m7, m11, m13, m14, m15, m19, m21, m22, m23, m25, m26, m27, m28, m29, m30, m31（共 16 项）。",
+  "ref": "2018S1 Q3(b)",
+  "stem_en": "A five-input (A, B, C, D, E), one-output (Y) combinational circuit must output 1 when the majority of its inputs are 1 and 0 when the majority are 0. How many minterms does its sum-of-minterms (SOM) contain?",
+  "answers_en": [
+   "16",
+   "16 minterms"
+  ],
+  "explain_en": "Y = 1 requires at least three inputs at 1: C(5,3)+C(5,4)+C(5,5) = 10+5+1 = 16. With A as MSB the minterms are m7, m11, m13, m14, m15, m19, m21, m22, m23, m25, m26, m27, m28, m29, m30, m31 (16 terms).",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S1-006",
+  "paper": "final2018s1",
+  "lecture": "L6",
+  "topic": "多数表决真值表",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "同样的五输入多数表决函数 Y（当且仅当至少 3 个输入为 1 时 Y=1，A 为最高位）。下列哪个最小项使 Y=1？",
+  "explain": "m7 = 00111 含 3 个 1，Y=1；m5 = 00101、m9 = 01001、m12 = 01100 都只有 2 个 1，Y=0。",
+  "ref": "2018S1 Q3(a)",
+  "stem_en": "For the same five-input majority function Y (Y=1 iff at least three inputs are 1, A is the MSB), which minterm makes Y=1?",
+  "explain_en": "m7 = 00111 has three 1s, so Y=1; m5 = 00101, m9 = 01001 and m12 = 01100 each have only two 1s, so Y=0.",
+  "options": [
+   "m5",
+   "m7",
+   "m9",
+   "m12"
+  ],
+  "options_en": [
+   "m5",
+   "m7",
+   "m9",
+   "m12"
+  ],
+  "answer": 1,
+  "examOnly": true
+ },
+ {
+  "id": "Y18S1-009",
+  "paper": "final2018s1",
+  "lecture": "L6",
+  "topic": "卡诺图化简",
+  "type": "fill",
+  "difficulty": 4,
+  "stem": "对 BCD 七段译码器的 L1（顶段 a）用卡诺图化简，输入为 A, B, C, D（A 为最高位），非 BCD 输入（1010–1111）的输出可作无关项。写出 L1 的最简与或式。",
+  "answers": [
+   "A + C + BD + B'D'",
+   "A+C+BD+B'D'",
+   "A + C + BD + B̅D̅",
+   "A + C + BD + B' D'"
+  ],
+  "explain": "L1 在数字 0,2,3,5,6,7,8,9 时为 1。A=1 的 8 个格全为 1 或无关项 → 得项 A；C=1 覆盖 2,3,6,7（及无关项 10,11,14,15）→ 得项 C；BD 覆盖 5,7（及无关项 13,15）；B'D' 覆盖 0,2（及无关项 8,10）。故 L1 = A + C + BD + B'D'。",
+  "ref": "2018S1 Q4(b)",
+  "stem_en": "Using a Karnaugh map, simplify segment L1 (top segment a) of the BCD-to-7-segment decoder. Inputs are A, B, C, D (A is the MSB) and the non-BCD inputs 1010–1111 may be treated as don't cares. Give the minimal sum-of-products for L1.",
+  "answers_en": [
+   "A + C + BD + B'D'",
+   "A+C+BD+B'D'",
+   "A + C + BD + B̅D̅"
+  ],
+  "explain_en": "L1 is 1 for digits 0,2,3,5,6,7,8,9. The eight cells with A=1 are all 1 or don't care, giving A; C=1 covers 2,3,6,7 (plus don't cares 10,11,14,15), giving C; BD covers 5,7 (plus 13,15); B'D' covers 0,2 (plus 8,10). Hence L1 = A + C + BD + B'D'.",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S2-005",
+  "paper": "final2018s2",
+  "lecture": "L6",
+  "topic": "卡诺图化简",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "某三变量函数 X(A,B,C)（A 为最高位）的真值表为：000→1，001→1，010→0，011→1，100→1，101→1，110→0，111→1。用卡诺图求最简与或式（SOP）：X = ______。",
+  "answers": [
+   "B'+C",
+   "B' + C",
+   "C+B'",
+   "C + B'"
+  ],
+  "explain": "取值为 1 的最小项是 m0、m1、m3、m4、m5、m7。在卡诺图中：B = 0 的四格 m0、m1、m4、m5 全为 1，合并成四格组得 B'；C = 1 的四格 m1、m3、m5、m7 也全为 1，合并成四格组得 C。两组覆盖全部 1，且没有任何一组可再扩大，故 X = B' + C。可核验：ABC = 010 与 110 时 B' = 0、C = 0，X = 0，与真值表一致。",
+  "ref": "2018S2 Q2(b)",
+  "stem_en": "A three-variable function X(A,B,C) (A is the most significant bit) has the truth table: 000→1, 001→1, 010→0, 011→1, 100→1, 101→1, 110→0, 111→1. Use a Karnaugh map to obtain the minimum sum-of-products (SOP) expression: X = ______.",
+  "answers_en": [
+   "B'+C",
+   "B' + C",
+   "C+B'",
+   "C + B'"
+  ],
+  "explain_en": "The minterms with value 1 are m0, m1, m3, m4, m5 and m7. On the Karnaugh map the four cells m0, m1, m4, m5 (all with B = 0) form a group of four giving B', and the four cells m1, m3, m5, m7 (all with C = 1) form another group of four giving C. Together they cover every 1 and neither group can be enlarged, so X = B' + C. Check: for ABC = 010 and 110 both B' = 0 and C = 0, so X = 0, matching the truth table.",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S2-006",
+  "paper": "final2018s2",
+  "lecture": "L6",
+  "topic": "卡诺图化简（POS）",
+  "type": "fill",
+  "difficulty": 4,
+  "stem": "用卡诺图求下列函数的最简或与式（POS）：F = (A + B' + C' + D')(A' + B + C' + D')(A' + B' + C' + D')，A 为最高位。结果写成 POS 形式：F = ______。",
+  "answers": [
+   "(A'+C'+D')(B'+C'+D')",
+   "(A' + C' + D')(B' + C' + D')",
+   "(A'+C'+D')·(B'+C'+D')",
+   "(B'+C'+D')(A'+C'+D')"
+  ],
+  "explain": "每个最大项为 0 的条件：第一项要求 A=0、B=1、C=1、D=1（m7）；第二项要求 A=1、B=0、C=1、D=1（m11）；第三项要求 A=1、B=1、C=1、D=1（m15）。所以 F 只在 m7、m11、m15 为 0，其余 13 个最小项为 1。在卡诺图上合并这些 0：m7 与 m15 相邻（A 变化，B=C=D=1）得 (B'+C'+D')；m11 与 m15 相邻（B 变化，A=C=D=1）得 (A'+C'+D')。故最小 POS 为 F = (A'+C'+D')(B'+C'+D')。",
+  "ref": "2018S2 Q2(c)",
+  "stem_en": "Use a Karnaugh map to find the minimum product-of-sums (POS) for F = (A + B' + C' + D')(A' + B + C' + D')(A' + B' + C' + D'), with A the most significant bit. Give the POS result: F = ______.",
+  "answers_en": [
+   "(A'+C'+D')(B'+C'+D')",
+   "(A' + C' + D')(B' + C' + D')",
+   "(A'+C'+D')·(B'+C'+D')",
+   "(B'+C'+D')(A'+C'+D')"
+  ],
+  "explain_en": "Each maxterm is 0 under these conditions: the first needs A=0, B=1, C=1, D=1 (m7); the second needs A=1, B=0, C=1, D=1 (m11); the third needs A=1, B=1, C=1, D=1 (m15). So F is 0 only at m7, m11 and m15, and 1 for the other 13 minterms. On the Karnaugh map m7 and m15 are adjacent (A changes, B=C=D=1) giving (B'+C'+D'), and m11 and m15 are adjacent (B changes, A=C=D=1) giving (A'+C'+D'). Hence the minimum POS is F = (A'+C'+D')(B'+C'+D').",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S2-007",
+  "paper": "final2018s2",
+  "lecture": "L6",
+  "topic": "真值表转逻辑式",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "某三变量函数 X(A,B,C)（A 为最高位）的真值表为：000→1，001→0，010→1，011→0，100→1，101→0，110→1，111→1。要求只用与门和或门（输入可加反相器）实现它。先写出最简与或式：X = ______。",
+  "answers": [
+   "C'+AB",
+   "C' + AB",
+   "AB+C'",
+   "AB + C'"
+  ],
+  "explain": "取值为 1 的最小项是 m0、m2、m4、m6、m7。C = 0 的四格 m0、m2、m4、m6 全为 1，合并成四格组得 C'；m6、m7 相邻，合并成二格组得 AB。两组覆盖全部 1，故 X = C' + AB。实现时用反相器得到 C'，用与门产生 AB，再用或门把 C' 与 AB 相或。",
+  "ref": "2018S2 Q3(a)",
+  "stem_en": "A three-variable function X(A,B,C) (A the most significant bit) has the truth table: 000→1, 001→0, 010→1, 011→0, 100→1, 101→0, 110→1, 111→1. It must be built with AND and OR gates only (inverters on the inputs are allowed). First give the minimum sum-of-products expression: X = ______.",
+  "answers_en": [
+   "C'+AB",
+   "C' + AB",
+   "AB+C'",
+   "AB + C'"
+  ],
+  "explain_en": "The minterms equal to 1 are m0, m2, m4, m6 and m7. The four cells m0, m2, m4, m6 (all with C = 0) form a group of four giving C', and the adjacent cells m6 and m7 form a pair giving AB. These cover every 1, so X = C' + AB. The circuit uses an inverter for C', an AND gate for AB, and an OR gate combining C' with AB.",
+  "examOnly": true
+ },
+ {
+  "id": "Y19S2-001",
+  "paper": "final2019s2",
+  "lecture": "L6",
+  "topic": "真值表",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "一年的月份用 4 位编码 abcd 表示（a 为最高位）：1 月 = 0000，2 月 = 0001，…，12 月 = 1011，1011 之后的 4 个组合不使用。函数 g 在“该月有 31 天”时为 1，否则为 0。6 月（0101）与 7 月（0110）对应的 g 值依次是 ______（用逗号分隔）。",
+  "answers": [
+   "0,1",
+   "0, 1",
+   "0,1 (June 0, July 1)"
+  ],
+  "explain": "6 月只有 30 天，所以 g(0101) = 0；7 月有 31 天，所以 g(0110) = 1。一年中 31 天的月份是 1、3、5、7、8、10、12 月（共 7 个），30 天的是 4、6、9、11 月，2 月最少。",
+  "ref": "2019S2 Q1",
+  "stem_en": "The months of a year are coded with four bits abcd (a is the most significant): January = 0000, February = 0001, …, December = 1011, and the four combinations after 1011 are never used. The function g is 1 when the month has 31 days and 0 otherwise. The values of g for June (0101) and July (0110), in that order, are ______ (separated by a comma).",
+  "answers_en": [
+   "0,1",
+   "0, 1",
+   "0,1 (June 0, July 1)"
+  ],
+  "explain_en": "June has only 30 days, so g(0101) = 0; July has 31 days, so g(0110) = 1. The 31-day months are January, March, May, July, August, October and December (seven in total), while April, June, September and November have 30 days and February has the fewest.",
+  "examOnly": true
+ },
+ {
+  "id": "Y19S2-002",
+  "paper": "final2019s2",
+  "lecture": "L6",
+  "topic": "卡诺图（含无关项）",
+  "type": "fill",
+  "difficulty": 4,
+  "stem": "沿用上题：月份用 abcd 编码（1 月 = 0000 … 12 月 = 1011），g = 1 表示该月有 31 天，1100–1111 这 4 个组合不使用，可作无关项。用卡诺图求 g 的最简与或式：g = ______。",
+  "answers": [
+   "a'd'+bc+ad",
+   "a'd' + bc + ad",
+   "ad+bc+a'd'",
+   "a' d' + b c + a d"
+  ],
+  "explain": "1 的最小项是 m0(1 月)、m2(3 月)、m4(5 月)、m6(7 月)、m7(8 月)、m9(10 月)、m11(12 月)。m0、m2、m4、m6 组成四格组（a=0、d=0）得 a'd'；m6、m7 与无关项 m14、m15 组成四格组（b=1、c=1）得 bc；m9、m11 与无关项 m13、m15 组成四格组（a=1、d=1）得 ad。三组覆盖全部 1，故 g = a'd' + bc + ad。核验：2 月 0001 时三项均为 0；4 月 0011 时 a'd' = 0（d=1）、bc = 0（b=0）、ad = 0，g = 0，与 30 天的月份为 0 一致。",
+  "ref": "2019S2 Q1",
+  "stem_en": "Continuing the previous question: months are coded as abcd (January = 0000 … December = 1011), g = 1 when the month has 31 days, and the four combinations 1100-1111 are unused and may be treated as don't cares. Use a Karnaugh map to find the minimum SOP for g: g = ______.",
+  "answers_en": [
+   "a'd'+bc+ad",
+   "a'd' + bc + ad",
+   "ad+bc+a'd'",
+   "a' d' + b c + a d"
+  ],
+  "explain_en": "The minterms equal to 1 are m0 (Jan), m2 (Mar), m4 (May), m6 (Jul), m7 (Aug), m9 (Oct) and m11 (Dec). m0, m2, m4, m6 form a group of four (a=0, d=0) giving a'd'; m6, m7 together with the don't cares m14, m15 form a group of four (b=1, c=1) giving bc; m9, m11 with the don't cares m13, m15 form a group of four (a=1, d=1) giving ad. These cover every 1, so g = a'd' + bc + ad. Check: in February (0001) all three terms are 0, and in April (0011) a'd' = 0 because d=1, bc = 0 because b=0 and ad = 0, so g = 0 for these 30-day months as required.",
+  "examOnly": true
+ },
+ {
+  "id": "Y19S2-005",
+  "paper": "final2019s2",
+  "lecture": "L6",
+  "topic": "布尔代数化简（最小 SOP）",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "用代数法求 f = b'd' + b'cd + b'cd' + bcd + ab'd 的最简与或式：f = ______。",
+  "answers": [
+   "ab'+b'd'+cd",
+   "ab' + b'd' + cd",
+   "b'd'+ab'+cd",
+   "cd+ab'+b'd'"
+  ],
+  "explain": "第一步合并同类项：b'cd + b'cd' = b'c(d + d') = b'c；b'cd + bcd = cd(b' + b) = cd。此时 f = b'd' + b'c + cd + ab'd。第二步处理 b'd' + ab'd = b'(d' + ad) = b'(d' + a) = b'd' + ab'。第三步 b'c 是冗余项：它的 1 格（0010、1010 被 b'd' 覆盖，1011 被 ab' 覆盖，0011 被 cd 覆盖）都已被覆盖，删去后 f = ab' + b'd' + cd。用最小项集合 {0,2,3,7,8,9,10,11,15} 核验：ab' 覆盖 8、9、10、11，b'd' 覆盖 0、2、8、10，cd 覆盖 3、7、11、15，恰好覆盖全部 1 且没有多余的 1。",
+  "ref": "2019S2 Q3",
+  "stem_en": "Use Boolean algebra to find the minimum sum-of-products for f = b'd' + b'cd + b'cd' + bcd + ab'd: f = ______.",
+  "answers_en": [
+   "ab'+b'd'+cd",
+   "ab' + b'd' + cd",
+   "b'd'+ab'+cd",
+   "cd+ab'+b'd'"
+  ],
+  "explain_en": "First combine terms: b'cd + b'cd' = b'c(d + d') = b'c, and b'cd + bcd = cd(b' + b) = cd, so f = b'd' + b'c + cd + ab'd. Next, b'd' + ab'd = b'(d' + ad) = b'(d' + a) = b'd' + ab'. Finally b'c is redundant: its 1-cells (0010 and 1010 are covered by b'd', 1011 by ab', 0011 by cd) are all already covered, so f = ab' + b'd' + cd. Checking with the minterm set {0,2,3,7,8,9,10,11,15}: ab' covers 8, 9, 10, 11; b'd' covers 0, 2, 8, 10; cd covers 3, 7, 11, 15, exactly the required 1s with no extra ones.",
+  "examOnly": true
+ },
+ {
+  "id": "Y19S2-006",
+  "paper": "final2019s2",
+  "lecture": "L6",
+  "topic": "布尔代数化简（最小 SOP）",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "化简 f = b'd' + b'cd + b'cd' + bcd + ab'd 的第一步中，b'cd + b'cd' 可以合并为：",
+  "options": [
+   "b'd'",
+   "b'c",
+   "cd",
+   "b'd"
+  ],
+  "answer": 1,
+  "explain": "b'cd + b'cd' = b'c(d + d') = b'c·1 = b'c。同一步还可把 b'cd + bcd 合并为 cd(b' + b) = cd。合并后 f = b'd' + b'c + cd + ab'd，再消去冗余项 b'c 就得到最简式 ab' + b'd' + cd。",
+  "ref": "2019S2 Q3",
+  "stem_en": "In the first step of simplifying f = b'd' + b'cd + b'cd' + bcd + ab'd, the terms b'cd + b'cd' combine to:",
+  "options_en": [
+   "b'd'",
+   "b'c",
+   "cd",
+   "b'd"
+  ],
+  "explain_en": "b'cd + b'cd' = b'c(d + d') = b'c·1 = b'c. In the same step b'cd + bcd can be combined into cd(b' + b) = cd. After these merges f = b'd' + b'c + cd + ab'd, and removing the redundant term b'c gives the minimum form ab' + b'd' + cd.",
+  "examOnly": true
+ },
+ {
+  "id": "Y19S2-009",
+  "paper": "final2019s2",
+  "lecture": "L6",
+  "topic": "代码转换（2421→BCD）",
+  "type": "fill",
+  "difficulty": 4,
+  "stem": "设计 2421 码到 BCD 码的转换器：输入为 2421 码 abcd，输出为 BCD 码 wxyz（w 为最高位）。有效码为 0000–0100（数字 0–4）与 1011–1111（数字 5–9），0101、0110、0111、1000、1001、1010 不使用，作无关项。用卡诺图化简后，w = ______。",
+  "answers": [
+   "bc",
+   "b·c",
+   "b*c",
+   "b AND c"
+  ],
+  "explain": "w = 1 只出现在 1110（数字 8，BCD 1000）与 1111（数字 9，BCD 1001）两个输入上。把这两个格与无关项 0110、0111 合并成四格组（a 变化、b = 1、c = 1），得 w = bc。注意 1010 不能并入该组：一旦把 1010 并进来，四格组就会包含有效码 1011（数字 5，w = 0），组就不合法了。",
+  "ref": "2019S2 Q5(b)",
+  "stem_en": "Design a 2421-to-BCD converter: the input is the 2421 code abcd and the output is the BCD code wxyz (w the most significant). Valid codes are 0000-0100 (digits 0-4) and 1011-1111 (digits 5-9); 0101, 0110, 0111, 1000, 1001 and 1010 are unused and become don't cares. After Karnaugh-map simplification, w = ______.",
+  "answers_en": [
+   "bc",
+   "b·c",
+   "b*c",
+   "b AND c"
+  ],
+  "explain_en": "w is 1 only for the inputs 1110 (digit 8, BCD 1000) and 1111 (digit 9, BCD 1001). Grouping these two cells with the don't cares 0110 and 0111 gives a group of four (a varies, b = 1, c = 1), so w = bc. The don't care 1010 cannot be added to this group: doing so would force the group to include the valid code 1011 (digit 5, w = 0) and the group would no longer be legal.",
+  "examOnly": true
+ },
+ {
+  "id": "Y19S2-010",
+  "paper": "final2019s2",
+  "lecture": "L6",
+  "topic": "代码转换（2421→BCD）",
+  "type": "fill",
+  "difficulty": 4,
+  "stem": "同上 2421→BCD 转换器（有效码 0000–0100 与 1011–1111，其余为无关项）。用卡诺图化简后，x = ______。",
+  "answers": [
+   "ab'+bc'",
+   "ab' + bc'",
+   "bc'+ab'",
+   "bc' + ab'"
+  ],
+  "explain": "BCD 码 wxyz 中 x 的权值是 4，因此 x = 1 的数字是 4、5、6、7，对应输入 0100、1011、1100、1101。把 0100、1100、1101 与无关项 0101 合并成四格组（b = 1、c = 0）得 bc'；再把 1011 与无关项 1000、1001、1010 合并成四格组（a = 1、b = 0）得 ab'。故 x = ab' + bc'。核验：数字 0–3（0000–0011）时 a = b = 0，两项均为 0；数字 8、9（1110、1111）时 c = 1 使 bc' = 0、b = 1 使 ab' = 0，x = 0，均正确。",
+  "ref": "2019S2 Q5(b)",
+  "stem_en": "For the same 2421-to-BCD converter (valid codes 0000-0100 and 1011-1111, the rest are don't cares), the Karnaugh-map simplification gives x = ______.",
+  "answers_en": [
+   "ab'+bc'",
+   "ab' + bc'",
+   "bc'+ab'",
+   "bc' + ab'"
+  ],
+  "explain_en": "In the BCD code wxyz the bit x has weight 4, so x = 1 for digits 4, 5, 6 and 7, i.e. for the inputs 0100, 1011, 1100 and 1101. Grouping 0100, 1100 and 1101 with the don't care 0101 gives a group of four (b = 1, c = 0) and the term bc'; grouping 1011 with the don't cares 1000, 1001 and 1010 gives a group of four (a = 1, b = 0) and the term ab'. Hence x = ab' + bc'. Check: for digits 0-3 (0000-0011) a = b = 0 makes both terms 0, and for digits 8 and 9 (1110, 1111) c = 1 gives bc' = 0 and b = 1 gives ab' = 0, so x = 0 in both cases, as required.",
+  "examOnly": true
+ },
+ {
+  "id": "Y19S2-011",
+  "paper": "final2019s2",
+  "lecture": "L6",
+  "topic": "代码转换（2421→BCD）",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "同上 2421→BCD 转换器（有效码 0000–0100 与 1011–1111，其余为无关项）。用卡诺图化简后，y = ______。",
+  "answers": [
+   "a'c+ac'",
+   "a'c + ac'",
+   "a⊕c",
+   "ac'+a'c"
+  ],
+  "explain": "BCD 码 wxyz 中 y 的权值是 2，因此 y = 1 的数字是 2、3、6、7，对应输入 0010、0011、1100、1101。0010、0011 与无关项 0110、0111 合并成四格组（a = 0、c = 1）得 a'c；1100、1101 与无关项 1000、1001 合并成四格组（a = 1、c = 0）得 ac'。故 y = a'c + ac' = a ⊕ c（即 y 只由 a 与 c 决定，b、d 为无关变量）。核验：数字 5（1011）a = c = 1，两项都为 0；数字 4（0100）a = c = 0，两项也都为 0，与 y = 0 一致。",
+  "ref": "2019S2 Q5(b)",
+  "stem_en": "For the same 2421-to-BCD converter (valid codes 0000-0100 and 1011-1111, the rest are don't cares), the Karnaugh-map simplification gives y = ______.",
+  "answers_en": [
+   "a'c+ac'",
+   "a'c + ac'",
+   "a⊕c",
+   "ac'+a'c"
+  ],
+  "explain_en": "In the BCD code wxyz the bit y has weight 2, so y = 1 for digits 2, 3, 6 and 7, i.e. for the inputs 0010, 0011, 1100 and 1101. Grouping 0010 and 0011 with the don't cares 0110 and 0111 gives a group of four (a = 0, c = 1) and the term a'c; grouping 1100 and 1101 with the don't cares 1000 and 1001 gives a group of four (a = 1, c = 0) and the term ac'. Hence y = a'c + ac' = a ⊕ c: y depends only on a and c, while b and d are irrelevant. Check: for digit 5 (1011) a = c = 1 and for digit 4 (0100) a = c = 0; in both cases y = 0 as required.",
+  "examOnly": true
+ },
+ {
+  "id": "Y19S2-012",
+  "paper": "final2019s2",
+  "lecture": "L6",
+  "topic": "代码转换（2421→BCD）",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "同上 2421→BCD 转换器（有效码 0000–0100 与 1011–1111，其余为无关项）。用卡诺图化简后，z = ______。",
+  "answers": [
+   "d",
+   "z = d",
+   "1·d",
+   "d (the input LSB)"
+  ],
+  "explain": "在全部 10 个有效码上 z 都等于 d：0000→0、0001→1、0010→0、0011→1、0100→0、1011→1、1100→0、1101→1、1110→0、1111→1。2421 码的最低位与 BCD 码的最低位一致，所以 z = d；卡诺图上把 5 个 1 格与 3 个无关项（d=1 的格）合成 8 格大组，即得 d。",
+  "ref": "2019S2 Q5(b)",
+  "stem_en": "For the same 2421-to-BCD converter (valid codes 0000-0100 and 1011-1111, the rest are don't cares), the Karnaugh-map simplification gives z = ______.",
+  "answers_en": [
+   "d",
+   "z = d",
+   "1·d",
+   "d (the input LSB)"
+  ],
+  "explain_en": "Over the ten valid codes z always equals d: 0000→0, 0001→1, 0010→0, 0011→1, 0100→0, 1011→1, 1100→0, 1101→1, 1110→0, 1111→1. The LSB of the 2421 code matches the BCD LSB, so z = d; on the K-map the five 1-cells join three don't-care cells (where d=1) to form an 8-cell group.",
+  "examOnly": true
  },
  {
   "id": "F20-002",
@@ -7938,6 +9185,756 @@ window.QUESTION_BANK = [
   "explain_en": "NOR(A,B) = (A + B)', then NOR((A+B)', C) = ((A+B)' + C)' = (A + B)·C'. Option 2 gives (A+B)·C, option 3 gives (A+C)(B+C), and option 4 gives A'·(B+C).",
   "examOnly": true,
   "paper": "mk2"
+ },
+ {
+  "id": "MK3-003",
+  "paper": "mk3",
+  "lecture": "L7",
+  "topic": "NOR 实现",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "半减器求 X − Y 时，借位输出 B = X'Y。只用二输入 NOR 门（NOR(x,y) = (x + y)'）实现 B，下列接法正确的是：",
+  "options": [
+   "B = NOR(NOR(X,X), Y)",
+   "B = NOR(NOR(X,Y), NOR(X,Y))",
+   "B = NOR(X, Y)",
+   "B = NOR(X, NOR(Y,Y))"
+  ],
+  "answer": 3,
+  "explain": "先用 NOR(Y,Y) = Y'，再算 NOR(X, Y') = (X + Y')' = X'Y。若先把 X 反相再与 Y 做 NOR，得到 X·Y'；把 NOR(X,Y) 的输出再接一个 NOR 作反相，得到 X + Y；直接 NOR(X,Y) 则得到 X'Y'。",
+  "ref": "L7 p034",
+  "stem_en": "In a half subtractor computing X - Y, the borrow output is B = X'Y. Using only 2-input NOR gates (NOR(x,y) = (x + y)'), which realisation of B is correct?",
+  "options_en": [
+   "B = NOR(NOR(X,X), Y)",
+   "B = NOR(NOR(X,Y), NOR(X,Y))",
+   "B = NOR(X, Y)",
+   "B = NOR(X, NOR(Y,Y))"
+  ],
+  "explain_en": "First use NOR(Y,Y) = Y', then NOR(X, Y') = (X + Y')' = X'Y. Inverting X first and NORing it with Y gives X·Y'; double-NORing NOR(X,Y) gives X + Y; and NOR(X,Y) alone gives X'Y'.",
+  "examOnly": true
+ },
+ {
+  "id": "MK3-004",
+  "paper": "mk3",
+  "lecture": "L7",
+  "topic": "NAND 实现",
+  "type": "fill",
+  "difficulty": 4,
+  "stem": "只用二输入 NAND 门实现二选一多路复用器 F = S'A + SB。输入只提供原变量 S、A、B，反变量必须用 NAND 门产生。最少需要 ______ 个二输入 NAND 门（只填数字）。",
+  "answers": [
+   "4",
+   "4 个",
+   "4个",
+   "four"
+  ],
+  "explain": "先用 NAND(S,S) = S'；再用 NAND(S',A) = (S'A)' 和 NAND(S,B) = (SB)' 分别得到两个与项的反；最后 NAND((S'A)', (SB)') = S'A + SB，共 4 个门。只有 3 个门时，产生 S' 后已没有足够的门同时形成两个与项并完成最后的合成，因此 4 是最小值。",
+  "ref": "L7 p032",
+  "stem_en": "A 2-to-1 multiplexer F = S'A + SB is to be built using only 2-input NAND gates. Only the uncomplemented inputs S, A and B are available, so any complement must be generated with NAND gates. What is the minimum number of 2-input NAND gates required? (Give a number.)",
+  "answers_en": [
+   "4",
+   "four",
+   "4 gates"
+  ],
+  "explain_en": "First generate S' with NAND(S,S); then form (S'A)' with NAND(S',A) and (SB)' with NAND(S,B); finally NAND((S'A)', (SB)') = S'A + SB. That is four gates. With only three gates, after producing S' there are not enough gates left to form both product terms and combine them, so four is the minimum.",
+  "examOnly": true
+ },
+ {
+  "id": "MK4-003",
+  "paper": "mk4",
+  "lecture": "L7",
+  "topic": "NAND 实现",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "要求只用二输入 NAND 门实现 F = A' + BC，且输入端不提供反变量。下列哪一项正确？",
+  "options": [
+   "F = ((A · B) · C)'",
+   "F = (A · (B·C)')'",
+   "F = (A' · (B·C)')'",
+   "F = (A' · (B + C)')'"
+  ],
+  "answer": 1,
+  "explain": "先把 B、C 送入一个 NAND 得 (BC)'，再把 A 与该结果送入第二个 NAND：(A·(BC)')' = A' + (BC)'' = A' + BC。全程只用 2 个 NAND 门，连反相器都不需要。其余三个式子：(AB·C)' = A' + B' + C'；先取 A' 的 (A'·(BC)')' = A + BC；以及 (A'·(B+C)')' = A + B + C，都不等于 A' + BC。",
+  "ref": "L7 p032",
+  "stem_en": "F = A' + BC is to be implemented with 2-input NAND gates only, and no complemented inputs are available. Which expression is correct?",
+  "options_en": [
+   "F = ((A · B) · C)'",
+   "F = (A · (B·C)')'",
+   "F = (A' · (B·C)')'",
+   "F = (A' · (B + C)')'"
+  ],
+  "explain_en": "Feed B and C into one NAND to obtain (BC)', then feed A and that result into a second NAND: (A·(BC)')' = A' + (BC)'' = A' + BC. Only two NAND gates are needed, not even an inverter. The other expressions fail: (AB·C)' = A' + B' + C'; inverting A first gives (A'·(BC)')' = A + BC; and (A'·(B+C)')' = A + B + C, none of which equals A' + BC.",
+  "examOnly": true
+ },
+ {
+  "id": "MK4-004",
+  "paper": "mk4",
+  "lecture": "L7",
+  "topic": "NOR 实现",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "只用二输入 NOR 门（NOR(x,y) = (x + y)'）实现 F = (A + B')·(C + D)，反变量由输入端提供。下列哪一项正确？",
+  "options": [
+   "F = ((A + B')' · (C + D)')'",
+   "F = ((A + B')' + (C + D))'",
+   "F = (A + B' + C + D)'",
+   "F = ((A + B')' + (C + D)')'"
+  ],
+  "answer": 3,
+  "explain": "POS 形式对应 NOR-NOR 两级结构：两个或项各用一个 NOR 取反，得到 (A+B')' 与 (C+D)'，再用第二级 NOR 合并：((A+B')' + (C+D)')' = (A+B')(C+D)。共需 3 个二输入 NOR 门（第一级 2 个、第二级 1 个）。其余三个式子分别在中层用了与门、只取反了一个或项、以及把四个变量一次相或再取反，都不等价。",
+  "ref": "L7 p034",
+  "stem_en": "Using only 2-input NOR gates (NOR(x,y) = (x + y)'), implement F = (A + B')·(C + D); complemented inputs are available. Which expression is correct?",
+  "options_en": [
+   "F = ((A + B')' · (C + D)')'",
+   "F = ((A + B')' + (C + D))'",
+   "F = (A + B' + C + D)'",
+   "F = ((A + B')' + (C + D)')'"
+  ],
+  "explain_en": "A POS expression maps onto a two-level NOR-NOR structure: each sum term is inverted by a first-level NOR, giving (A+B')' and (C+D)', and a second-level NOR combines them: ((A+B')' + (C+D)')' = (A+B')(C+D). Three 2-input NOR gates are needed (two in the first level, one in the second). The other options either use an AND gate in the middle, invert only one sum term, or OR all four literals and invert once.",
+  "examOnly": true
+ },
+ {
+  "id": "MK5-003",
+  "paper": "mk5",
+  "lecture": "L7",
+  "topic": "NAND 实现",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "只用二输入 NAND 门实现 F = AB + CD，下列哪一项是正确的接法？",
+  "options": [
+   "F = (A·B)' · (C·D)'",
+   "F = [(A·B)' + (C·D)']'",
+   "F = (A·B)' + (C·D)'",
+   "F = [(A·B)' · (C·D)']'"
+  ],
+  "answer": 3,
+  "explain": "两个一级 NAND 门分别产生 (AB)' 与 (CD)'；二级 NAND 再把两者取反：F = [(AB)'·(CD)']' = AB + CD（DeMorgan）。只把两个 NAND 输出相乘得到的是 F'；(AB)' + (CD)' 等于 A' + B' + C' + D'；再对这个和取反则得到 ABCD。",
+  "ref": "L7 p032",
+  "stem_en": "Which of the following is a correct realisation of F = AB + CD using only 2-input NAND gates?",
+  "options_en": [
+   "F = (A·B)' · (C·D)'",
+   "F = [(A·B)' + (C·D)']'",
+   "F = (A·B)' + (C·D)'",
+   "F = [(A·B)' · (C·D)']'"
+  ],
+  "explain_en": "The two first-level NAND gates produce (AB)' and (CD)', and the second-level NAND inverts their product: F = [(AB)'·(CD)']' = AB + CD by DeMorgan. Multiplying the two NAND outputs without the final inversion gives F'; (AB)' + (CD)' equals A' + B' + C' + D'; inverting that sum instead gives ABCD.",
+  "examOnly": true
+ },
+ {
+  "id": "MK5-004",
+  "paper": "mk5",
+  "lecture": "L7",
+  "topic": "NOR 实现",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "只用二输入 NOR 门实现 F = A(B + C)，且输入只提供原变量 A、B、C。最少需要 ______ 个 NOR 门（填数字）。",
+  "answers": [
+   "3",
+   "3 个",
+   "三个",
+   "3个"
+  ],
+  "explain": "先用两个 NOR 门产生需要的反变量：NOR(A,A) = A'，NOR(B,C) = (B+C)'；再把两者送入第三个 NOR 门：NOR(A', (B+C)') = (A' + (B+C)')' = A(B+C)，共 3 个。少于 3 个 NOR 门无法同时得到 A' 与 (B+C)' 再相乘。",
+  "ref": "L7 p034",
+  "stem_en": "F = A(B + C) is to be built using only 2-input NOR gates, with only the uncomplemented inputs A, B and C available. What is the minimum number of NOR gates needed? (Give a number.)",
+  "answers_en": [
+   "3",
+   "three",
+   "3 gates"
+  ],
+  "explain_en": "Two NOR gates first produce the required complements: NOR(A,A) = A' and NOR(B,C) = (B+C)'. A third NOR then combines them: NOR(A', (B+C)') = (A' + (B+C)')' = A(B+C). Fewer than three NOR gates cannot form both A' and (B+C)' and then their product.",
+  "examOnly": true
+ },
+ {
+  "id": "MK6-002",
+  "paper": "mk6",
+  "lecture": "L7",
+  "topic": "Σm 与卡诺图化简",
+  "type": "fill",
+  "difficulty": 4,
+  "stem": "四变量函数 F(A,B,C,D) = Σm(0,2,8,10,13,15)，其中 A 为最高位，编号按 m = 8A + 4B + 2C + D。其最简与或式（SOP）是 F = ______。（允许使用 A'、B' 等反变量）",
+  "answers": [
+   "B'D' + ABD",
+   "B'D'+ABD",
+   "B'D' + A B D",
+   "ABD + B'D'",
+   "B′D′ + ABD"
+  ],
+  "explain": "m0、m2、m8、m10 都满足 B = 0、D = 0，四个最小项组成一组，得 B'D'；m13、m15 都满足 A = B = D = 1，组成一对，得 ABD。两组覆盖全部 6 个最小项；m13/m15 这一对无法再扩大，因为 m5、m7 不在函数中，所以最简式为 B'D' + ABD。",
+  "ref": "L7 p003",
+  "stem_en": "The four-variable function F(A,B,C,D) = Σm(0,2,8,10,13,15) has A as the most significant variable and minterm index m = 8A + 4B + 2C + D. Its simplest sum-of-products (SOP) form is F = ______. (Complemented variables such as A' and B' may be used.)",
+  "answers_en": [
+   "B'D' + ABD",
+   "B'D'+ABD",
+   "B'D' + A B D",
+   "ABD + B'D'",
+   "B′D′ + ABD"
+  ],
+  "explain_en": "The minterms m0, m2, m8 and m10 all have B = 0 and D = 0, so they form a group of four giving B'D'; m13 and m15 have A = B = D = 1, forming a pair that gives ABD. These two groups cover all six minterms; the pair cannot be enlarged because m5 and m7 are not in the function, so the simplest SOP is B'D' + ABD.",
+  "examOnly": true
+ },
+ {
+  "id": "MK6-003",
+  "paper": "mk6",
+  "lecture": "L7",
+  "topic": "NAND 实现",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "只使用二输入 NAND 门（NAND(x,y) = (xy)'），且只提供原变量 A、B、C，反变量必须由 NAND 门产生。实现 F = (A + B')C 的正确表达式是：",
+  "options": [
+   "F = NAND( NAND(A,C), NAND( NAND(B,B), C ) )",
+   "F = NAND( NAND(A,C), NAND(B,C) )",
+   "F = NAND( NAND(A,B), NAND( NAND(C,C), B ) )",
+   "F = NAND( NAND(A,C), NAND(B,B) )"
+  ],
+  "answer": 0,
+  "explain": "先展开：F = AC + B'C。B' 由 NAND(B,B) 得到；AC = (NAND(A,C))'，B'C = (NAND(B',C))'；两个反相项再送入一个 NAND，利用 NAND(x',y') = x + y，得到 F = NAND( NAND(A,C), NAND(NAND(B,B), C) )，共 4 个 NAND 门。选项 2 化为 C(A+B)，选项 3 化为 AB + BC'，选项 4 化为 AC + B。",
+  "ref": "L7 p032",
+  "stem_en": "Using only 2-input NAND gates (NAND(x,y) = (xy)') and with only the uncomplemented variables A, B and C available (any complement must be produced by NAND gates), which expression correctly implements F = (A + B')C?",
+  "options_en": [
+   "F = NAND( NAND(A,C), NAND( NAND(B,B), C ) )",
+   "F = NAND( NAND(A,C), NAND(B,C) )",
+   "F = NAND( NAND(A,B), NAND( NAND(C,C), B ) )",
+   "F = NAND( NAND(A,C), NAND(B,B) )"
+  ],
+  "explain_en": "Expand first: F = AC + B'C. B' comes from NAND(B,B); AC = (NAND(A,C))' and B'C = (NAND(B',C))'. Feeding the two complemented terms into one more NAND and using NAND(x',y') = x + y gives F = NAND( NAND(A,C), NAND(NAND(B,B), C) ), four NAND gates in total. Option 2 reduces to C(A+B), option 3 to AB + BC', and option 4 to AC + B.",
+  "examOnly": true
+ },
+ {
+  "id": "MK6-004",
+  "paper": "mk6",
+  "lecture": "L7",
+  "topic": "NOR 实现",
+  "type": "mcq",
+  "difficulty": 4,
+  "stem": "只使用二输入 NOR 门（NOR(x,y) = (x + y)'）实现 F = (A + B)(C + D)，下列表达式正确的是：",
+  "options": [
+   "F = NOR( NOR(A,B), NOR(C,D) )",
+   "F = NOR( NOR(A,B), NOR(C,C) )",
+   "F = NOR( NOR(A,C), NOR(B,D) )",
+   "F = NOR( A, NOR(B, NOR(C,D)) )"
+  ],
+  "answer": 0,
+  "explain": "由德摩根定律，(A+B)(C+D) = ((A+B)' + (C+D)')'。而 (A+B)' = NOR(A,B)、(C+D)' = NOR(C,D)，所以 F = NOR(NOR(A,B), NOR(C,D))，共 3 个 NOR 门。选项 2 化为 (A+B)C，选项 3 化为 (A+C)(B+D)，选项 4 化为 A'(B + C'D')。",
+  "ref": "L7 p034",
+  "stem_en": "Using only 2-input NOR gates (NOR(x,y) = (x + y)'), which expression correctly implements F = (A + B)(C + D)?",
+  "options_en": [
+   "F = NOR( NOR(A,B), NOR(C,D) )",
+   "F = NOR( NOR(A,B), NOR(C,C) )",
+   "F = NOR( NOR(A,C), NOR(B,D) )",
+   "F = NOR( A, NOR(B, NOR(C,D)) )"
+  ],
+  "explain_en": "By DeMorgan's law, (A+B)(C+D) = ((A+B)' + (C+D)')'. Since (A+B)' = NOR(A,B) and (C+D)' = NOR(C,D), F = NOR(NOR(A,B), NOR(C,D)), which uses three NOR gates. Option 2 reduces to (A+B)C, option 3 to (A+C)(B+D), and option 4 to A'(B + C'D').",
+  "examOnly": true
+ },
+ {
+  "id": "Y16S1-004",
+  "paper": "final2016s1",
+  "lecture": "L7",
+  "topic": "或非门实现",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "NOR 是通用门。只用 2 输入 NOR 门实现反相器 X′，写出其表达式。",
+  "answers": [
+   "X NOR X",
+   "X↓X",
+   "(X+X)'",
+   "X NOR X = (X + X)'"
+  ],
+  "explain": "NOR(X,X) = (X+X)′ = X′。把 2 输入 NOR 门的两个输入接在一起，就得到一个反相器。",
+  "ref": "2016S1 Q2(a)",
+  "stem_en": "NOR is a universal gate. Implement the inverter X′ using only 2-input NOR gates and write the expression.",
+  "answers_en": [
+   "X NOR X",
+   "X↓X",
+   "(X+X)'"
+  ],
+  "explain_en": "NOR(X,X) = (X+X)′ = X′: tie both inputs of a 2-input NOR gate together and it inverts.",
+  "examOnly": true
+ },
+ {
+  "id": "Y16S1-005",
+  "paper": "final2016s1",
+  "lecture": "L7",
+  "topic": "或非门实现",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "只用 2 输入 NOR 门实现 X + Y，写出其表达式。",
+  "answers": [
+   "(X NOR Y) NOR (X NOR Y)",
+   "(X↓Y)↓(X↓Y)",
+   "(X NOR Y) NOR (X NOR Y) = [(X+Y)']'"
+  ],
+  "explain": "X NOR Y = (X+Y)′。再把它同时接到下一个 NOR 门的两个输入端：((X+Y)′ + (X+Y)′)′ = X+Y。共需 2 个 NOR 门。",
+  "ref": "2016S1 Q2(b)",
+  "stem_en": "Implement X + Y using only 2-input NOR gates and write the expression.",
+  "answers_en": [
+   "(X NOR Y) NOR (X NOR Y)",
+   "(X↓Y)↓(X↓Y)"
+  ],
+  "explain_en": "X NOR Y = (X+Y)′. Feed that output to both inputs of a second NOR gate: ((X+Y)′ + (X+Y)′)′ = X+Y, so two NOR gates are needed.",
+  "examOnly": true
+ },
+ {
+  "id": "Y16S1-006",
+  "paper": "final2016s1",
+  "lecture": "L7",
+  "topic": "或非门实现",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "只用 2 输入 NOR 门实现 XY，写出其表达式。",
+  "answers": [
+   "(X NOR X) NOR (Y NOR Y)",
+   "(X↓X)↓(Y↓Y)",
+   "(X NOR X) NOR (Y NOR Y) = (X'+Y')'"
+  ],
+  "explain": "先各用一个 NOR 门做反相：X′ = X NOR X，Y′ = Y NOR Y；再由 De Morgan，XY = (X′+Y′)′ = (X NOR X) NOR (Y NOR Y)。共需 3 个 NOR 门。",
+  "ref": "2016S1 Q2(c)",
+  "stem_en": "Implement XY using only 2-input NOR gates and write the expression.",
+  "answers_en": [
+   "(X NOR X) NOR (Y NOR Y)",
+   "(X↓X)↓(Y↓Y)"
+  ],
+  "explain_en": "Invert each input with one NOR gate (X′ = X NOR X, Y′ = Y NOR Y), then by De Morgan XY = (X′+Y′)′ = (X NOR X) NOR (Y NOR Y); three NOR gates in total.",
+  "examOnly": true
+ },
+ {
+  "id": "Y16S1-007",
+  "paper": "final2016s1",
+  "lecture": "L7",
+  "topic": "逻辑电路分析",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "某四级门电路：A 经反相器后与 B 送入 2 输入 NOR 门，输出记为 n1；B 与 C 送入 2 输入 NAND 门，输出记为 n2；n1 与 n2 送入 2 输入 NAND 门，输出记为 n3；n3 与 D 送入 2 输入 NOR 门，再经反相器得到输出 F。写出 n1 的最简表达式。",
+  "answers": [
+   "A·B'",
+   "AB'",
+   "A B'",
+   "(A'+B)'"
+  ],
+  "explain": "n1 = (A′ + B)′ = A·B′（De Morgan：或非的输出取反即两个输入取反后相与）。",
+  "ref": "2016S1 Q3(a)",
+  "stem_en": "A four-level gate circuit: A is inverted and fed with B into a 2-input NOR gate (output n1); B and C drive a 2-input NAND gate (output n2); n1 and n2 drive a 2-input NAND gate (output n3); n3 and D drive a 2-input NOR gate whose output is inverted to give F. Write the simplest expression for n1.",
+  "answers_en": [
+   "A·B'",
+   "AB'",
+   "(A'+B)'"
+  ],
+  "explain_en": "n1 = (A′ + B)′ = A·B′ by De Morgan: the complement of an OR of complemented inputs is the AND of the inputs.",
+  "examOnly": true
+ },
+ {
+  "id": "Y16S1-008",
+  "paper": "final2016s1",
+  "lecture": "L7",
+  "topic": "逻辑电路分析",
+  "type": "fill",
+  "difficulty": 4,
+  "stem": "承上题（n1 = A·B′，n2 = (BC)′，n3 = (n1·n2)′，F = (n3 + D)″）。写出输出 F 的最简与或式。",
+  "answers": [
+   "A' + B + D",
+   "A′ + B + D",
+   "A'+B+D",
+   "A′+B+D"
+  ],
+  "explain": "n3 = (A·B′·(BC)′)′ = A′ + B + BC = A′ + B（吸收律 A′+B+BC = A′+B）；最后一级 NOR 再取反等价于“或”，故 F = n3 + D = A′ + B + D。",
+  "ref": "2016S1 Q3(b)",
+  "stem_en": "Continuing the previous item (n1 = A·B′, n2 = (BC)′, n3 = (n1·n2)′, F = (n3 + D)″), write the minimum SOP expression for F.",
+  "answers_en": [
+   "A' + B + D",
+   "A′ + B + D"
+  ],
+  "explain_en": "n3 = (A·B′·(BC)′)′ = A′ + B + BC = A′ + B by absorption; the final NOR plus inverter is just an OR, so F = n3 + D = A′ + B + D.",
+  "examOnly": true
+ },
+ {
+  "id": "Y16S1-009",
+  "paper": "final2016s1",
+  "lecture": "L7",
+  "topic": "逻辑电路化简",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "由 F = A′ + B + D 出发重画电路；若要求门数最少，除反相器外还需要哪些门？",
+  "options": [
+   "1 个 3 输入 OR 门",
+   "2 个 2 输入 AND 门",
+   "1 个 3 输入 AND 门",
+   "2 个 2 输入 OR 门"
+  ],
+  "answer": 0,
+  "answers": [
+   "1 个 3 输入 OR 门"
+  ],
+  "explain": "F = A′ + B + D 是三个“项”相或，A 先经一个反相器变成 A′，再用一个 3 输入 OR 门把 A′、B、D 相或即可；原来 4 级门电路被压缩成 1 个反相器 + 1 个 OR 门。",
+  "ref": "2016S1 Q3(b)",
+  "stem_en": "Starting from F = A′ + B + D, which gates (apart from the inverter) are needed to redraw the circuit with the fewest gates?",
+  "options_en": [
+   "one 3-input OR gate",
+   "two 2-input AND gates",
+   "one 3-input AND gate",
+   "two 2-input OR gates"
+  ],
+  "answers_en": [
+   "one 3-input OR gate"
+  ],
+  "explain_en": "F = A′ + B + D ORs three terms: one inverter produces A′ and a single 3-input OR gate combines A′, B and D, replacing the original four-level circuit.",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S1-009",
+  "paper": "final2017s1",
+  "lecture": "L7",
+  "topic": "卡诺图化简",
+  "type": "fill",
+  "difficulty": 4,
+  "stem": "对上一题的函数 Y = Σm(1,2,6,7,8,10,12,13,15)（无无关项），用卡诺图求最简与或式（minimum SOP）。",
+  "answers": [
+   "A'B'C'D + A'CD' + AB'D' + ABC' + BCD",
+   "A′B′C′D + A′CD′ + AB′D′ + ABC′ + BCD",
+   "A'B'C'D + B'CD' + AC'D' + ABD + A'BC",
+   "A′B′C′D + B′CD′ + AC′D′ + ABD + A′BC"
+  ],
+  "explain": "m1(0001) 的四个相邻格全是 0，是孤立格 → A′B′C′D。其余 8 个 1 格构成一个环，没有 4 格圈，最小解需要 4 个两格圈：A′CD′(m2,m6)、AB′D′(m8,m10)、ABC′(m12,m13)、BCD(m7,m15)；把环换成另一组配对则得 B′CD′、AC′D′、ABD、A′BC。两种写法都是 5 项、16 个字面量，都是最小解。",
+  "ref": "2017S1 Q4(b)",
+  "stem_en": "For the function of the previous item, Y = Σm(1,2,6,7,8,10,12,13,15) (no don't-cares), use a Karnaugh map to find the minimum SOP expression.",
+  "answers_en": [
+   "A'B'C'D + A'CD' + AB'D' + ABC' + BCD",
+   "A'B'C'D + B'CD' + AC'D' + ABD + A'BC"
+  ],
+  "explain_en": "All four neighbours of m1 are 0, so m1 is isolated and gives A'B'C'D. The other eight 1-cells form a ring with no four-cell group, so the minimum needs four pairs: A'CD' (m2,m6), AB'D' (m8,m10), ABC' (m12,m13) and BCD (m7,m15). Pairing the ring the other way gives B'CD', AC'D', ABD and A'BC. Both forms use five terms and 16 literals and are minimal.",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S1-010",
+  "paper": "final2017s1",
+  "lecture": "L7",
+  "topic": "最小 SOP 的电路实现",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "下列四个与或式中，哪一个既是该函数的最小 SOP（5 个乘积项），又确实等于该函数？",
+  "options": [
+   "A′B′C′D + A′CD′ + AB′D′ + ABC′ + BCD",
+   "A′B′C′D + A′CD′ + AB′D′ + ABC′ + ABD",
+   "A′B′C′D + A′CD′ + AB′D′ + BCD",
+   "A′C′D + A′CD′ + AB′D′ + ABC′ + BCD"
+  ],
+  "answer": 0,
+  "answers": [
+   "A′B′C′D + A′CD′ + AB′D′ + ABC′ + BCD"
+  ],
+  "explain": "把 BCD 换成 ABD 的选项：m7(0111) 处 A=0，ABD=0，m7 失去覆盖，而且 ABD 还会多覆盖 m11(1011)=0。少了 ABC′ 的选项使 m13(1101) 无人覆盖；用 A′C′D 代替 A′B′C′D 的选项会多覆盖 m5(0101)=0。只有第一项覆盖全部 9 个 1 格且不含 0 格。",
+  "ref": "2017S1 Q4(c)",
+  "stem_en": "Which of the four sum-of-products expressions is both a minimum SOP (five product terms) of this function and actually equal to it?",
+  "options_en": [
+   "A′B′C′D + A′CD′ + AB′D′ + ABC′ + BCD",
+   "A′B′C′D + A′CD′ + AB′D′ + ABC′ + ABD",
+   "A′B′C′D + A′CD′ + AB′D′ + BCD",
+   "A′C′D + A′CD′ + AB′D′ + ABC′ + BCD"
+  ],
+  "answers_en": [
+   "A′B′C′D + A′CD′ + AB′D′ + ABC′ + BCD"
+  ],
+  "explain_en": "The option replacing BCD with ABD loses m7 (0111) because A=0 there, and ABD also wrongly covers m11 (1011)=0; the option missing ABC′ leaves m13 (1101) uncovered; replacing A′B′C′D by A′C′D wrongly covers m5 (0101)=0. Only the first expression covers all nine 1-cells and no 0-cell.",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S2-010",
+  "paper": "final2017s2",
+  "lecture": "L7",
+  "topic": "组合电路分析",
+  "type": "fill",
+  "difficulty": 4,
+  "stem": "某组合电路由 4 个与非门和 1 个非门构成：N1 = (A·B)'；上支路 X = (A·N1)'，下支路 Y = (B·N1)'；C = (X·Y)'；D = N1'。用 A、B 表示输出 C。",
+  "answers": [
+   "A ⊕ B",
+   "A XOR B",
+   "A'B + AB'",
+   "A⊕B"
+  ],
+  "explain": "X = (A·(AB)')' = A' + B，Y = (B·(AB)')' = B' + A，故 C = (X·Y)' = (A' + B)(B' + A) 的非 = A⊕B（异或）。逐行验证：00→0、01→1、10→1、11→0。",
+  "ref": "2017S2 Q4",
+  "stem_en": "A combinational circuit uses 4 NAND gates and 1 inverter: N1 = (A·B)'; upper branch X = (A·N1)'; lower branch Y = (B·N1)'; C = (X·Y)'; D = N1'. Express output C in terms of A and B.",
+  "answers_en": [
+   "A ⊕ B",
+   "A XOR B",
+   "A'B + AB'",
+   "A⊕B"
+  ],
+  "explain_en": "X = (A·(AB)')' = A' + B and Y = (B·(AB)')' = B' + A, so C = (X·Y)' = ((A' + B)(B' + A))' = A⊕B. Row by row: 00→0, 01→1, 10→1, 11→0.",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S2-011",
+  "paper": "final2017s2",
+  "lecture": "L7",
+  "topic": "组合电路分析",
+  "type": "fill",
+  "difficulty": 4,
+  "stem": "同一电路：N1 = (A·B)'，X = (A·N1)'，Y = (B·N1)'，C = (X·Y)'，D = N1'。用 A、B 表示输出 D。",
+  "answers": [
+   "A·B",
+   "AB",
+   "A AND B",
+   "A&B"
+  ],
+  "explain": "D = N1' = ((A·B)')' = A·B（双重否定）。故 D 只在 A=1、B=1 时为 1，即进位输出。",
+  "ref": "2017S2 Q4",
+  "stem_en": "For the same circuit: N1 = (A·B)', X = (A·N1)', Y = (B·N1)', C = (X·Y)' and D = N1'. Express output D in terms of A and B.",
+  "answers_en": [
+   "A·B",
+   "AB",
+   "A AND B"
+  ],
+  "explain_en": "D = N1' = ((A·B)')' = A·B by double negation, so D is 1 only when A=1 and B=1 — the carry output.",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S2-012",
+  "paper": "final2017s2",
+  "lecture": "L7",
+  "topic": "半加器",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "同一电路（N1 = (A·B)'，X = (A·N1)'，Y = (B·N1)'，C = (X·Y)'，D = N1'）实现的是哪种功能？",
+  "explain": "C = A⊕B 为和，D = A·B 为进位，只有两个输入、无进位输入，故为半加器（half adder）。",
+  "ref": "2017S2 Q4",
+  "stem_en": "The same circuit (N1 = (A·B)', X = (A·N1)', Y = (B·N1)', C = (X·Y)', D = N1') implements which function?",
+  "explain_en": "C = A⊕B is the sum and D = A·B is the carry. With only two inputs and no carry-in, the circuit is a half adder.",
+  "options": [
+   "半加器：C 为和（A⊕B），D 为进位（A·B）",
+   "全加器：C 为和，D 为进位输入",
+   "2-4 译码器",
+   "NOR 型 SR 锁存器"
+  ],
+  "options_en": [
+   "Half adder: C is the sum (A⊕B) and D is the carry (A·B)",
+   "Full adder: C is the sum and D is the carry-in",
+   "2-to-4 decoder",
+   "NOR-based SR latch"
+  ],
+  "answer": 0,
+  "examOnly": true
+ },
+ {
+  "id": "Y18S1-007",
+  "paper": "final2018s1",
+  "lecture": "L7",
+  "topic": "七段译码器无关项",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "用 4 位 BCD 码 (A, B, C, D)（A 为最高位）驱动七段数码管：L1 顶段、L2 右上、L3 右下、L4 底段、L5 左下、L6 左上、L7 中段。为 L1–L7 各作一张真值表时，有多少个输入组合的输出应标为无关项（don't care）？",
+  "answers": [
+   "6",
+   "六个"
+  ],
+  "explain": "BCD 只使用 0000–1001；1010–1111 共 6 个组合不是 BCD 数字，输出记为 x（无关项），可用以获得更简的卡诺图分组。",
+  "ref": "2018S1 Q4(a)",
+  "stem_en": "A 4-bit BCD code (A, B, C, D), with A as the MSB, drives a 7-segment display: L1 top, L2 top-right, L3 bottom-right, L4 bottom, L5 bottom-left, L6 top-left, L7 middle. In the truth table for L1–L7, how many input combinations must be assigned as don't care?",
+  "answers_en": [
+   "6",
+   "six"
+  ],
+  "explain_en": "BCD uses only 0000–1001; the 6 combinations 1010–1111 are not BCD digits, so their outputs are marked x (don't care), allowing larger K-map groups.",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S1-008",
+  "paper": "final2018s1",
+  "lecture": "L7",
+  "topic": "七段数码管",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "同一个 BCD 七段译码器（A 为最高位，L1 顶段、L2 右上、L3 右下、L4 底段、L5 左下、L6 左上、L7 中段）。当输入 ABCD = 0100（数字 4）时，哪些段被点亮？请用 L1–L7 表示。",
+  "answers": [
+   "L2, L3, L6, L7",
+   "L2,L3,L6,L7",
+   "L2 L3 L6 L7",
+   "L2、L3、L6、L7"
+  ],
+  "explain": "ABCD=0100 十进制为 4，数码管显示 4 时点亮 b、c、f、g 段，即 L2（右上）、L3（右下）、L6（左上）、L7（中段）；a（L1）、d（L4）、e（L5）不亮。",
+  "ref": "2018S1 Q4(a)",
+  "stem_en": "For the same BCD-to-7-segment decoder (A is the MSB; L1 top, L2 top-right, L3 bottom-right, L4 bottom, L5 bottom-left, L6 top-left, L7 middle), which segments are lit when ABCD = 0100 (digit 4)? Give them as L1–L7.",
+  "answers_en": [
+   "L2, L3, L6, L7",
+   "L2,L3,L6,L7",
+   "L2 L3 L6 L7"
+  ],
+  "explain_en": "ABCD = 0100 is digit 4, which lights segments b, c, f, g, i.e. L2 (top-right), L3 (bottom-right), L6 (top-left) and L7 (middle); L1 (a), L4 (d) and L5 (e) stay off.",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S1-010",
+  "paper": "final2018s1",
+  "lecture": "L7",
+  "topic": "四位加法器",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "4 位行波进位加法器（图 2）：X1、Y1 送入最低位全加器（其 Cin 接地 0），X4、Y4 送入最高位全加器，Σ1 为最低位和，Σ5 为最终进位。输入为 X1X2X3X4 = 1001、Y1Y2Y3Y4 = 1000（X1、Y1 的权值为 1）。写出和输出 Σ5Σ4Σ3Σ2Σ1。",
+  "answers": [
+   "01010",
+   "0 1010",
+   "01010₂"
+  ],
+  "explain": "按位权：X = X4·8 + X3·4 + X2·2 + X1·1 = 8+0+0+1 = 9；Y = 0+0+0+1 = 1。9 + 1 = 10 = 01010₂，故 Σ5 = 0、Σ4 = 1、Σ3 = 0、Σ2 = 1、Σ1 = 0。",
+  "ref": "2018S1 Q5",
+  "stem_en": "A 4-bit ripple-carry adder (Figure 2): X1 and Y1 drive the least-significant full adder (its Cin is tied to 0), X4 and Y4 drive the most-significant one, Σ1 is the LSB of the sum and Σ5 the final carry. The inputs are X1X2X3X4 = 1001 and Y1Y2Y3Y4 = 1000 (X1 and Y1 have weight 1). Give the sum outputs Σ5Σ4Σ3Σ2Σ1.",
+  "answers_en": [
+   "01010",
+   "0 1010"
+  ],
+  "explain_en": "Using bit weights: X = X4·8 + X3·4 + X2·2 + X1·1 = 8+0+0+1 = 9 and Y = 0+0+0+1 = 1. Then 9 + 1 = 10 = 01010₂, so Σ5 = 0, Σ4 = 1, Σ3 = 0, Σ2 = 1, Σ1 = 0.",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S1-011",
+  "paper": "final2018s1",
+  "lecture": "L7",
+  "topic": "四位加法器",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "同一 4 位加法器（X1、Y1 为最低位，权值 1；X4、Y4 为最高位，权值 8；Σ5 为最终进位）。表中第四行输入为 X1X2X3X4 = 1101、Y1Y2Y3Y4 = 1110。写出和输出 Σ5Σ4Σ3Σ2Σ1。",
+  "answers": [
+   "10010",
+   "1 0010",
+   "10010₂"
+  ],
+  "explain": "X = X4·8 + X3·4 + X2·2 + X1·1 = 8+0+2+1 = 11；Y = Y4·8 + Y3·4 + Y2·2 + Y1·1 = 0+4+2+1 = 7。11 + 7 = 18 = 10010₂，故 Σ5 = 1、Σ4 = 0、Σ3 = 0、Σ2 = 1、Σ1 = 0。",
+  "ref": "2018S1 Q5",
+  "stem_en": "For the same 4-bit adder (X1, Y1 are the LSBs with weight 1; X4, Y4 the MSBs with weight 8; Σ5 is the final carry), the fourth row of the table gives X1X2X3X4 = 1101 and Y1Y2Y3Y4 = 1110. Give the sum outputs Σ5Σ4Σ3Σ2Σ1.",
+  "answers_en": [
+   "10010",
+   "1 0010"
+  ],
+  "explain_en": "X = X4·8 + X3·4 + X2·2 + X1·1 = 8+0+2+1 = 11 and Y = Y4·8 + Y3·4 + Y2·2 + Y1·1 = 0+4+2+1 = 7. Then 11 + 7 = 18 = 10010₂, so Σ5 = 1, Σ4 = 0, Σ3 = 0, Σ2 = 1, Σ1 = 0.",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S2-008",
+  "paper": "final2018s2",
+  "lecture": "L7",
+  "topic": "NOR 实现",
+  "type": "mcq",
+  "difficulty": 4,
+  "stem": "只用二输入 NOR 门（NOR(x,y) = (x + y)'）实现 X = C' + AB。下列哪个式子是正确接法？",
+  "options": [
+   "X = NOR( NOR(NOR(C,C), A), NOR(NOR(C,C), B) )",
+   "X = NOR( NOR(C,A), NOR(C,B) )",
+   "X = NOR( NOR(C,C), NOR(A,B) )",
+   "X = NOR( NOR(NOR(C,C), A), B )"
+  ],
+  "answer": 0,
+  "explain": "先把和式写成积式：C' + AB = (C' + A)(C' + B)（分配律反向，因 (C'+A)(C'+B) = C' + AB）。再双重取反：X = [ (C'+A)' + (C'+B)' ]'，最后一级 NOR 的两个输入正是 (C'+A)' 与 (C'+B)'。而 (C'+A)' = NOR(C',A)，(C'+B)' = NOR(C',B)，C' = NOR(C,C)，所以 X = NOR(NOR(NOR(C,C),A), NOR(NOR(C,C),B))，共 4 个二输入 NOR 门，与选项 A 一致。选项 B 的 NOR(C,A)、NOR(C,B) 得到 (C+A)(C+B) = C + AB（把 C 当成了 C'）；选项 C 得到 C·(A+B)；选项 D 的第二路没有用 (C'+B)'，而是直接接了 B，得到 (C·A' + B)'。",
+  "ref": "2018S2 Q3(b)",
+  "stem_en": "Build X = C' + AB using two-input NOR gates only, where NOR(x,y) = (x + y)'. Which expression is the correct connection?",
+  "options_en": [
+   "X = NOR( NOR(NOR(C,C), A), NOR(NOR(C,C), B) )",
+   "X = NOR( NOR(C,A), NOR(C,B) )",
+   "X = NOR( NOR(C,C), NOR(A,B) )",
+   "X = NOR( NOR(NOR(C,C), A), B )"
+  ],
+  "explain_en": "First turn the sum into a product: C' + AB = (C' + A)(C' + B), since (C'+A)(C'+B) = C' + AB. Then double-invert: X = [ (C'+A)' + (C'+B)' ]', so the final NOR takes (C'+A)' and (C'+B)'. Now (C'+A)' = NOR(C',A), (C'+B)' = NOR(C',B) and C' = NOR(C,C), hence X = NOR(NOR(NOR(C,C),A), NOR(NOR(C,C),B)) with four two-input NOR gates, which is option A. Option B computes (C+A)(C+B) = C + AB (C is used instead of C'); option C gives C·(A+B); option D does not use (C'+B)' as its second input but takes B directly, producing (C·A' + B)'.",
+  "examOnly": true
+ },
+ {
+  "id": "Y19S2-003",
+  "paper": "final2019s2",
+  "lecture": "L7",
+  "topic": "NAND 实现",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "只用 NAND 门实现 f = ac + bcd + a'b'd'。把它写成两级 NAND-NAND 形式（第一级 NAND 产生各乘积项的补，第二级 NAND 输出和）：f = ______。",
+  "answers": [
+   "[(ac)'(bcd)'(a'b'd')']'",
+   "[ (ac)' (bcd)' (a'b'd')' ]'",
+   "((ac)'(bcd)'(a'b'd')')'",
+   "NAND(NAND(a,c),NAND(b,c,d),NAND(a',b',d'))"
+  ],
+  "explain": "对与或式双重取反：f = [ (ac)' · (bcd)' · (a'b'd')' ]'。第一级用 3 个 NAND 门分别得到 (ac)'、(bcd)'、(a'b'd')'（其中 bcd 与 a'b'd' 各用 3 输入 NAND），第二级用一个 NAND 门把三者相与后取反，输出即为三个乘积项之和。二级 NAND 电路总是等价于 SOP 形式。",
+  "ref": "2019S2 Q2",
+  "stem_en": "Implement f = ac + bcd + a'b'd' using NAND gates only. Write it in two-level NAND-NAND form (the first level produces the complement of each product term and the second level NAND outputs the sum): f = ______.",
+  "answers_en": [
+   "[(ac)'(bcd)'(a'b'd')']'",
+   "[ (ac)' (bcd)' (a'b'd')' ]'",
+   "((ac)'(bcd)'(a'b'd')')'",
+   "NAND(NAND(a,c),NAND(b,c,d),NAND(a',b',d'))"
+  ],
+  "explain_en": "Double-invert the sum-of-products: f = [ (ac)' · (bcd)' · (a'b'd')' ]'. The first level uses three NAND gates to produce (ac)', (bcd)' and (a'b'd')' (three-input NANDs for the last two), and the second level uses one NAND to AND them and invert, which outputs the sum of the three product terms. A two-level NAND network always realises the SOP form.",
+  "examOnly": true
+ },
+ {
+  "id": "Y19S2-004",
+  "paper": "final2019s2",
+  "lecture": "L7",
+  "topic": "通用门 NAND",
+  "type": "tf",
+  "difficulty": 2,
+  "stem": "在两级 NAND-NAND 电路中，第一级的 NAND 门给出各乘积项的补，第二级 NAND 门再取反，因此整个电路实现的是这些乘积项之和。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": 0,
+  "explain": "第二级 NAND 的输出是 (P'·Q'·R')'，由德摩根定律等于 P + Q + R，即各乘积项之和。所以“第一级取反、第二级再取反”的两级 NAND 结构正好实现 SOP，这也是 NAND 被称为通用门的原因。",
+  "ref": "2019S2 Q2",
+  "stem_en": "In a two-level NAND-NAND circuit the first-level NAND gates give the complement of each product term and the second-level NAND inverts again, so the whole circuit realises the sum of those product terms.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "The output of the second-level NAND is (P'·Q'·R')', which by De Morgan equals P + Q + R, the sum of the product terms. A two-level NAND structure that inverts and then inverts again therefore realises the SOP form, which is why NAND is called a universal gate.",
+  "examOnly": true
+ },
+ {
+  "id": "Y19S2-007",
+  "paper": "final2019s2",
+  "lecture": "L7",
+  "topic": "多路选择器",
+  "type": "fill",
+  "difficulty": 4,
+  "stem": "用 4 选 1 多路选择器实现 F1 = Σm(3,5,6,7)（A 为最高位），以 A、B 作选择端（S1 = A，S0 = B）。它的四个数据端 (I0, I1, I2, I3) 应分别接 ______（用 0、1、C、C' 表示，逗号分隔）。",
+  "answers": [
+   "0,C,C,1",
+   "0, C, C, 1",
+   "I0=0,I1=C,I2=C,I3=1",
+   "0,C,C,1 (I0=0, I1=C, I2=C, I3=1)"
+  ],
+  "explain": "F1 = Σm(3,5,6,7) = A'BC + AB'C + ABC' + ABC = AB + AC + BC（多数表决函数）。按选择端 AB 把真值表分成 4 对：AB=00 时 m0、m1 都为 0，故 I0 = 0；AB=01 时 m2 = 0、m3 = 1，故 I1 = C；AB=10 时 m4 = 0、m5 = 1，故 I2 = C；AB=11 时 m6 = m7 = 1，故 I3 = 1。所以 (I0, I1, I2, I3) = (0, C, C, 1)。",
+  "ref": "2019S2 Q4(a)",
+  "stem_en": "Implement F1 = Σm(3,5,6,7) (A the most significant bit) with a 4-to-1 multiplexer, using A and B as the select inputs (S1 = A, S0 = B). Its four data inputs (I0, I1, I2, I3) must be connected to ______ (use 0, 1, C, C', separated by commas).",
+  "answers_en": [
+   "0,C,C,1",
+   "0, C, C, 1",
+   "I0=0,I1=C,I2=C,I3=1",
+   "0,C,C,1 (I0=0, I1=C, I2=C, I3=1)"
+  ],
+  "explain_en": "F1 = Σm(3,5,6,7) = A'BC + AB'C + ABC' + ABC = AB + AC + BC (the majority function). Splitting the truth table into pairs by AB: for AB=00 both m0 and m1 are 0, so I0 = 0; for AB=01, m2 = 0 and m3 = 1, so I1 = C; for AB=10, m4 = 0 and m5 = 1, so I2 = C; for AB=11, m6 = m7 = 1, so I3 = 1. Hence (I0, I1, I2, I3) = (0, C, C, 1).",
+  "examOnly": true
+ },
+ {
+  "id": "Y19S2-008",
+  "paper": "final2019s2",
+  "lecture": "L7",
+  "topic": "译码器",
+  "type": "mcq",
+  "difficulty": 4,
+  "stem": "用带使能端 EN 的 2×4 译码器实现 F2 = Σm(1,2,4,7)：A、B 接译码器的选择端且 EN = 1，输出为 Y0 = A'B'、Y1 = A'B、Y2 = AB'、Y3 = AB（高有效）。下列哪个式子是正确的？",
+  "options": [
+   "F2 = Y0·C + Y1·C' + Y2·C' + Y3·C",
+   "F2 = Y0·C' + Y1·C + Y2·C + Y3·C'",
+   "F2 = Y0 + Y1 + Y2 + Y3",
+   "F2 = Y1·C' + Y2·C' + Y3·C"
+  ],
+  "answer": 0,
+  "explain": "F2 = Σm(1,2,4,7) = A'B'C + A'BC' + AB'C' + ABC。逐项对应译码器输出：m1 = A'B'C = Y0·C，m2 = A'BC' = Y1·C'，m4 = AB'C' = Y2·C'，m7 = ABC = Y3·C。所以 F2 = Y0·C + Y1·C' + Y2·C' + Y3·C，即每个译码输出再与 C 或 C' 相与后用或门合并（该函数也可写成 A ⊕ B ⊕ C 的奇校验式）。选项 B 用的是 m0、m3、m5、m6；选项 C 恒为 1；选项 D 漏掉了 m1 项。",
+  "ref": "2019S2 Q4(b)",
+  "stem_en": "Implement F2 = Σm(1,2,4,7) with a 2-to-4 decoder that has an enable input: A and B drive the select inputs with EN = 1, and the outputs are Y0 = A'B', Y1 = A'B, Y2 = AB', Y3 = AB (active high). Which expression is correct?",
+  "options_en": [
+   "F2 = Y0·C + Y1·C' + Y2·C' + Y3·C",
+   "F2 = Y0·C' + Y1·C + Y2·C + Y3·C'",
+   "F2 = Y0 + Y1 + Y2 + Y3",
+   "F2 = Y1·C' + Y2·C' + Y3·C"
+  ],
+  "explain_en": "F2 = Σm(1,2,4,7) = A'B'C + A'BC' + AB'C' + ABC. Matching each minterm to a decoder output: m1 = A'B'C = Y0·C, m2 = A'BC' = Y1·C', m4 = AB'C' = Y2·C' and m7 = ABC = Y3·C. Hence F2 = Y0·C + Y1·C' + Y2·C' + Y3·C, i.e. each decoder output is ANDed with C or C' and the four terms are ORed (the function is also the odd-parity expression A ⊕ B ⊕ C). Option B selects m0, m3, m5, m6; option C is constantly 1; option D omits the m1 term.",
+  "examOnly": true
  },
  {
   "id": "F20-001",
@@ -10098,6 +12095,637 @@ window.QUESTION_BANK = [
   "paper": "mk2"
  },
  {
+  "id": "MK3-007",
+  "paper": "mk3",
+  "lecture": "L8",
+  "topic": "加减法器",
+  "type": "mcq",
+  "difficulty": 4,
+  "stem": "一个 8 位加减法器由 8 个 XOR 门和一个 8 位并行加法器构成，控制端为 S。输入 X = 0001 0110、Y = 0010 1101。当 S = 1（执行减法）时，下列哪一项正确？",
+  "options": [
+   "和 = 1110 1001，Cout = 1，结果应解释为 −23",
+   "和 = 1110 1001，Cout = 0，结果应解释为 +233",
+   "和 = 1110 1001，Cout = 0，结果应解释为 −23",
+   "和 = 0110 1001，Cout = 1，结果应解释为 +105"
+  ],
+  "answer": 2,
+  "explain": "S = 1 时每个 XOR 输出 Y' = 1101 0010，同时 S 接到加法器的进位输入，所以电路计算 X + Y' + 1 = 0001 0110 + 1101 0011 = 1110 1001（十进制 233），最高位没有进位。Cout = 0 表示需要借位；把 1110 1001 按 8 位补码解释为 233 − 256 = −23，与 22 − 45 = −23 一致。",
+  "ref": "L8 p034",
+  "stem_en": "An 8-bit adder-subtractor is built from eight XOR gates and an 8-bit parallel adder. Its control input is S, and its data inputs are X = 0001 0110 and Y = 0010 1101. With S = 1 (subtraction), which statement is correct?",
+  "options_en": [
+   "Sum = 1110 1001, Cout = 1; the result is -23",
+   "Sum = 1110 1001, Cout = 0; the result is +233",
+   "Sum = 1110 1001, Cout = 0; the result is -23",
+   "Sum = 0110 1001, Cout = 1; the result is +105"
+  ],
+  "explain_en": "With S = 1 each XOR gate outputs Y' = 1101 0010 and S is also connected to the adder's carry input, so the circuit computes X + Y' + 1 = 0001 0110 + 1101 0011 = 1110 1001 (233 decimal) with no carry out of the most significant bit. Cout = 0 indicates a borrow. Interpreted as an 8-bit two's-complement number, 1110 1001 is 233 - 256 = -23, matching 22 - 45 = -23.",
+  "examOnly": true
+ },
+ {
+  "id": "MK3-008",
+  "paper": "mk3",
+  "lecture": "L8",
+  "topic": "BCD 加法器",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "用 4 位 BCD 加法器计算 9 + 9，输入进位 Cin = 0。最终输出的 BCD 进位 C 与 4 位和 S8S4S2S1 是：",
+  "options": [
+   "C = 1，S = 0010",
+   "C = 0，S = 1000",
+   "C = 1，S = 0000",
+   "C = 1，S = 1000"
+  ],
+  "answer": 3,
+  "explain": "两个 BCD 码 1001 + 1001 = 1 0010，第一个 4 位加法器给出 K = 1、4 位和 0010。因为结果已经 ≥ 10（K = 1），必须再加 0110 校正：0010 + 0110 = 1000，所以最终 C = 1、S = 1000，表示十进制的 18（0001 1000）。S = 0010 的选项是忘记校正；C = 0 的选项是忽略了进位；S = 0000 的选项是校正值加错。",
+  "ref": "L8 p035",
+  "stem_en": "A 4-bit BCD adder computes 9 + 9 with input carry Cin = 0. The final BCD carry C and the 4-bit sum S8S4S2S1 are:",
+  "options_en": [
+   "C = 1, S = 0010",
+   "C = 0, S = 1000",
+   "C = 1, S = 0000",
+   "C = 1, S = 1000"
+  ],
+  "explain_en": "The two BCD codes give 1001 + 1001 = 1 0010, so the first 4-bit adder produces K = 1 and the 4-bit sum 0010. Because the result is already at least 10 (K = 1), 0110 must be added: 0010 + 0110 = 1000. The final output is therefore C = 1 and S = 1000, representing decimal 18 (0001 1000). The S = 0010 option omits the correction, the C = 0 option ignores the carry, and the S = 0000 option applies the wrong correction.",
+  "examOnly": true
+ },
+ {
+  "id": "MK3-009",
+  "paper": "mk3",
+  "lecture": "L8",
+  "topic": "比较器",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "4 位数值比较器比较 A = 1101 与 B = 1100（A3、B3 为最高位）。下列正确的是：",
+  "options": [
+   "比较到 A1/B1 位就分出大小，结果为 A > B",
+   "比较到最低位 A0/B0 才分出大小，结果为 A > B",
+   "比较到最低位 A0/B0 才分出大小，结果为 A < B",
+   "两个数相等，A = B 输出为 1"
+  ],
+  "answer": 1,
+  "explain": "A3 = B3 = 1、A2 = B2 = 1、A1 = B1 = 0，前三位都相同；到最低位才有 A0 = 1、B0 = 0，所以比较在最低位分出大小，A > B，A > B 输出为 1。",
+  "ref": "L8 p038",
+  "stem_en": "A 4-bit magnitude comparator compares A = 1101 with B = 1100 (A3 and B3 are the most significant bits). Which statement is correct?",
+  "options_en": [
+   "The comparison is decided at bit A1/B1, and A > B",
+   "The comparison is decided at the least significant bit A0/B0, and A > B",
+   "The comparison is decided at the least significant bit A0/B0, and A < B",
+   "The two numbers are equal, so the A = B output is 1"
+  ],
+  "explain_en": "A3 = B3 = 1, A2 = B2 = 1 and A1 = B1 = 0, so the first three bit positions are identical. The first difference appears at the least significant bit, where A0 = 1 and B0 = 0, so the comparison is decided there and A > B; the A > B output is asserted.",
+  "examOnly": true
+ },
+ {
+  "id": "MK4-007",
+  "paper": "mk4",
+  "lecture": "L8",
+  "topic": "全减器",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "4 位全减器（由 4 个全减器级联而成，最低位的借位输入为 0）计算 X − Y，其中 X = 0011、Y = 0101。请把最终借位与 4 位差写成一个 5 位串 “B4 D3D2D1D0”，例如 1 1110。答案是 ______。",
+  "answers": [
+   "11110",
+   "1 1110",
+   "1,1110",
+   "B4=1, D=1110"
+  ],
+  "explain": "3 − 5 = −2，结果为负，说明必须向最高位之外借位，故 B4 = 1；−2 的 4 位补码是 1110，于是 5 位串为 1 1110。逐位验证：最低位 1−1−0 = 0 无借位；次低位 1−0−0 = 1；再下一位 0−1−0 需借位，输出 1 并向高位借 1；最高位 0−0−1 = 1 并继续借出，最终 B4 = 1、D3D2D1D0 = 1110。",
+  "ref": "L8 p021",
+  "stem_en": "A 4-bit subtractor built from four cascaded full subtractors (borrow-in of the LSB is 0) computes X − Y with X = 0011 and Y = 0101. Write the final borrow together with the 4-bit difference as one 5-bit string of the form B4 D3D2D1D0, for example 1 1110. The answer is ______.",
+  "answers_en": [
+   "11110",
+   "1 1110",
+   "1,1110",
+   "B4=1, D=1110"
+  ],
+  "explain_en": "3 − 5 = −2. The result is negative, so a borrow must come out of the most significant position: B4 = 1, and -2 is 1110 in 4-bit two's complement, giving the string 1 1110. Bit by bit: the LSB computes 1 − 1 − 0 = 0 with no borrow; the next bit 1 − 0 − 0 = 1; the next one 0 − 1 − 0 needs a borrow, outputs 1 and borrows from the position above; the MSB then computes 0 − 0 − 1 = 1 and passes a borrow out, leaving B4 = 1 and D3D2D1D0 = 1110.",
+  "examOnly": true
+ },
+ {
+  "id": "MK4-008",
+  "paper": "mk4",
+  "lecture": "L8",
+  "topic": "BCD 加法器",
+  "type": "mcq",
+  "difficulty": 4,
+  "stem": "两个 2 位 BCD 数相加：0100 0110（46）与 0011 0111（37），输入进位 Cin = 0。低位 4 位加法器先算 0110 + 0111，输出 K = 0、Z₈Z₄Z₂Z₁ = 1101。按 BCD 加法器的规则（低位校正产生的进位送入高位加法器）完成运算，结果的十位与个位（高 4 位 + 低 4 位）是：",
+  "options": [
+   "1000 0011（BCD 83）",
+   "1000 1101（未校正的二进制和）",
+   "0111 0011（BCD 73）",
+   "1001 0011（BCD 93）"
+  ],
+  "answer": 0,
+  "explain": "个位：0110 + 0111 = 1101（13），K = 0 但 Z₈Z₄ = 1，故校正信号 C = K + Z₈Z₄ + Z₈Z₂ = 1，需加 0110：1101 + 0110 = 1 0011，个位得 0011 并向十位送出进位 1。十位：0100 + 0011 + 1 = 1000（8），小于 10，无需校正，十位就是 1000。合并为 1000 0011 = BCD 83，与 46 + 37 = 83 相符；若忘记低位进位，十位会算成 0111（7），得到错误的 73。",
+  "ref": "L8 p036",
+  "stem_en": "Two 2-digit BCD numbers are added: 0100 0110 (46) and 0011 0111 (37), with input carry Cin = 0. The low-order 4-bit adder first computes 0110 + 0111 and outputs K = 0 and Z8Z4Z2Z1 = 1101. Following the BCD adder rules (the carry produced by the low-digit correction is fed into the high-order adder), the tens digit and the units digit (high 4 bits + low 4 bits) of the result are:",
+  "options_en": [
+   "1000 0011 (BCD 83)",
+   "1000 1101 (the uncorrected binary sum)",
+   "0111 0011 (BCD 73)",
+   "1001 0011 (BCD 93)"
+  ],
+  "explain_en": "Units digit: 0110 + 0111 = 1101 (13). Here K = 0 but Z8Z4 = 1, so the correction signal C = K + Z8Z4 + Z8Z2 = 1 and 0110 must be added: 1101 + 0110 = 1 0011. The units digit becomes 0011 and a carry of 1 passes to the tens adder. Tens digit: 0100 + 0011 + 1 = 1000 (8), which is below 10, so no correction is needed and the tens digit stays 1000. The result is 1000 0011 = BCD 83, matching 46 + 37 = 83; forgetting the low-digit carry would give 0111 for the tens digit and the wrong answer 73.",
+  "examOnly": true
+ },
+ {
+  "id": "MK4-009",
+  "paper": "mk4",
+  "lecture": "L8",
+  "topic": "数值比较器",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "4 位数值比较器中 (A > B) = A₃B₃' + x₃A₂B₂' + x₃x₂A₁B₁' + x₃x₂x₁A₀B₀'，其中 x_i 表示第 i 位相等（即 A_i 与 B_i 同或）。当 A = 1011、B = 1010 时，使 (A > B) = 1 的是哪一项？",
+  "options": [
+   "x₃A₂B₂'",
+   "A₃B₃'",
+   "x₃x₂A₁B₁'",
+   "x₃x₂x₁A₀B₀'"
+  ],
+  "answer": 3,
+  "explain": "A₃ = B₃ = 1，故 A₃B₃' = 0；A₂ = B₂ = 0、A₁ = B₁ = 1，故 x₃ = x₂ = x₁ = 1；最后一位 A₀ = 1、B₀ = 0，A₀B₀' = 1。因此只有第四项 x₃x₂x₁A₀B₀' 为 1，其余三项均为 0，输出 (A > B) = 1 —— 这正是「高位全部相等、最低位分出胜负」的情形。",
+  "ref": "L8 p039",
+  "stem_en": "In a 4-bit magnitude comparator, (A > B) = A3B3' + x3A2B2' + x3x2A1B1' + x3x2x1A0B0', where x_i means that bit i of A and B are equal (A_i XNOR B_i). With A = 1011 and B = 1010, which term makes (A > B) = 1?",
+  "options_en": [
+   "x3A2B2'",
+   "A3B3'",
+   "x3x2A1B1'",
+   "x3x2x1A0B0'"
+  ],
+  "explain_en": "A3 = B3 = 1, so A3B3' = 0. Bits 2 and 1 are also equal (A2 = B2 = 0, A1 = B1 = 1), so x3 = x2 = x1 = 1. At the last bit A0 = 1 and B0 = 0, hence A0B0' = 1. Only the fourth term x3x2x1A0B0' is 1 and all the others are 0, so (A > B) = 1 — the classic case where every higher bit is equal and the least significant bit decides.",
+  "examOnly": true
+ },
+ {
+  "id": "MK5-007",
+  "paper": "mk5",
+  "lecture": "L8",
+  "topic": "全减器",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "4 位全减器计算 A = 0110 减去 B = 1001，初始借位 B_in = 0。差 D₃D₂D₁D₀ 与最终借位 B_out 分别是：",
+  "options": [
+   "D = 1101，B_out = 1",
+   "D = 1101，B_out = 0",
+   "D = 0011，B_out = 1",
+   "D = 0011，B_out = 0"
+  ],
+  "answer": 0,
+  "explain": "0110（6）− 1001（9）= −3，必须向更高位借位，所以 B_out = 1；−3 的 4 位补码是 1101（0011 取反加 1）。逐位看：最低位 0−1 借位得 D₀ = 1；次低位 1−0−1 = 0；再高位 1−0 = 1；最高位 0−1 借位得 D₃ = 1，并产生最终借位。0011 表示 +3，符号相反。",
+  "ref": "L8 p019",
+  "stem_en": "A 4-bit full subtractor computes A = 0110 minus B = 1001 with an initial borrow B_in = 0. The difference D3D2D1D0 and the final borrow B_out are:",
+  "options_en": [
+   "D = 1101, B_out = 1",
+   "D = 1101, B_out = 0",
+   "D = 0011, B_out = 1",
+   "D = 0011, B_out = 0"
+  ],
+  "explain_en": "0110 (6) − 1001 (9) = −3, so a borrow from the next higher position is needed and B_out = 1. The 4-bit two's-complement code of −3 is 1101 (invert 0011 and add 1). Bit by bit: the LSB 0−1 borrows to give D0 = 1; 1−0−1 = 0; 1−0 = 1; and 0−1 borrows to give D3 = 1 and the final borrow. 0011 would be +3.",
+  "examOnly": true
+ },
+ {
+  "id": "MK5-008",
+  "paper": "mk5",
+  "lecture": "L8",
+  "topic": "BCD 加法器",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "用 BCD 加法器求 5 + 9：两个 BCD 输入为 0101 与 1001，进位输入为 0。第一个 4 位加法器输出 K = 0、二进制和 Z₈Z₄Z₂Z₁ = 1110。校正后的 BCD 进位 C 与和 S₈S₄S₂S₁ 是：",
+  "options": [
+   "C = 0，S = 1110",
+   "C = 1，S = 1110",
+   "C = 0，S = 0100",
+   "C = 1，S = 0100"
+  ],
+  "answer": 3,
+  "explain": "1110 等于 14，≥ 10，不是合法 BCD 码，必须加 0110 校正：1110 + 0110 = 1 0100，所以 C = 1、S = 0100，即十进制的 14。用校正条件核对：C = K + Z₈Z₄ + Z₈Z₂ = 0 + 1·1 + 1·1 = 1。",
+  "ref": "L8 p035",
+  "stem_en": "A BCD adder is used to add 5 and 9. The BCD inputs are 0101 and 1001 with carry-in 0. The first 4-bit adder outputs K = 0 and the binary sum Z8Z4Z2Z1 = 1110. After correction, the BCD carry C and sum S8S4S2S1 are:",
+  "options_en": [
+   "C = 0, S = 1110",
+   "C = 1, S = 1110",
+   "C = 0, S = 0100",
+   "C = 1, S = 0100"
+  ],
+  "explain_en": "1110 is 14, which is ≥ 10 and therefore not a legal BCD code, so 0110 must be added: 1110 + 0110 = 1 0100, giving C = 1 and S = 0100, i.e. the decimal digits 1 and 4. The correction condition agrees: C = K + Z8Z4 + Z8Z2 = 0 + 1·1 + 1·1 = 1.",
+  "examOnly": true
+ },
+ {
+  "id": "MK5-009",
+  "paper": "mk5",
+  "lecture": "L8",
+  "topic": "比较器",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "下列哪一对 4 位二进制数，按无符号数比较与按 4 位补码比较会得到相反的大小关系？",
+  "options": [
+   "0011 与 0101",
+   "1100 与 1111",
+   "1010 与 0101",
+   "1000 与 1001"
+  ],
+  "answer": 2,
+  "explain": "1010 按无符号数是 10、按补码是 −6；0101 分别是 5 与 +5。无符号比较得 10 > 5，补码比较得 −6 < +5，大小关系相反，所以这一对符合要求。其余三对在两种解释下关系相同：0011/0101 都是 3 < 5；1100/1111 无符号 12 < 15、补码 −4 < −1；1000/1001 无符号 8 < 9、补码 −8 < −7。",
+  "ref": "L8 p038",
+  "stem_en": "For which pair of 4-bit patterns do unsigned comparison and 4-bit two's-complement comparison give opposite results?",
+  "options_en": [
+   "0011 and 0101",
+   "1100 and 1111",
+   "1010 and 0101",
+   "1000 and 1001"
+  ],
+  "explain_en": "1010 is 10 unsigned but −6 in two's complement, while 0101 is 5 under both interpretations. Unsigned comparison gives 10 > 5, whereas two's-complement comparison gives −6 < +5 — the two relations are opposite, so this pair is the answer. The other three pairs agree under both interpretations: 0011/0101 are 3 < 5; 1100/1111 are 12 < 15 unsigned and −4 < −1 signed; 1000/1001 are 8 < 9 unsigned and −8 < −7 signed.",
+  "examOnly": true
+ },
+ {
+  "id": "MK6-007",
+  "paper": "mk6",
+  "lecture": "L8",
+  "topic": "全减器",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "全减器计算 X − Y − Z（Z 为借位输入）。当 X = 1、Y = 1、Z = 1 时，差输出 D 与借位输出 B 分别是：",
+  "options": [
+   "D = 1，B = 1",
+   "D = 0，B = 1",
+   "D = 1，B = 0",
+   "D = 0，B = 0"
+  ],
+  "answer": 0,
+  "explain": "1 − 1 − 1 = −1，本位写 1 并向高位借 1，所以 D = 1、B = 1。用公式核对：D = X⊕Y⊕Z = 1⊕1⊕1 = 1；B = X'Y + X'Z + YZ = 0 + 0 + 1 = 1。",
+  "ref": "L8 p019",
+  "stem_en": "A full subtractor computes X − Y − Z, where Z is the borrow input. With X = 1, Y = 1 and Z = 1, the difference output D and the borrow output B are:",
+  "options_en": [
+   "D = 1, B = 1",
+   "D = 0, B = 1",
+   "D = 1, B = 0",
+   "D = 0, B = 0"
+  ],
+  "explain_en": "1 − 1 − 1 = −1, so the result digit is 1 and 1 is borrowed from the next higher position: D = 1 and B = 1. The formulas agree: D = X⊕Y⊕Z = 1⊕1⊕1 = 1 and B = X'Y + X'Z + YZ = 0 + 0 + 1 = 1.",
+  "examOnly": true
+ },
+ {
+  "id": "MK6-008",
+  "paper": "mk6",
+  "lecture": "L8",
+  "topic": "BCD 加法器",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "一个 BCD 加法器把十进制数字 6 与 7 相加，两个 BCD 码分别为 0110 与 0111，输入进位为 0。经过校正后，BCD 进位 C 与四位和 S8S4S2S1 分别是 ______（按“C,S”格式填写，例如 1,0011）。",
+  "answers": [
+   "1,0011",
+   "1, 0011",
+   "1 0011",
+   "C=1, S=0011",
+   "C = 1, S = 0011",
+   "1,0011（即 0001 0011）"
+  ],
+  "explain": "第一个 4 位加法器给出 0110 + 0111 = 1101（十进制 13），即 K = 0、Z8Z4Z2Z1 = 1101。1101 不是合法 BCD 码，校正条件 C = K + Z8Z4 + Z8Z2 = 0 + 1·1 + 1·0 = 1；再加 0110：1101 + 0110 = 1 0011，所以 C = 1、S = 0011（BCD 的 13 = 0001 0011）。",
+  "ref": "L8 p035",
+  "stem_en": "A BCD adder adds the decimal digits 6 and 7, supplied as the BCD codes 0110 and 0111, with input carry 0. After correction, the BCD carry C and the four sum bits S8S4S2S1 are ______ (write them as “C,S”, for example 1,0011).",
+  "answers_en": [
+   "1,0011",
+   "1, 0011",
+   "1 0011",
+   "C=1, S=0011",
+   "C = 1, S = 0011",
+   "1,0011 (that is, 0001 0011)"
+  ],
+  "explain_en": "The first 4-bit adder produces 0110 + 0111 = 1101 (decimal 13), so K = 0 and Z8Z4Z2Z1 = 1101. The value 1101 is not a legal BCD code, and the correction condition gives C = K + Z8Z4 + Z8Z2 = 0 + 1·1 + 1·0 = 1. Adding 0110 gives 1101 + 0110 = 1 0011, so C = 1 and S = 0011 (BCD 13 = 0001 0011).",
+  "examOnly": true
+ },
+ {
+  "id": "MK6-009",
+  "paper": "mk6",
+  "lecture": "L8",
+  "topic": "比较器",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "在 4 位数值比较器中，(A > B) = A3B3' + x3A2B2' + x3x2A1B1' + x3x2x1A0B0'，其中 x_i = A_iB_i + A_i'B_i'。若 A3 = B3、A2 = 1、B2 = 0，则 (A > B) 中取值为 1 的乘积项是：",
+  "options": [
+   "A3B3'",
+   "x3A2B2'",
+   "x3x2A1B1'",
+   "x3x2x1A0B0'"
+  ],
+  "answer": 1,
+  "explain": "x_i = 1 表示第 i 位相等（同或）。A3 = B3 使 x3 = 1，而 A2 = 1、B2 = 0 使 A2B2' = 1，所以 x3A2B2' = 1，比较在 A2 这一位就分出 A > B，不再看低位。A3B3' 因 A3 = B3 而为 0；后两项都含 x2，而 x2 = 0（A2 ≠ B2），所以也为 0。",
+  "ref": "L8 p039",
+  "stem_en": "In a 4-bit magnitude comparator, (A > B) = A3B3' + x3A2B2' + x3x2A1B1' + x3x2x1A0B0', where x_i = A_iB_i + A_i'B_i'. If A3 = B3, A2 = 1 and B2 = 0, which product term in (A > B) is equal to 1?",
+  "options_en": [
+   "A3B3'",
+   "x3A2B2'",
+   "x3x2A1B1'",
+   "x3x2x1A0B0'"
+  ],
+  "explain_en": "x_i = 1 means that bit i is equal (XNOR). A3 = B3 makes x3 = 1, and A2 = 1 with B2 = 0 makes A2B2' = 1, so the term x3A2B2' = 1: the comparison is decided at bit 2 and the lower bits are irrelevant. A3B3' is 0 because A3 = B3, and both remaining terms contain x2, which is 0 since A2 ≠ B2.",
+  "examOnly": true
+ },
+ {
+  "id": "Y16S1-010",
+  "paper": "final2016s1",
+  "lecture": "L8",
+  "topic": "并行加法器",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "4 位并行加法器：X1、Y1 是最低位，Σ1 是最低位和，Σ5 是最高位进位输出。当输入 X4X3X2X1 = 1001、Y4Y3Y2Y1 = 0001 时，输出 Σ5Σ4Σ3Σ2Σ1 = ______。",
+  "answers": [
+   "01010",
+   "0 1 0 1 0"
+  ],
+  "explain": "X = 1001₂ = 9，Y = 0001₂ = 1，和 = 10 = 01010₂（5 位），所以 Σ5=0、Σ4=1、Σ3=0、Σ2=1、Σ1=0。",
+  "ref": "2016S1 Q4 第1行",
+  "stem_en": "In a 4-bit parallel adder, X1 and Y1 are the least significant bits, Σ1 is the least significant sum bit and Σ5 is the final carry out. For X4X3X2X1 = 1001 and Y4Y3Y2Y1 = 0001, the output Σ5Σ4Σ3Σ2Σ1 = ______.",
+  "answers_en": [
+   "01010"
+  ],
+  "explain_en": "X = 1001₂ = 9 and Y = 0001₂ = 1, so the sum is 10 = 01010₂ (5 bits): Σ5=0, Σ4=1, Σ3=0, Σ2=1, Σ1=0.",
+  "examOnly": true
+ },
+ {
+  "id": "Y16S1-011",
+  "paper": "final2016s1",
+  "lecture": "L8",
+  "topic": "并行加法器",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "同一 4 位并行加法器，当 X4X3X2X1 = 1010、Y4Y3Y2Y1 = 1101 时，输出 Σ5Σ4Σ3Σ2Σ1 = ______。",
+  "answers": [
+   "10111",
+   "1 0 1 1 1"
+  ],
+  "explain": "X = 1010₂ = 10，Y = 1101₂ = 13，和 = 23 = 10111₂（5 位）：Σ5=1、Σ4=0、Σ3=1、Σ2=1、Σ1=1。",
+  "ref": "2016S1 Q4 第2行",
+  "stem_en": "For the same 4-bit parallel adder, with X4X3X2X1 = 1010 and Y4Y3Y2Y1 = 1101, the output Σ5Σ4Σ3Σ2Σ1 = ______.",
+  "answers_en": [
+   "10111"
+  ],
+  "explain_en": "X = 1010₂ = 10 and Y = 1101₂ = 13, so the sum is 23 = 10111₂ (5 bits): Σ5=1, Σ4=0, Σ3=1, Σ2=1, Σ1=1.",
+  "examOnly": true
+ },
+ {
+  "id": "Y16S1-012",
+  "paper": "final2016s1",
+  "lecture": "L8",
+  "topic": "并行加法器",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "同一 4 位并行加法器，当 X4X3X2X1 = 0010、Y4Y3Y2Y1 = 0011 时，输出 Σ5Σ4Σ3Σ2Σ1 = ______。",
+  "answers": [
+   "00101",
+   "0 0 1 0 1"
+  ],
+  "explain": "X = 0010₂ = 2，Y = 0011₂ = 3，和 = 5 = 00101₂（5 位）：Σ5=0、Σ4=0、Σ3=1、Σ2=0、Σ1=1。",
+  "ref": "2016S1 Q4 第3行",
+  "stem_en": "For the same 4-bit parallel adder, with X4X3X2X1 = 0010 and Y4Y3Y2Y1 = 0011, the output Σ5Σ4Σ3Σ2Σ1 = ______.",
+  "answers_en": [
+   "00101"
+  ],
+  "explain_en": "X = 0010₂ = 2 and Y = 0011₂ = 3, so the sum is 5 = 00101₂ (5 bits): Σ5=0, Σ4=0, Σ3=1, Σ2=0, Σ1=1.",
+  "examOnly": true
+ },
+ {
+  "id": "Y16S1-013",
+  "paper": "final2016s1",
+  "lecture": "L8",
+  "topic": "并行加法器",
+  "type": "fill",
+  "difficulty": 4,
+  "stem": "同一 4 位并行加法器，当 X4X3X2X1 = 1011、Y4Y3Y2Y1 = 0111 时，输出 Σ5Σ4Σ3Σ2Σ1 = ______。",
+  "answers": [
+   "10010",
+   "1 0 0 1 0"
+  ],
+  "explain": "X = 1011₂ = 11，Y = 0111₂ = 7，和 = 18 = 10010₂（5 位）：Σ5=1、Σ4=0、Σ3=0、Σ2=1、Σ1=0。注意 4 位加法器的和位 Σ4Σ3Σ2Σ1 只能表示低 4 位，第 5 位必须由 Σ5 给出。",
+  "ref": "2016S1 Q4 第4行",
+  "stem_en": "For the same 4-bit parallel adder, with X4X3X2X1 = 1011 and Y4Y3Y2Y1 = 0111, the output Σ5Σ4Σ3Σ2Σ1 = ______.",
+  "answers_en": [
+   "10010"
+  ],
+  "explain_en": "X = 1011₂ = 11 and Y = 0111₂ = 7, so the sum is 18 = 10010₂ (5 bits): Σ5=1, Σ4=0, Σ3=0, Σ2=1, Σ1=0. The four sum bits hold only the low nibble; the fifth bit must come from Σ5.",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S2-007",
+  "paper": "final2017s2",
+  "lecture": "L8",
+  "topic": "锁存器与触发器",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "latch（锁存器）与 flip-flop（触发器）的主要区别是什么？",
+  "explain": "latch 是电平敏感器件：使能有效（透明）时 Q 跟随 D；flip-flop 在时钟边沿（上升沿或下降沿）才采样并更新，一个时钟周期内输出保持不变。二者都是时序器件（都能存 1 位）。",
+  "ref": "2017S2 Q3(a)",
+  "stem_en": "What is the main difference between a latch and a flip-flop?",
+  "explain_en": "A latch is level-sensitive: while enabled (transparent) Q follows D. A flip-flop samples and updates only on a clock edge and holds its value for the rest of the period. Both are sequential devices and both store one bit.",
+  "options": [
+   "latch 是电平触发（使能电平有效期间输出随输入变化），flip-flop 是边沿触发（只在时钟边沿更新）",
+   "latch 只能存 1 位，flip-flop 可以存多位",
+   "latch 属于组合逻辑电路，flip-flop 属于时序逻辑电路",
+   "二者完全相同，只是名称不同"
+  ],
+  "options_en": [
+   "A latch is level-triggered (output follows the input while the enable level is active); a flip-flop is edge-triggered (it updates only on a clock edge)",
+   "A latch stores 1 bit while a flip-flop stores many bits",
+   "A latch is a combinational circuit while a flip-flop is a sequential circuit",
+   "They are identical, only the names differ"
+  ],
+  "answer": 0,
+  "examOnly": true
+ },
+ {
+  "id": "Y17S2-008",
+  "paper": "final2017s2",
+  "lecture": "L8",
+  "topic": "D触发器",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "对于正边沿触发（上升沿触发）的 D flip-flop，在时钟上升沿到来之后，输出 Q 等于什么（用输入表示）？",
+  "answers": [
+   "D",
+   "D的值",
+   "the value of D"
+  ],
+  "explain": "正边沿 D 触发器在时钟上升沿采样 D 并送到 Q，故边沿后 Q = D；两次边沿之间 Q 保持不变（与 D 的变化无关）。",
+  "ref": "2017S2 Q3(b)",
+  "stem_en": "For a positive-edge-triggered D flip-flop, what does the output Q become immediately after a rising clock edge (in terms of the inputs)?",
+  "answers_en": [
+   "D",
+   "the value of D"
+  ],
+  "explain_en": "A positive-edge-triggered D flip-flop samples D on the rising edge and transfers it to Q, so after the edge Q = D; between edges Q holds its value regardless of D.",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S2-013",
+  "paper": "final2017s2",
+  "lecture": "L8",
+  "topic": "SR锁存器",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "对于由 NOR 门构成、S 与 R 均为高电平有效的 SR 锁存器（S=set，R=reset），当 S=1、R=0 时，输出 Q 等于多少？",
+  "answers": [
+   "1",
+   "1（置位）",
+   "高电平"
+  ],
+  "explain": "S=1、R=0 使 NOR 锁存器置位：Q=1、Q̅=0。之后若 S 回到 0 且 R 仍为 0，Q 保持 1。",
+  "ref": "2017S2 Q5",
+  "stem_en": "For a NOR-based SR latch with active-high S and R (S = set, R = reset), what is Q when S=1 and R=0?",
+  "answers_en": [
+   "1",
+   "1 (set)",
+   "HIGH"
+  ],
+  "explain_en": "S=1, R=0 sets the NOR latch: Q=1 and Q̅=0. If S then returns to 0 with R still 0, Q holds 1.",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S2-014",
+  "paper": "final2017s2",
+  "lecture": "L8",
+  "topic": "SR锁存器",
+  "type": "tf",
+  "difficulty": 2,
+  "stem": "对于由 NOR 门构成的 SR 锁存器，S=1、R=1 是一种正常有效的输入组合，能稳定地把 Q 置为 0、Q̅ 置为 1。",
+  "explain": "S=1、R=1 是禁止（无效）组合：两个 NOR 门输出同时为 0，破坏 Q 与 Q̅ 互补，且当 S、R 同时回到 0 时输出不确定（竞争），因此不应使用。",
+  "ref": "2017S2 Q5",
+  "stem_en": "For a NOR-based SR latch, S=1 with R=1 is a normal, valid input combination that reliably sets Q=0 and Q̅=1.",
+  "explain_en": "S=1, R=1 is the forbidden (invalid) combination: both NOR outputs become 0, so Q and Q̅ are no longer complements, and when S and R return to 0 simultaneously the next state is indeterminate (race).",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "examOnly": true
+ },
+ {
+  "id": "Y18S1-012",
+  "paper": "final2018s1",
+  "lecture": "L8",
+  "topic": "状态表",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "给定状态表（当前状态 ABC → 次态 A*B*C*）：000→xxx，001→111，010→110，011→xxx，100→xxx，101→010，110→001，111→101。当前状态为 101 时，次态 A*B*C* 是什么？",
+  "answers": [
+   "010",
+   "0 1 0",
+   "010₂"
+  ],
+  "explain": "查表：当前状态 101 对应的次态为 0 1 0，即 A*=0、B*=1、C*=0。",
+  "ref": "2018S1 Q6",
+  "stem_en": "Given the state table (current state ABC → next state A*B*C*): 000→xxx, 001→111, 010→110, 011→xxx, 100→xxx, 101→010, 110→001, 111→101. What is the next state A*B*C* of current state 101?",
+  "answers_en": [
+   "010",
+   "0 1 0"
+  ],
+  "explain_en": "From the table the row for current state 101 has next state 0 1 0, i.e. A*=0, B*=1, C*=0.",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S1-013",
+  "paper": "final2018s1",
+  "lecture": "L8",
+  "topic": "JK触发器激励",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "同一状态表（000→xxx，001→111，010→110，011→xxx，100→xxx，101→010，110→001，111→101）中，当前状态 010 的次态为 110。用 JK 触发器激励表求 A 触发器的 J_A 与 K_A。",
+  "answers": [
+   "J_A=1, K_A=x",
+   "JA=1, KA=x",
+   "JA=1,KA=x",
+   "1, x"
+  ],
+  "explain": "当前状态 010 中 A = 0，次态 110 中 A* = 1，即 0→1。JK 激励表要求 0→1 时 J = 1、K = x（K 取任意值，通常记为无关项）。",
+  "ref": "2018S1 Q6(a)",
+  "stem_en": "In the same state table (000→xxx, 001→111, 010→110, 011→xxx, 100→xxx, 101→010, 110→001, 111→101), current state 010 goes to next state 110. Using the JK excitation table, give J_A and K_A of flip-flop A.",
+  "answers_en": [
+   "J_A=1, K_A=x",
+   "JA=1, KA=x",
+   "1, x"
+  ],
+  "explain_en": "In current state 010 A = 0 and in next state 110 A* = 1, a 0→1 transition. The JK excitation table requires J = 1 and K = x (don't care) for 0→1.",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S1-014",
+  "paper": "final2018s1",
+  "lecture": "L8",
+  "topic": "状态图",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "同一状态表（000→xxx，001→111，010→110，011→xxx，100→xxx，101→010，110→001，111→101）。画出完整状态图后，主循环包含多少个状态？",
+  "explain": "沿转移链 001→111→101→010→110→001 构成闭环，共 5 个状态；000、011、100 的次态为无关项，可视为循环外的状态。",
+  "ref": "2018S1 Q6(c)",
+  "stem_en": "For the same state table (000→xxx, 001→111, 010→110, 011→xxx, 100→xxx, 101→010, 110→001, 111→101), after drawing the full state diagram, how many states does the main cycle contain?",
+  "explain_en": "The transitions 001→111→101→010→110→001 form a closed loop of 5 states; 000, 011 and 100 have don't-care next states and lie outside the loop.",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "8"
+  ],
+  "options_en": [
+   "3",
+   "4",
+   "5",
+   "8"
+  ],
+  "answer": 2,
+  "examOnly": true
+ },
+ {
+  "id": "Y18S2-011",
+  "paper": "final2018s2",
+  "lecture": "L8",
+  "topic": "全加器",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "用两个半加器搭一个全加器：第一个半加器把 A、B 相加，得到和 S1 与进位 C1；第二个半加器把 S1 与 C_in 相加，得到和 S 与进位 C2。全加器的和输出 S = ______（用 A、B、C_in 表示）。",
+  "answers": [
+   "A⊕B⊕Cin",
+   "(A⊕B)⊕Cin",
+   "A XOR B XOR Cin",
+   "A^B^Cin"
+  ],
+  "explain": "第一个半加器：S1 = A ⊕ B，C1 = AB；第二个半加器：S = S1 ⊕ C_in = (A ⊕ B) ⊕ C_in = A ⊕ B ⊕ C_in，C2 = S1·C_in = (A ⊕ B)C_in。全加器的进位输出 C_out = C1 + C2 = AB + (A ⊕ B)C_in。S 为 1 当且仅当三个输入中 1 的个数是奇数。",
+  "ref": "2018S2 Q5(a)",
+  "stem_en": "A full adder is built from two half adders: the first adds A and B producing sum S1 and carry C1, the second adds S1 and C_in producing sum S and carry C2. The sum output of the full adder is S = ______ (in terms of A, B and C_in).",
+  "answers_en": [
+   "A⊕B⊕Cin",
+   "(A⊕B)⊕Cin",
+   "A XOR B XOR Cin",
+   "A^B^Cin"
+  ],
+  "explain_en": "The first half adder gives S1 = A ⊕ B and C1 = AB; the second gives S = S1 ⊕ C_in = (A ⊕ B) ⊕ C_in = A ⊕ B ⊕ C_in, with C2 = S1·C_in = (A ⊕ B)C_in. The carry output is C_out = C1 + C2 = AB + (A ⊕ B)C_in. S is 1 exactly when the number of 1s among the three inputs is odd.",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S2-012",
+  "paper": "final2018s2",
+  "lecture": "L8",
+  "topic": "加法器级联",
+  "type": "tf",
+  "difficulty": 3,
+  "stem": "用两块 4 位行波进位加法器搭成 8 位加法器时，低 4 位的进位输出（第 5 位）接到高 4 位的进位输入，最高位块产生的第 9 位进位可以丢弃。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": 0,
+  "explain": "每个 4 位加法器有两个 4 位输入、一个 4 位和输出和一个进位输出（共 5 位输出）。级联时低位块的 C_out 直接作为高位块的 C_in，8 位结果由两个 4 位和拼接而成；第 9 位进位只在无符号溢出时才有意义，题目要求忽略它。所以该说法正确。",
+  "ref": "2018S2 Q5(b)",
+  "stem_en": "When two 4-bit ripple-carry adders are cascaded into an 8-bit adder, the carry output of the low 4-bit block (bit 5) feeds the carry input of the high 4-bit block, and the 9th carry produced by the high block may be discarded.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "Each 4-bit adder has two 4-bit inputs, a 4-bit sum and a carry output (five output bits in total). In a cascade the C_out of the lower block becomes the C_in of the upper block, and the 8-bit result is the concatenation of the two 4-bit sums; the 9th carry matters only as an unsigned overflow flag and the question asks to ignore it. The statement is therefore true.",
+  "examOnly": true
+ },
+ {
   "id": "F20-010",
   "lecture": "L9",
   "topic": "T 触发器",
@@ -11976,5 +14604,1257 @@ window.QUESTION_BANK = [
   "explain_en": "Counting up, the next state after 010 is 110: a goes 0 → 1 while b stays 1 and c stays 0. A JK flip-flop needs J = 1 for the 0 → 1 transition and K is a don't care (X), so (J_a, K_a) = (1, X); (X, 1) would be the 1 → 0 (clear) transition.",
   "examOnly": true,
   "paper": "mk2"
+ },
+ {
+  "id": "MK3-005",
+  "paper": "mk3",
+  "lecture": "L9",
+  "topic": "移位寄存器",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "一个 8 位右移寄存器初值为 1011 0010，串行输入端在每个时钟周期输入 1。经过 3 个时钟周期后，寄存器中的值是 ______（填 8 位二进制）。",
+  "answers": [
+   "11110110",
+   "1111 0110",
+   "11110110₂",
+   "1111 0110₂"
+  ],
+  "explain": "每来一个时钟，寄存器右移一位，最低位被移出丢弃，串行输入的 1 进入最高位：1011 0010 → 1101 1001 → 1110 1100 → 1111 0110。",
+  "ref": "L9 p022",
+  "stem_en": "An 8-bit right-shift register initially holds 1011 0010, and its serial input is 1 during every clock cycle. After three clock cycles, the register contents are ______ (give all 8 bits).",
+  "answers_en": [
+   "11110110",
+   "1111 0110",
+   "11110110 (binary)"
+  ],
+  "explain_en": "Each clock shifts the register one place to the right, discards the least significant bit and shifts the serial input 1 into the most significant bit: 1011 0010 → 1101 1001 → 1110 1100 → 1111 0110.",
+  "examOnly": true
+ },
+ {
+  "id": "MK3-006",
+  "paper": "mk3",
+  "lecture": "L9",
+  "topic": "移位与循环",
+  "type": "mcq",
+  "difficulty": 4,
+  "stem": "一个 8 位寄存器的内容为 1001 1101。设 R 为循环右移 2 次的结果，L 为逻辑右移 2 位的结果，A 为按 8 位补码解释时算术右移 2 位的结果。下列 (R, L, A) 正确的是：",
+  "options": [
+   "(0110 0111, 0010 0111, 0010 0111)",
+   "(0110 0111, 0010 0111, 1110 0111)",
+   "(1110 0111, 0010 0111, 1110 0111)",
+   "(0110 0111, 1110 0111, 1110 0111)"
+  ],
+  "answer": 1,
+  "explain": "循环右移把移出的低 2 位 01 补回最高位，得 0110 0111；逻辑右移高位补 00，得 0010 0111；算术右移复制符号位 1，得 1110 0111。三者只在最高的两位上不同。",
+  "ref": "L9 p021",
+  "stem_en": "An 8-bit register holds 1001 1101. Let R be the result of rotating it right twice, L the result of a logical right shift by two positions, and A the result of an arithmetic right shift by two positions when the register is interpreted as an 8-bit two's-complement number. Which (R, L, A) is correct?",
+  "options_en": [
+   "(0110 0111, 0010 0111, 0010 0111)",
+   "(0110 0111, 0010 0111, 1110 0111)",
+   "(1110 0111, 0010 0111, 1110 0111)",
+   "(0110 0111, 1110 0111, 1110 0111)"
+  ],
+  "explain_en": "Rotating right twice moves the two bits shifted out of the low end (01) back to the top, giving 0110 0111. A logical shift fills the top with 00, giving 0010 0111. An arithmetic shift replicates the sign bit 1, giving 1110 0111. The three results differ only in their two most significant bits.",
+  "examOnly": true
+ },
+ {
+  "id": "MK3-010",
+  "paper": "mk3",
+  "lecture": "L9",
+  "topic": "SR 锁存器",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "高电平有效的 NOR 门 SR 锁存器初始 Q = 0。依次施加下列输入，每步保持足够长时间：① S=1、R=0；② S=0、R=0；③ S=0、R=1；④ S=0、R=0。第④步之后 Q 的值是：",
+  "options": [
+   "1",
+   "不确定，取决于第①步之前的输入",
+   "0",
+   "Q 与 Q' 同时为 0"
+  ],
+  "answer": 2,
+  "explain": "第①步 S = 1 使 Q 置 1；第②步 S = R = 0 保持不变，Q 仍为 1；第③步 R = 1 使 Q 复位为 0；第④步又保持，所以 Q = 0。两个“保持”步骤说明锁存器能记住之前的状态。",
+  "ref": "L9 p011",
+  "stem_en": "An active-high NOR-gate SR latch is initially reset with Q = 0. The following inputs are applied in order, each held long enough for the latch to settle: (1) S = 1, R = 0; (2) S = 0, R = 0; (3) S = 0, R = 1; (4) S = 0, R = 0. What is Q after step (4)?",
+  "options_en": [
+   "1",
+   "Undefined; it depends on the input before step (1)",
+   "0",
+   "Q and Q' are both 0"
+  ],
+  "explain_en": "Step 1 sets Q to 1; step 2 holds it at 1 because S = R = 0; step 3 resets Q to 0; step 4 holds it at 0. The two hold steps show that the latch remembers the state established by the previous input.",
+  "examOnly": true
+ },
+ {
+  "id": "MK3-011",
+  "paper": "mk3",
+  "lecture": "L9",
+  "topic": "JK 触发器",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "某 JK 触发器初态 Q = 0。时钟有效沿依次到来时，输入 (J,K) 依次为 (1,0)、(0,0)、(1,1)、(0,1)。第 4 个有效沿之后 Q = ______（填 0 或 1）。",
+  "answers": [
+   "0",
+   "Q=0",
+   "Q = 0"
+  ],
+  "explain": "四个有效沿把 JK 的四种模式都走了一遍：(J,K) = (1,0) 置位，Q 由 0 变 1；(0,0) 保持，Q 仍为 1；(1,1) 翻转，Q 由 1 变 0；(0,1) 复位，Q 保持 0。所以状态序列是 0 → 1 → 1 → 0 → 0，第 4 个沿之后 Q = 0。",
+  "ref": "L9 p024",
+  "stem_en": "A JK flip-flop is initially in state Q = 0. At successive active clock edges the (J,K) inputs are (1,0), (0,0), (1,1) and (0,1). After the fourth active edge, Q = ______ (give 0 or 1).",
+  "answers_en": [
+   "0",
+   "Q=0",
+   "Q = 0"
+  ],
+  "explain_en": "The four active edges exercise all four JK modes: (1,0) sets Q from 0 to 1; (0,0) holds it at 1; (1,1) toggles it from 1 to 0; (0,1) resets it and keeps it at 0. The state sequence is 0 → 1 → 1 → 0 → 0, so Q = 0 after the fourth edge.",
+  "examOnly": true
+ },
+ {
+  "id": "MK3-012",
+  "paper": "mk3",
+  "lecture": "L9",
+  "topic": "T 触发器",
+  "type": "tf",
+  "difficulty": 2,
+  "stem": "把 T 触发器接成 T = 1，并输入 16 kHz 的时钟，则 Q 端输出 8 kHz 的方波。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": 0,
+  "explain": "T = 1 时触发器在每个时钟有效沿都翻转。Q 完成一个完整周期需要两个时钟周期，因此输出频率为 16 kHz ÷ 2 = 8 kHz，占空比为 50%。",
+  "ref": "L9 p026",
+  "stem_en": "A T flip-flop is connected with T = 1 and driven by a 16 kHz clock. Its Q output is an 8 kHz square wave.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "With T = 1 the flip-flop toggles at every active clock edge. One complete output period therefore takes two clock periods, so the output frequency is 16 kHz / 2 = 8 kHz with a 50% duty cycle.",
+  "examOnly": true
+ },
+ {
+  "id": "MK3-013",
+  "paper": "mk3",
+  "lecture": "L9",
+  "topic": "格雷码",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "某 5 位格雷码计数器内部按二进制计数值 10110 计数，输出由二进制码转换为格雷码。此时输出的 5 位格雷码是 ______。",
+  "answers": [
+   "11101",
+   "1 1101",
+   "11101₂"
+  ],
+  "explain": "二进制转格雷码时最高位不变，其余各位等于相邻两位二进制位的异或：G4 = B4 = 1；G3 = B4 ⊕ B3 = 1 ⊕ 0 = 1；G2 = B3 ⊕ B2 = 0 ⊕ 1 = 1；G1 = B2 ⊕ B1 = 1 ⊕ 1 = 0；G0 = B1 ⊕ B0 = 1 ⊕ 0 = 1，所以输出为 11101。",
+  "ref": "L9 p053",
+  "stem_en": "A 5-bit Gray-code counter has the internal binary count 10110, and its output is obtained by binary-to-Gray conversion. What 5-bit Gray code does it output?",
+  "answers_en": [
+   "11101",
+   "1 1101",
+   "11101 (binary)"
+  ],
+  "explain_en": "In binary-to-Gray conversion the most significant bit is unchanged, and every other Gray bit is the XOR of two adjacent binary bits: G4 = B4 = 1; G3 = B4 ⊕ B3 = 1 ⊕ 0 = 1; G2 = B3 ⊕ B2 = 0 ⊕ 1 = 1; G1 = B2 ⊕ B1 = 1 ⊕ 1 = 0; G0 = B1 ⊕ B0 = 1 ⊕ 0 = 1. The output is therefore 11101.",
+  "examOnly": true
+ },
+ {
+  "id": "MK3-014",
+  "paper": "mk3",
+  "lecture": "L9",
+  "topic": "计数器",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "一个 3 位二进制计数器从 000 开始计数，每当计数值达到 110 时异步清零回到 000。经过 8 个时钟脉冲后，计数器的状态是：",
+  "options": [
+   "010",
+   "011",
+   "101",
+   "110"
+  ],
+  "answer": 0,
+  "explain": "异步清零使 110 只成为一个短暂的过渡状态，计数器实际在 000–101 这 6 个状态中循环，模为 6。8 mod 6 = 2，所以经过 8 个脉冲后的状态是 010（序列：000、001、010、011、100、101、000、001、010）。",
+  "ref": "L9 p053",
+  "stem_en": "A 3-bit binary counter starts at 000 and is asynchronously cleared to 000 whenever its count reaches 110. After eight clock pulses, the counter state is:",
+  "options_en": [
+   "010",
+   "011",
+   "101",
+   "110"
+  ],
+  "explain_en": "The asynchronous clear makes 110 only a brief transient state, so the counter actually cycles through the six states 000 to 101 and has a modulus of 6. Since 8 mod 6 = 2, the state after eight pulses is 010 (sequence: 000, 001, 010, 011, 100, 101, 000, 001, 010).",
+  "examOnly": true
+ },
+ {
+  "id": "MK4-005",
+  "paper": "mk4",
+  "lecture": "L9",
+  "topic": "循环移位",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "一个 8 位寄存器当前存放 0110 1101。连续执行 3 次循环左移（rotate left）后，寄存器中的值是 ______（填 8 位二进制）。",
+  "answers": [
+   "01101011",
+   "0110 1011",
+   "01101011₂"
+  ],
+  "explain": "循环左移每移一位都把最高位移入最低位：0110 1101 → 1101 1010 → 1011 0101 → 0110 1011。三位一组写出即为 0110 1011，信息没有丢失（与逻辑左移不同，被移出的位不会丢掉）。",
+  "ref": "L9 p022",
+  "stem_en": "An 8-bit register currently holds 0110 1101. After three rotate-left operations its contents are ______ (give all 8 bits).",
+  "answers_en": [
+   "01101011",
+   "0110 1011",
+   "01101011₂"
+  ],
+  "explain_en": "Each rotate left moves the most significant bit into the least significant position: 0110 1101 → 1101 1010 → 1011 0101 → 0110 1011. Written in nibbles this is 0110 1011, and no bit is lost — which is what distinguishes a rotation from a logical shift.",
+  "examOnly": true
+ },
+ {
+  "id": "MK4-006",
+  "paper": "mk4",
+  "lecture": "L9",
+  "topic": "逻辑/算术移位",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "一个 4 位寄存器存放 1000，按 4 位补码解释它就是 −8。对它分别做一次逻辑右移和一次算术右移，所得结果（逻辑右移，算术右移）是：",
+  "options": [
+   "(1100, 0100)",
+   "(0100, 0100)",
+   "(0100, 1100)",
+   "(1100, 1100)"
+  ],
+  "answer": 2,
+  "explain": "逻辑右移把最高位补 0（只把寄存器当无符号位串看），1000 → 0100；算术右移要保持符号位不变，最高位仍为 1，其余位右移，1000 → 1100，即 −8 变成 −4（相当于除以 2）。两种移位的结果只在最高位上不同。",
+  "ref": "L9 p022",
+  "stem_en": "A 4-bit register holds 1000, which is -8 when read as a 4-bit two's-complement number. One logical shift right and one arithmetic shift right are performed on it. The two results, (logical, arithmetic), are:",
+  "options_en": [
+   "(1100, 0100)",
+   "(0100, 0100)",
+   "(0100, 1100)",
+   "(1100, 1100)"
+  ],
+  "explain_en": "A logical shift right fills the vacated most significant position with 0, so 1000 becomes 0100. An arithmetic shift right keeps the sign bit, so the MSB stays 1 and the remaining bits move one place right: 1000 becomes 1100, which is -4 (a division by 2). The two results therefore differ only in the sign bit.",
+  "examOnly": true
+ },
+ {
+  "id": "MK4-010",
+  "paper": "mk4",
+  "lecture": "L9",
+  "topic": "SR 锁存器",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "高电平有效的 NOR 门 SR 锁存器先被加上 S = R = 1（此时 Q 与 Q̅ 都变为 0），随后两个输入在同一时刻回到 S = R = 0。此时输出将：",
+  "options": [
+   "一定停在 Q = 0",
+   "结果不确定：两个门的延迟决定电路停在 Q = 1 还是 Q = 0（竞争）",
+   "一定停在 Q = 1",
+   "一直保持 Q 与 Q̅ 都为 0 不变"
+  ],
+  "answer": 1,
+  "explain": "S = R = 1 时两个 NOR 输出同时为 0，Q 与 Q̅ 的互补关系被破坏；当两个输入同时撤回到 0 时，每个 NOR 门都看到对方为 0，哪一个先翻成 1 取决于两个门的传输延迟，因此次态不可预测（race condition），可能停在任一稳定态。这正是 SR 锁存器必须禁止 S = R = 1 的原因，也是 JK 触发器把这一组合改造成「翻转」的动机。",
+  "ref": "L9 p013",
+  "stem_en": "An active-high NOR-gate SR latch is first driven with S = R = 1, so that Q and Q̅ both become 0. Both inputs then return to S = R = 0 at the same instant. The outputs will now:",
+  "options_en": [
+   "Always settle at Q = 0",
+   "Be indeterminate: the gate delays decide whether it settles at Q = 1 or Q = 0 (race condition)",
+   "Always settle at Q = 1",
+   "Stay at Q = Q̅ = 0 permanently"
+  ],
+  "explain_en": "With S = R = 1 both NOR outputs are 0, which destroys the complementary relationship between Q and Q̅. When both inputs are released simultaneously, each NOR gate sees 0 on its cross-coupled input, and which gate flips to 1 first depends on the propagation delays. The next state is therefore unpredictable (a race condition) and the latch may settle in either stable state. This is exactly why S = R = 1 is forbidden, and why the JK flip-flop turns that combination into a toggle.",
+  "examOnly": true
+ },
+ {
+  "id": "MK4-011",
+  "paper": "mk4",
+  "lecture": "L9",
+  "topic": "触发器激励条件",
+  "type": "mcq",
+  "difficulty": 4,
+  "stem": "某触发器现态 Q = 1，要求在下一个有效时钟沿之后仍保持 Q = 1。下列四组输入条件中，正确的是：",
+  "options": [
+   "SR 型：S = 0、R = X；JK 型：J = 0、K = X；D 型：D = 0；T 型：T = 0",
+   "SR 型：S = X、R = 1；JK 型：J = X、K = 1；D 型：D = 1；T 型：T = 1",
+   "SR 型：S = X、R = 0；JK 型：J = X、K = 0；D 型：D = 1；T 型：T = 0",
+   "SR 型：S = 1、R = 1；JK 型：J = 1、K = 1；D 型：D = 0；T 型：T = 1"
+  ],
+  "answer": 2,
+  "explain": "保持 1 的激励条件：SR 型必须 R = 0，此时 S = 0 为保持、S = 1 为重新置位，故记 S = X、R = 0（R = 1 会复位成 0）；JK 型必须 K = 0，J = 1 置位、J = 0 保持，故 J = X、K = 0（K = 1 会复位）；D 型没有保持态，只能令 D = 1；T 型必须 T = 0，T = 1 会把 1 翻转成 0。这组条件就是四种触发器激励表（excitation table）中 Q(t)=1 → Q(t+1)=1 的那一行。",
+  "ref": "L9 p050",
+  "stem_en": "A flip-flop is in state Q = 1 and must still be Q = 1 after the next active clock edge. Which set of input conditions is correct?",
+  "options_en": [
+   "SR: S = 0, R = X; JK: J = 0, K = X; D: D = 0; T: T = 0",
+   "SR: S = X, R = 1; JK: J = X, K = 1; D: D = 1; T: T = 1",
+   "SR: S = X, R = 0; JK: J = X, K = 0; D: D = 1; T: T = 0",
+   "SR: S = 1, R = 1; JK: J = 1, K = 1; D: D = 0; T: T = 1"
+  ],
+  "explain_en": "To hold a 1: an SR flip-flop needs R = 0, so that S = 0 holds the state and S = 1 sets it again — hence S = X, R = 0 (R = 1 would reset it). A JK flip-flop needs K = 0, with J = 1 setting and J = 0 holding — hence J = X, K = 0 (K = 1 would reset it). A D flip-flop has no hold mode, so D must simply be 1. A T flip-flop needs T = 0, because T = 1 would toggle the 1 to 0. These are the Q(t) = 1 to Q(t+1) = 1 rows of the four excitation tables.",
+  "examOnly": true
+ },
+ {
+  "id": "MK4-012",
+  "paper": "mk4",
+  "lecture": "L9",
+  "topic": "T 触发器",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "某 T 触发器初态 Q = 0。此后每个时钟有效沿到来前，T 端依次被置为 1、1、0、1（每个值保持一个时钟周期）。经过这 4 个有效沿后 Q = ______（填 0 或 1）。",
+  "answers": [
+   "1",
+   "Q=1",
+   "Q = 1"
+  ],
+  "explain": "T = 1 时每个有效沿翻转，T = 0 时保持：0 →（T=1）1 →（T=1）0 →（T=0）0 →（T=1）1，故最终 Q = 1。也可用次态方程 Q(t+1) = T ⊕ Q(t) 逐拍计算：0⊕1=1，1⊕1=0，0⊕0=0，0⊕1=1。",
+  "ref": "L9 p025",
+  "stem_en": "A T flip-flop starts with Q = 0. Before each of the next four active clock edges the T input is driven to 1, 1, 0, 1 in turn, each value being held for one clock period. After these four edges Q = ______ (0 or 1).",
+  "answers_en": [
+   "1",
+   "Q=1",
+   "Q = 1"
+  ],
+  "explain_en": "T = 1 toggles on every active edge while T = 0 holds the state: 0 →(T=1) 1 →(T=1) 0 →(T=0) 0 →(T=1) 1, so Q = 1. The same result follows from the next-state equation Q(t+1) = T ⊕ Q(t), applied edge by edge: 0⊕1=1, 1⊕1=0, 0⊕0=0, 0⊕1=1.",
+  "examOnly": true
+ },
+ {
+  "id": "MK4-013",
+  "paper": "mk4",
+  "lecture": "L9",
+  "topic": "格雷码转换",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "某格雷码计数器用二进制计数值 1011 驱动编码电路。把这个 4 位二进制码转换成格雷码，结果是 ______（填 4 位二进制）。",
+  "answers": [
+   "1110",
+   "1110₂",
+   "(1110)"
+  ],
+  "explain": "二进制转格雷码：最高位照抄 G₃ = B₃ = 1；其余各位是「相邻两位二进制位异或」，G₂ = B₃⊕B₂ = 1⊕0 = 1、G₁ = B₂⊕B₁ = 0⊕1 = 1、G₀ = B₁⊕B₀ = 1⊕1 = 0，结果为 1110。反向验算：格雷码 1110 解码得 1、1⊕1=0、0⊕1=1、1⊕0=1，即 1011，回到原值。注意两个方向接法不同，别做反。",
+  "ref": "L4 p022",
+  "stem_en": "A Gray-code counter drives its encoding circuit with the binary count value 1011. Converting this 4-bit binary code into Gray code gives ______ (4 bits).",
+  "answers_en": [
+   "1110",
+   "1110₂",
+   "(1110)"
+  ],
+  "explain_en": "Binary to Gray: copy the MSB, G3 = B3 = 1; every other Gray bit is the XOR of two adjacent binary bits, so G2 = B3⊕B2 = 1⊕0 = 1, G1 = B2⊕B1 = 0⊕1 = 1 and G0 = B1⊕B0 = 1⊕1 = 0, giving 1110. Checking the reverse direction: Gray 1110 decodes to 1, 1⊕1=0, 0⊕1=1, 1⊕0=1, that is 1011, the original value. The two conversion directions use different wiring, so do not mix them up.",
+  "examOnly": true
+ },
+ {
+  "id": "MK4-014",
+  "paper": "mk4",
+  "lecture": "L9",
+  "topic": "二进制计数器",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "一个 4 位二进制计数器（模 16，从 0000 计到 1111 后回卷到 0000）初态为 1101。再输入 6 个时钟脉冲后，计数器的状态是 ______（填 4 位二进制）。",
+  "answers": [
+   "0011",
+   "0011₂",
+   "(0011)"
+  ],
+  "explain": "1101 的计数值是 13，13 + 6 = 19；模 16 下 19 − 16 = 3，即 0011。逐拍看：1101 → 1110 → 1111 → 0000（回卷）→ 0001 → 0010 → 0011，正好 6 个状态。这类由触发器级联构成的计数器每来一个时钟加 1，计到最大值后自然回卷，因此「加 6 再模 16」与逐拍计数结果一致。",
+  "ref": "L9 p026",
+  "stem_en": "A 4-bit binary counter (modulo 16: it counts from 0000 to 1111 and then wraps back to 0000) starts in the state 1101. After 6 more clock pulses its state is ______ (4 bits).",
+  "answers_en": [
+   "0011",
+   "0011₂",
+   "(0011)"
+  ],
+  "explain_en": "1101 is 13, and 13 + 6 = 19; modulo 16 that is 19 − 16 = 3, i.e. 0011. Step by step: 1101 → 1110 → 1111 → 0000 (wrap) → 0001 → 0010 → 0011, exactly six transitions. A counter built from cascaded flip-flops adds one per clock pulse and wraps around at its maximum count, so adding 6 modulo 16 agrees with counting pulse by pulse.",
+  "examOnly": true
+ },
+ {
+  "id": "MK5-005",
+  "paper": "mk5",
+  "lecture": "L9",
+  "topic": "算术右移",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "寄存器 R 保存一个 8 位补码数 1100 1010（即 −54）。CPU 连续执行两条算术右移指令（每条右移 1 位）后，R 的内容是 ______（8 位二进制）。",
+  "answers": [
+   "11110010",
+   "1111 0010",
+   "1111 0010₂"
+  ],
+  "explain": "1100 1010 是 −54。算术右移每次复制符号位：第一次 1110 0101（−27），第二次 1111 0010（−14）。若按逻辑右移会得到 0011 0010（+50）。",
+  "ref": "L9 p022",
+  "stem_en": "Register R holds the 8-bit two's-complement number 1100 1010 (−54). The CPU executes two arithmetic right-shift instructions (one bit each). The new contents of R are ______ (8 bits).",
+  "answers_en": [
+   "11110010",
+   "1111 0010",
+   "1111 0010 (binary)"
+  ],
+  "explain_en": "1100 1010 is −54. An arithmetic right shift replicates the sign bit: after one shift 1110 0101 (−27), after two shifts 1111 0010 (−14). A logical right shift would have produced 0011 0010 (+50).",
+  "examOnly": true
+ },
+ {
+  "id": "MK5-006",
+  "paper": "mk5",
+  "lecture": "L9",
+  "topic": "循环移位",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "某 8 位寄存器内容为 1011 0101。设循环左移 2 次的结果为 R，逻辑左移 2 位的结果为 S，则 (R, S) 是：",
+  "options": [
+   "(0110 1011, 1101 0100)",
+   "(1101 0100, 1101 0110)",
+   "(1101 0110, 1101 0100)",
+   "(1010 1101, 0101 1010)"
+  ],
+  "answer": 2,
+  "explain": "循环左移把移出的最高两位 10 补回最低位：1011 0101 → 0110 1011（1 次）→ 1101 0110（2 次）。逻辑左移丢弃最高两位、低位补 00，得 1101 0100。只移 1 次会得到 0110 1011；把 R 与 S 对调则说明把两种移位弄反了。",
+  "ref": "L9 p022",
+  "stem_en": "An 8-bit register holds 1011 0101. Let R be the result of two rotate-left operations and S the result of a logical left shift by two positions. Which pair (R, S) is correct?",
+  "options_en": [
+   "(0110 1011, 1101 0100)",
+   "(1101 0100, 1101 0110)",
+   "(1101 0110, 1101 0100)",
+   "(1010 1101, 0101 1010)"
+  ],
+  "explain_en": "A rotate left moves the two bits shifted out (10) back to the least-significant end: 1011 0101 → 0110 1011 after one rotate → 1101 0110 after two. A logical left shift discards those bits and fills with 00, giving 1101 0100. One rotate alone would give 0110 1011, and swapping R and S would mean the two operations were confused.",
+  "examOnly": true
+ },
+ {
+  "id": "MK5-010",
+  "paper": "mk5",
+  "lecture": "L9",
+  "topic": "SR 锁存器（NAND）",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "低电平有效的 NAND 门 SR 锁存器中，现态 Q = 0。若 S̄ = 0、R̄ = 1，则次态 Q 为：",
+  "options": [
+   "Q = 0（复位）",
+   "Q = 1（置位）",
+   "不确定（禁止态）",
+   "保持 Q = 0（无变化）"
+  ],
+  "answer": 1,
+  "explain": "S̄ = 0 使 Q 端 NAND 门的一个输入为 0，输出 Q 被强制为 1；Q = 1 与 R̄ = 1 又使 Q̄ 端 NAND 门输出 Q̄ = 0，两个输出互补，锁存器被置位。只有 S̄ = R̄ = 0 才会出现 Q 与 Q̄ 同时为 1 的禁止态。",
+  "ref": "L9 p012",
+  "stem_en": "In an active-low SR latch built from NAND gates, the present state is Q = 0. If S̄ = 0 and R̄ = 1, the next state Q is:",
+  "options_en": [
+   "Q = 0 (reset)",
+   "Q = 1 (set)",
+   "Undefined (forbidden state)",
+   "Q holds at 0 (no change)"
+  ],
+  "explain_en": "With S̄ = 0 one input of the NAND gate that drives Q is 0, so Q is forced to 1. That 1 together with R̄ = 1 makes the NAND gate that drives Q̄ output 0, so the outputs are complementary and the latch is set. Only S̄ = R̄ = 0 produces the forbidden state in which Q and Q̄ are both 1.",
+  "examOnly": true
+ },
+ {
+  "id": "MK5-011",
+  "paper": "mk5",
+  "lecture": "L9",
+  "topic": "JK 触发器",
+  "type": "mcq",
+  "difficulty": 4,
+  "stem": "某 JK 触发器接成 J = Q'、K = Q（Q 为现态）。在下一个时钟有效沿之后，次态 Q⁺ 等于：",
+  "options": [
+   "Q⁺ = Q",
+   "Q⁺ = 0",
+   "Q⁺ = Q'",
+   "Q⁺ = 1"
+  ],
+  "answer": 2,
+  "explain": "由 JK 次态方程 Q⁺ = JQ' + K'Q，代入 J = Q'、K = Q：Q⁺ = Q'·Q' + Q'·Q = Q' + 0 = Q'。这等价于 T = 1 的 T 触发器：Q = 0 时 J = 1、K = 0 置位，Q = 1 时 J = 0、K = 1 复位，每个时钟沿都翻转。",
+  "ref": "L9 p024",
+  "stem_en": "A JK flip-flop is connected with J = Q' and K = Q, where Q is the present state. After the next active clock edge, its next state Q+ is:",
+  "options_en": [
+   "Q+ = Q",
+   "Q+ = 0",
+   "Q+ = Q'",
+   "Q+ = 1"
+  ],
+  "explain_en": "From the JK next-state equation Q+ = JQ' + K'Q, substituting J = Q' and K = Q gives Q+ = Q'·Q' + Q'·Q = Q' + 0 = Q'. This is equivalent to a T flip-flop with T = 1: when Q = 0 the inputs J = 1, K = 0 set it, and when Q = 1 the inputs J = 0, K = 1 reset it, so it toggles on every clock edge.",
+  "examOnly": true
+ },
+ {
+  "id": "MK5-012",
+  "paper": "mk5",
+  "lecture": "L9",
+  "topic": "T 触发器与分频",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "4 个 T 触发器级联构成分频器，每个触发器的 T 端都接 1，输入时钟频率为 12 MHz。末级 Q 输出的频率为 ______ kHz（只填数字）。",
+  "answers": [
+   "750",
+   "750.0"
+  ],
+  "explain": "T = 1 时每来一个有效沿输出就翻转一次，所以一级触发器完成二分频。4 级串联共除 2⁴ = 16，12 MHz ÷ 16 = 0.75 MHz = 750 kHz。",
+  "ref": "L9 p026",
+  "stem_en": "Four T flip-flops are cascaded to form a frequency divider, with the T input of every stage tied to 1 and a 12 MHz clock applied to the first stage. The frequency at the final Q output is ______ kHz (number only).",
+  "answers_en": [
+   "750",
+   "750.0"
+  ],
+  "explain_en": "With T = 1 the output toggles once per active clock edge, so each stage divides by 2. Four stages divide by 2⁴ = 16, hence 12 MHz ÷ 16 = 0.75 MHz = 750 kHz.",
+  "examOnly": true
+ },
+ {
+  "id": "MK5-013",
+  "paper": "mk5",
+  "lecture": "L9",
+  "topic": "格雷码",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "一个 4 位格雷码计数器当前的输出为格雷码 1101。把它解码成二进制计数值，结果是 ______（填 4 位二进制）。",
+  "answers": [
+   "1001",
+   "1001₂",
+   "1 0 0 1"
+  ],
+  "explain": "格雷码→二进制：最高位不变，B₃ = G₃ = 1；之后每一位 Bᵢ = Bᵢ₊₁ ⊕ Gᵢ，得 B₂ = 1⊕1 = 0、B₁ = 0⊕0 = 0、B₀ = 0⊕1 = 1，所以 1101 → 1001（十进制 9）。校验：1001 的格雷码正是 1101。",
+  "ref": "L10 p051",
+  "stem_en": "A 4-bit Gray-code counter currently outputs the Gray code 1101. Decoding it into the binary count gives ______ (4 bits).",
+  "answers_en": [
+   "1001",
+   "1001 (binary)",
+   "1 0 0 1"
+  ],
+  "explain_en": "Gray to binary: the MSB is unchanged, B3 = G3 = 1, and each remaining bit is Bi = Bi+1 ⊕ Gi. Hence B2 = 1⊕1 = 0, B1 = 0⊕0 = 0 and B0 = 0⊕1 = 1, so 1101 → 1001 (decimal 9). Check: the Gray code of 1001 is indeed 1101.",
+  "examOnly": true
+ },
+ {
+  "id": "MK5-014",
+  "paper": "mk5",
+  "lecture": "L9",
+  "topic": "计数器",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "3 位同步二进制加计数器由 T 触发器 q₂q₁q₀ 构成，激励方程为 T₀ = 1、T₁ = q₀、T₂ = q₁q₀。当现态 q₂q₁q₀ = 101 时，三个激励输入 (T₂,T₁,T₀) 为 ______。",
+  "answers": [
+   "011",
+   "(0,1,1)",
+   "0,1,1",
+   "T2T1T0=011"
+  ],
+  "explain": "现态 101 的下一个二进制状态是 110：q₂ 保持 1，故 T₂ = 0；q₁ 由 0 变 1，故 T₁ = 1；q₀ 由 1 变 0，故 T₀ = 1。代入方程也得 T₂ = q₁q₀ = 0·1 = 0、T₁ = q₀ = 1、T₀ = 1，所以 (T₂,T₁,T₀) = 011。",
+  "ref": "L10 p053",
+  "stem_en": "A 3-bit synchronous binary up-counter is built from T flip-flops q2q1q0 with excitation equations T0 = 1, T1 = q0 and T2 = q1q0. In the present state q2q1q0 = 101, the three excitation inputs (T2,T1,T0) are ______.",
+  "answers_en": [
+   "011",
+   "(0,1,1)",
+   "0,1,1",
+   "T2T1T0=011"
+  ],
+  "explain_en": "The next binary state after 101 is 110: q2 stays 1, so T2 = 0; q1 changes from 0 to 1, so T1 = 1; q0 changes from 1 to 0, so T0 = 1. The equations agree: T2 = q1q0 = 0·1 = 0, T1 = q0 = 1 and T0 = 1, hence (T2,T1,T0) = 011.",
+  "examOnly": true
+ },
+ {
+  "id": "MK6-005",
+  "paper": "mk6",
+  "lecture": "L9",
+  "topic": "循环移位",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "一个 8 位寄存器的内容为 1100 1011。对它执行两次循环左移（rotate left）后，寄存器的内容是：",
+  "options": [
+   "0010 1111",
+   "1001 0111",
+   "0010 1100",
+   "1111 0010"
+  ],
+  "answer": 0,
+  "explain": "循环左移把最高位移入最低位：1100 1011 →（一次）1001 0111 →（两次）0010 1111。0010 1100 是逻辑左移两位（低位补 0、移出的两位丢弃）的结果；1111 0010 是循环右移两位的结果。",
+  "ref": "L9 p022",
+  "stem_en": "An 8-bit register holds 1100 1011. After two rotate-left operations, its contents are:",
+  "options_en": [
+   "0010 1111",
+   "1001 0111",
+   "0010 1100",
+   "1111 0010"
+  ],
+  "explain_en": "A rotate left moves the most significant bit into the least significant position: 1100 1011 → 1001 0111 after one rotate → 0010 1111 after two. 0010 1100 is the result of a logical left shift by two (zeros fill the low bits and the shifted-out bits are lost), while 1111 0010 is the result of two rotates to the right.",
+  "examOnly": true
+ },
+ {
+  "id": "MK6-006",
+  "paper": "mk6",
+  "lecture": "L9",
+  "topic": "移位与循环移位",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "一个 8 位寄存器最初存放 1010 1100。先循环左移 2 位，再逻辑右移 3 位，最后寄存器中的 8 位值是 ______。",
+  "answers": [
+   "0001 0110",
+   "00010110",
+   "0001 0110₂",
+   "0b00010110"
+  ],
+  "explain": "1010 1100 循环左移 1 次得 0101 1001，2 次得 1011 0010；再逻辑右移 3 位（高位补 0、丢弃最低 3 位）得 0001 0110，即十进制的 22。循环左移不会丢失任何位，而逻辑右移每次都在最高位补 0，所以两步必须按顺序做，不能合并成一次移位。",
+  "ref": "L9 p021",
+  "stem_en": "An 8-bit register initially holds 1010 1100. It is rotated left by 2 bits and then logically shifted right by 3 bits. The final 8-bit value is ______.",
+  "answers_en": [
+   "0001 0110",
+   "00010110",
+   "0001 0110 (binary)",
+   "0b00010110"
+  ],
+  "explain_en": "Rotating 1010 1100 left once gives 0101 1001 and twice gives 1011 0010; a logical right shift by three (zeros into the high end, three low bits discarded) then gives 0001 0110, which is decimal 22. A rotate loses no bits, whereas a logical right shift inserts 0 at the top, so the two operations must be applied in the stated order.",
+  "examOnly": true
+ },
+ {
+  "id": "MK6-010",
+  "paper": "mk6",
+  "lecture": "L9",
+  "topic": "SR 触发器",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "SR 触发器（约束条件 S·R = 0）的次态方程是：",
+  "options": [
+   "Q(t+1) = S + R'Q",
+   "Q(t+1) = S' + RQ",
+   "Q(t+1) = S + RQ",
+   "Q(t+1) = (S + R)'Q"
+  ],
+  "answer": 0,
+  "explain": "S = 1 时置位（Q+ = 1）；S = 0、R = 1 时复位（Q+ = 0）；S = R = 0 时保持（Q+ = Q）。合并得 Q+ = S + R'Q，约束 S·R = 0 排除 S = R = 1 的无效状态。代入核对：S = 0、R = 0 时 Q+ = Q；S = 1 时 Q+ = 1；S = 0、R = 1 时 Q+ = 0。",
+  "ref": "L9 p019",
+  "stem_en": "The next-state equation of an SR flip-flop (with the constraint S·R = 0) is:",
+  "options_en": [
+   "Q(t+1) = S + R'Q",
+   "Q(t+1) = S' + RQ",
+   "Q(t+1) = S + RQ",
+   "Q(t+1) = (S + R)'Q"
+  ],
+  "explain_en": "S = 1 sets the flip-flop (Q+ = 1); S = 0 with R = 1 resets it (Q+ = 0); S = R = 0 holds the state (Q+ = Q). Combining these cases gives Q+ = S + R'Q, and the constraint S·R = 0 excludes the invalid S = R = 1 state. Substituting confirms it: Q+ = Q when S = R = 0, Q+ = 1 when S = 1, and Q+ = 0 when S = 0 and R = 1.",
+  "examOnly": true
+ },
+ {
+  "id": "MK6-011",
+  "paper": "mk6",
+  "lecture": "L9",
+  "topic": "JK 触发器",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "某 JK 触发器初始状态 Q = 0。连续四个时钟有效沿到来时，(J,K) 依次为 (1,0)、(1,1)、(0,0)、(1,1)。每个有效沿之后 Q 的值依次是 ______（按 4 位填写，例如 1010）。",
+  "answers": [
+   "1001",
+   "1,0,0,1",
+   "1 0 0 1",
+   "Q=1001"
+  ],
+  "explain": "JK 触发器的规则是：J = 1、K = 0 置 1；J = K = 1 翻转；J = K = 0 保持；J = 0、K = 1 复位。因此 Q 的变化为 0 →（置位）1 →（翻转）0 →（保持）0 →（翻转）1，即 1001。",
+  "ref": "L9 p024",
+  "stem_en": "A JK flip-flop starts in state Q = 0. Four consecutive active clock edges apply (J,K) = (1,0), (1,1), (0,0), (1,1). The values of Q after each edge are ______ (write 4 bits, for example 1010).",
+  "answers_en": [
+   "1001",
+   "1,0,0,1",
+   "1 0 0 1",
+   "Q=1001"
+  ],
+  "explain_en": "The JK rules are: J = 1, K = 0 sets; J = K = 1 toggles; J = K = 0 holds; J = 0, K = 1 resets. Hence Q goes 0 → 1 (set) → 0 (toggle) → 0 (hold) → 1 (toggle), that is, 1001.",
+  "examOnly": true
+ },
+ {
+  "id": "MK6-012",
+  "paper": "mk6",
+  "lecture": "L9",
+  "topic": "T 触发器与分频",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "某 T 触发器的 T 端固定接 1，时钟输入为 12 kHz 的方波。输出 Q 的频率是 ______。",
+  "answers": [
+   "6 kHz",
+   "6kHz",
+   "6000 Hz",
+   "6 kHz（6000 Hz）",
+   "6 kHz (6000 Hz)",
+   "6"
+  ],
+  "explain": "T = 1 时，每来一个时钟有效沿输出就翻转一次，因此输出完成一个完整周期需要两个时钟周期，频率为时钟频率的一半：12 kHz ÷ 2 = 6 kHz，占空比为 50%。",
+  "ref": "L9 p026",
+  "stem_en": "A T flip-flop has its T input tied to 1 and is clocked by a 12 kHz square wave. The frequency of output Q is ______.",
+  "answers_en": [
+   "6 kHz",
+   "6kHz",
+   "6000 Hz",
+   "6 kHz (6000 Hz)",
+   "6"
+  ],
+  "explain_en": "With T = 1 the output toggles on every active clock edge, so one complete output period takes two clock periods and the output frequency is half the clock frequency: 12 kHz ÷ 2 = 6 kHz, with a 50% duty cycle.",
+  "examOnly": true
+ },
+ {
+  "id": "MK6-013",
+  "paper": "mk6",
+  "lecture": "L9",
+  "topic": "格雷码计数器",
+  "type": "mcq",
+  "difficulty": 3,
+  "stem": "一个 3 位格雷码计数器按 000 → 001 → 011 → 010 → 110 → 111 → 101 → 100 → 000 循环。控制输入 y = 1 时按上述顺序递增，y = 0 时按相反顺序递减。若现态为 110 且 y = 0，则下一个状态是：",
+  "options": [
+   "010",
+   "111",
+   "100",
+   "011"
+  ],
+  "answer": 0,
+  "explain": "y = 0 时计数器沿序列反向走一步。序列中 110 的前一个状态是 010（正向为 010 → 110）。核对格雷码性质：010 与 110 只相差最高位这一位。111 是 y = 1 时 110 的下一个状态，不要与递减混淆。",
+  "ref": "L10 p051",
+  "stem_en": "A 3-bit Gray-code counter cycles through 000 → 001 → 011 → 010 → 110 → 111 → 101 → 100 → 000. With control input y = 1 it counts up in this order, and with y = 0 it counts down in the reverse order. If the present state is 110 and y = 0, the next state is:",
+  "options_en": [
+   "010",
+   "111",
+   "100",
+   "011"
+  ],
+  "explain_en": "With y = 0 the counter steps one position backwards along the sequence. The state before 110 is 010 (counting up, 010 → 110). Checking the Gray-code property, 010 and 110 differ only in the most significant bit. 111 is the next state after 110 when y = 1, so it must not be confused with counting down.",
+  "examOnly": true
+ },
+ {
+  "id": "MK6-014",
+  "paper": "mk6",
+  "lecture": "L9",
+  "topic": "格雷码计数器",
+  "type": "tf",
+  "difficulty": 2,
+  "stem": "格雷码计数器的相邻状态之间只有一位不同，因此当计数器输出被译码时，可以避免因多位同时跳变而产生的瞬态错误（毛刺）。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": 0,
+  "explain": "格雷码是单位距离码：计数器每计一个数只有一个触发器输出改变，译码组合逻辑的输入不会经过多位同时翻转的中间状态，从而避免瞬态错误。格雷码不减少触发器数量（n 位计数器仍需 n 个触发器），也不改变计数速度。",
+  "ref": "L10 p051",
+  "stem_en": "In a Gray-code counter, adjacent states differ in only one bit, so when the counter outputs are decoded, transient errors (glitches) caused by several bits changing at the same time are avoided.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "Gray code is a unit-distance code: on each count only one flip-flop output changes, so the decoding logic never sees an intermediate state produced by several bits switching at once, which avoids transient errors. Gray code does not reduce the number of flip-flops (an n-bit counter still needs n) and does not change the counting speed.",
+  "examOnly": true
+ },
+ {
+  "id": "Y16S1-014",
+  "paper": "final2016s1",
+  "lecture": "L9",
+  "topic": "JK 触发器",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "某 JK 触发器的 J、K 端各由一个 3 输入 AND 门驱动：J = J1·J2·J3，K = K1·K2·K3；SET̄ 与 CLR̄ 均低电平有效且始终为高电平，Q 初始为低。在第 2 个时钟沿上 J1J2J3 = 111、K1K2K3 = 011。此刻 J = ______，K = ______。",
+  "answers": [
+   "J=1, K=0",
+   "J=1,K=0",
+   "1,0",
+   "J=1 K=0"
+  ],
+  "explain": "J = 1·1·1 = 1，K = 0·1·1 = 0。J=1、K=0 是置位条件，Q 由 0 变为 1。",
+  "ref": "2016S1 Q5",
+  "stem_en": "In a JK flip-flop, J and K are each driven by a 3-input AND gate: J = J1·J2·J3 and K = K1·K2·K3. SET̄ and CLR̄ are active-low and are held HIGH; Q starts LOW. At the second clock edge J1J2J3 = 111 and K1K2K3 = 011. Then J = ______ and K = ______.",
+  "answers_en": [
+   "J=1, K=0",
+   "1,0"
+  ],
+  "explain_en": "J = 1·1·1 = 1 and K = 0·1·1 = 0. J=1, K=0 is the set condition, so Q changes from 0 to 1.",
+  "examOnly": true
+ },
+ {
+  "id": "Y16S1-015",
+  "paper": "final2016s1",
+  "lecture": "L9",
+  "topic": "JK 触发器时序",
+  "type": "fill",
+  "difficulty": 4,
+  "stem": "同一电路（J = J1J2J3，K = K1K2K3，SET̄、CLR̄ 保持高电平，Q 初始为低）。五个时钟沿上的输入依次为：(1) J1J2J3=011, K1K2K3=011；(2) 111 / 011；(3) 011 / 111；(4) 111 / 111；(5) 111 / 011。写出每个时钟沿之后 Q 的值（按 1→5 顺序）。",
+  "answers": [
+   "0,1,0,1,1",
+   "0 1 0 1 1",
+   "01011"
+  ],
+  "explain": "逐沿求 J、K：(1) J=0,K=0 → 保持，Q=0；(2) J=1,K=0 → 置位，Q=1；(3) J=0,K=1 → 复位，Q=0；(4) J=1,K=1 → 翻转，Q=1；(5) J=1,K=0 → 置位（Q 已为 1），Q=1。故 Q 序列为 0,1,0,1,1。",
+  "ref": "2016S1 Q5",
+  "stem_en": "Same circuit (J = J1J2J3, K = K1K2K3, SET̄ and CLR̄ held HIGH, Q initially LOW). At five successive clock edges the inputs are: (1) J1J2J3=011, K1K2K3=011; (2) 111 / 011; (3) 011 / 111; (4) 111 / 111; (5) 111 / 011. Give the value of Q after each edge, in order 1 to 5.",
+  "answers_en": [
+   "0,1,0,1,1",
+   "01011"
+  ],
+  "explain_en": "Evaluating J and K per edge: (1) J=0,K=0 hold Q=0; (2) J=1,K=0 set Q=1; (3) J=0,K=1 reset Q=0; (4) J=1,K=1 toggle Q=1; (5) J=1,K=0 set (already 1) Q=1. Hence Q = 0,1,0,1,1.",
+  "examOnly": true
+ },
+ {
+  "id": "Y16S1-016",
+  "paper": "final2016s1",
+  "lecture": "L9",
+  "topic": "JK 触发器控制端",
+  "type": "tf",
+  "difficulty": 2,
+  "stem": "该触发器的 SET̄ 与 CLR̄ 都是低电平有效，题目中两者始终保持高电平，因此它们不会强制 Q，Q 只由 J、K 与时钟沿决定。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": 0,
+  "answers": [
+   "正确"
+  ],
+  "explain": "SET̄、CLR̄ 上的小圈表示低电平有效：为低时分别异步置 1 / 清 0；两者都为高表示“不动作”，触发器按 J、K 的正常时序表工作。",
+  "ref": "2016S1 Q5",
+  "stem_en": "The SET̄ and CLR̄ inputs of this flip-flop are active-low and are held HIGH in the question, so they never force Q; Q is determined only by J, K and the clock edges.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "answers_en": [
+   "True"
+  ],
+  "explain_en": "The bubbles on SET̄ and CLR̄ mean active-low: LOW forces Q to 1 or 0 asynchronously, while HIGH on both means 'do nothing', so the flip-flop follows the normal J-K truth table.",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S1-011",
+  "paper": "final2017s1",
+  "lecture": "L9",
+  "topic": "时序电路状态表",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "某时序电路含 T 触发器 q1 与 JK 触发器 q2，其输入方程为 T1 = x·q2′、J2 = q1、K2 = 1，输出 z = x′q1 + x·q2′。当 x = 1、当前状态 q1q2 = 10 时，次态 q1*q2* = ______。",
+  "answers": [
+   "01",
+   "0 1"
+  ],
+  "explain": "T1 = 1·q2′ = 1·1 = 1 → q1 翻转：1→0；J2 = q1 = 1、K2 = 1 → q2 翻转：0→1。故次态为 01（该状态下 z = x·q2′ = 1）。",
+  "ref": "2017S1 Q5",
+  "stem_en": "A sequential circuit has a T flip-flop q1 and a JK flip-flop q2 with T1 = x·q2′, J2 = q1, K2 = 1, and output z = x′q1 + x·q2′. For x = 1 and present state q1q2 = 10, the next state q1*q2* = ______.",
+  "answers_en": [
+   "01",
+   "0 1"
+  ],
+  "explain_en": "T1 = 1·q2′ = 1·1 = 1, so q1 toggles 1→0; J2 = q1 = 1 and K2 = 1, so q2 toggles 0→1. The next state is 01 (and for this state z = x·q2′ = 1).",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S1-012",
+  "paper": "final2017s1",
+  "lecture": "L9",
+  "topic": "时序迹线",
+  "type": "fill",
+  "difficulty": 5,
+  "stem": "同一电路（T1 = x·q2′，J2 = q1，K2 = 1，z = x′q1 + x·q2′），初始状态 q1q2 = 00。输入串 x 依次为 1,1,0,0,1,0,0,0,1。按顺序写出每个时钟之后的输出 z 序列。",
+  "answers": [
+   "1,1,0,0,1,1,1,1,0",
+   "110011110",
+   "1 1 0 0 1 1 1 1 0"
+  ],
+  "explain": "状态依次为：00→(x=1)10→(1)01→(0)00→(0)00→(1)10→(0)11→(0)10→(0)11→(1)10。输出用当前状态的 z：x=0 时 z=q1，x=1 时 z=q2′。于是 z = 1,1,0,0,1,1,1,1,0。",
+  "ref": "2017S1 Q5(c)",
+  "stem_en": "Same circuit (T1 = x·q2′, J2 = q1, K2 = 1, z = x′q1 + x·q2′) with initial state q1q2 = 00. The input string x is 1,1,0,0,1,0,0,0,1. Give the output sequence z after each clock, in order.",
+  "answers_en": [
+   "1,1,0,0,1,1,1,1,0",
+   "110011110"
+  ],
+  "explain_en": "The states run 00 →(x=1) 10 →(1) 01 →(0) 00 →(0) 00 →(1) 10 →(0) 11 →(0) 10 →(0) 11 →(1) 10. The output uses the present state: z = q1 when x = 0 and z = q2′ when x = 1, so z = 1,1,0,0,1,1,1,1,0.",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S1-013",
+  "paper": "final2017s1",
+  "lecture": "L9",
+  "topic": "JK 触发器",
+  "type": "mcq",
+  "difficulty": 2,
+  "stem": "该电路中 q2 的 JK 触发器有 J2 = q1、K2 = 1。当 q1 = 0 时，下一个时钟沿 q2 将怎样变化？",
+  "options": [
+   "保持不变",
+   "置为 1",
+   "清为 0",
+   "翻转"
+  ],
+  "answer": 2,
+  "answers": [
+   "清为 0"
+  ],
+  "explain": "J2 = q1 = 0、K2 = 1 是“复位”条件，无论 q2 原来是什么，下一个时钟沿后 q2 = 0。只有 J2 = 1、K2 = 1 才是翻转。",
+  "ref": "2017S1 Q5(a)",
+  "stem_en": "In this circuit the JK flip-flop q2 has J2 = q1 and K2 = 1. When q1 = 0, what does q2 do at the next clock edge?",
+  "options_en": [
+   "holds its value",
+   "is set to 1",
+   "is cleared to 0",
+   "toggles"
+  ],
+  "answers_en": [
+   "is cleared to 0"
+  ],
+  "explain_en": "J2 = q1 = 0 with K2 = 1 is the reset condition, so q2 becomes 0 regardless of its present value; only J2 = 1, K2 = 1 would toggle it.",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S1-014",
+  "paper": "final2017s1",
+  "lecture": "L9",
+  "topic": "JK 激励方程",
+  "type": "fill",
+  "difficulty": 4,
+  "stem": "某状态表（当前态 ABC → 次态 A*B*C*）为：000→xxx，001→111，010→110，011→xxx，100→xxx，101→010，110→001，111→101（x 为无关项）。用 JK 触发器实现，写出 A 触发器的最简 J 输入方程 JA。",
+  "answers": [
+   "A'",
+   "A′",
+   "NOT A",
+   "A 取反"
+  ],
+  "explain": "A=0 的三个有效状态里，只有 001 与 010 要求 A*=1，即 JA=1；A=0 的其余状态（包括无关项 000、011）都可当 1 使用，于是 m0,m1,m2,m3 圈成一个 4 格组 → JA = A′（1 个字面量，已是最简）。",
+  "ref": "2017S1 Q6(a)",
+  "stem_en": "A state table (current ABC → next A*B*C*) is: 000→xxx, 001→111, 010→110, 011→xxx, 100→xxx, 101→010, 110→001, 111→101 (x = don't care). Using JK flip-flops, write the simplest J input equation JA for flip-flop A.",
+  "answers_en": [
+   "A'",
+   "A′",
+   "NOT A"
+  ],
+  "explain_en": "Among the defined states with A=0, only 001 and 010 need A*=1, i.e. JA=1; the other A=0 states (including don't-cares 000 and 011) may be treated as 1, so m0–m3 form one four-cell group giving JA = A′ (one literal, already minimal).",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S1-015",
+  "paper": "final2017s1",
+  "lecture": "L9",
+  "topic": "无关项与次态",
+  "type": "fill",
+  "difficulty": 4,
+  "stem": "同一状态机（状态 001→111，010→110，101→010，110→001，111→101，000/011/100 为无关项），已求得激励方程：JA = A′、KA = AB′ + AC′、JB = C、KB = AB、JC = AB、KC = AB′。求未用状态 011 的次态 A*B*C*。",
+  "answers": [
+   "111",
+   "1 1 1"
+  ],
+  "explain": "011：A=0 → JA=1、KA=0 → A*=1；B=1，JB=C=1 → 置位 B*=1，KB=AB=0；C=1，JC=AB=0、KC=AB′=0 → 保持 C*=1。故次态为 111，即从 011 进入主循环。",
+  "ref": "2017S1 Q6(b)",
+  "stem_en": "For the same state machine (001→111, 010→110, 101→010, 110→001, 111→101, with 000/011/100 as don't-cares) the excitation equations are JA = A′, KA = AB′ + AC′, JB = C, KB = AB, JC = AB, KC = AB′. Find the next state A*B*C* of the unused state 011.",
+  "answers_en": [
+   "111"
+  ],
+  "explain_en": "For 011: A=0 gives JA=1, KA=0, so A*=1; B=1 with JB=C=1 sets B*=1 (KB=AB=0); C=1 with JC=AB=0 and KC=AB′=0 holds C*=1. The next state is 111, i.e. 011 joins the main cycle.",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S1-016",
+  "paper": "final2017s1",
+  "lecture": "L9",
+  "topic": "自启动与状态图",
+  "type": "tf",
+  "difficulty": 4,
+  "stem": "沿用上题的激励方程（JA = A′、KA = AB′ + AC′、JB = C、KB = AB、JC = AB、KC = AB′），该状态机是自启动的：任何未用状态最终都能进入主循环。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": 1,
+  "answers": [
+   "错误"
+  ],
+  "explain": "000 的次态是 100，而 100 的次态又回到 000，两个未用状态互相锁死，永远进不了主循环；只有 011 能进入 111。因此该设计不是自启动的，完整状态图里存在一条 000↔100 的游离环。",
+  "ref": "2017S1 Q6(c)",
+  "stem_en": "With the same excitation equations (JA = A′, KA = AB′ + AC′, JB = C, KB = AB, JC = AB, KC = AB′), the state machine is self-starting: every unused state eventually enters the main cycle.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "answers_en": [
+   "False"
+  ],
+  "explain_en": "State 000 goes to 100 and 100 goes back to 000, so these two unused states lock each other up and never reach the main cycle; only 011 enters 111. The design is therefore not self-starting, and the full state diagram contains an isolated 000↔100 loop.",
+  "examOnly": true
+ },
+ {
+  "id": "Y17S2-009",
+  "paper": "final2017s2",
+  "lecture": "L9",
+  "topic": "同步减法计数器",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "用 JK 触发器设计一个 3 位二进制同步减法计数器（输出为 3 位触发器状态 Q2Q1Q0）。当当前状态为 000 时，下一个时钟后的状态是什么？",
+  "answers": [
+   "111",
+   "111₂",
+   "1 1 1"
+  ],
+  "explain": "3 位减法计数器按 111→110→…→001→000→111 循环，000 减 1 发生借位，回到 111。若从 000 起算，完整序列为 000, 111, 110, 101, 100, 011, 010, 001, 000。",
+  "ref": "2017S2 Q3(c)",
+  "stem_en": "A 3-bit binary synchronous down-counter is built with JK flip-flops (outputs Q2Q1Q0). If the current state is 000, what is the state after the next clock pulse?",
+  "answers_en": [
+   "111",
+   "1 1 1"
+  ],
+  "explain_en": "A 3-bit down-counter runs 111→110→…→001→000→111; decrementing 000 borrows and wraps to 111. Starting at 000 the full sequence is 000, 111, 110, 101, 100, 011, 010, 001, 000.",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S1-015",
+  "paper": "final2018s1",
+  "lecture": "L9",
+  "topic": "寄存器循环移位",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "一个 12 位寄存器初值为 101001111000。右循环移位（rotate right）2 个时钟脉冲后，寄存器的内容是什么？",
+  "answers": [
+   "001010011110",
+   "0010 1001 1110"
+  ],
+  "explain": "右循环移 1 次把最右位 0 移到最左：010100111100；再移 1 次：001010011110。",
+  "ref": "2018S1 Q7(a)",
+  "stem_en": "A 12-bit register holds 101001111000. What is its content after 2 clock pulses of rotate-right?",
+  "answers_en": [
+   "001010011110",
+   "0010 1001 1110"
+  ],
+  "explain_en": "One rotate-right moves the rightmost bit (0) to the left end: 010100111100; a second one gives 001010011110.",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S1-016",
+  "paper": "final2018s1",
+  "lecture": "L9",
+  "topic": "寄存器循环移位",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "在上题结果 001010011110 的基础上（即把它作为当前状态），左循环移位（rotate left）5 个时钟脉冲后，寄存器的内容是什么？",
+  "answers": [
+   "001111000101",
+   "0011 1100 0101"
+  ],
+  "explain": "从左到右逐次左循环移位：010100111100 → 101001111000 → 010011110001 → 100111100010 → 001111000101，共 5 次。",
+  "ref": "2018S1 Q7(b)",
+  "stem_en": "Starting from the result of the previous question, 001010011110, what is the register content after 5 clock pulses of rotate-left?",
+  "answers_en": [
+   "001111000101",
+   "0011 1100 0101"
+  ],
+  "explain_en": "Rotating left step by step: 010100111100 → 101001111000 → 010011110001 → 100111100010 → 001111000101, five shifts in total.",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S2-009",
+  "paper": "final2018s2",
+  "lecture": "L9",
+  "topic": "状态表",
+  "type": "fill",
+  "difficulty": 2,
+  "stem": "旋转闸机（turnstile）有两个状态 Locked 与 Unlocked，输入为 coin 和 push。状态表为：Locked+coin→Unlocked，Locked+push→Locked，Unlocked+coin→Unlocked，Unlocked+push→Locked。当现态为 Unlocked、输入为 push 时，次态是 ______。",
+  "answers": [
+   "Locked",
+   "locked",
+   "LOCKED"
+  ],
+  "explain": "查状态表 Unlocked 行、push 列：次态为 Locked，输出为“顾客已推杆通过、闸机重新上锁”。注意 Unlocked+coin 仍停在 Unlocked（投币只会释放闸机一次），只有 push 才回到 Locked。",
+  "ref": "2018S2 Q4",
+  "stem_en": "A turnstile has two states, Locked and Unlocked, with inputs coin and push. Its state table is: Locked+coin→Unlocked, Locked+push→Locked, Unlocked+coin→Unlocked, Unlocked+push→Locked. If the present state is Unlocked and the input is push, the next state is ______.",
+  "answers_en": [
+   "Locked",
+   "locked",
+   "LOCKED"
+  ],
+  "explain_en": "Reading the Unlocked row and the push column gives the next state Locked, with the output 'customer has pushed through, lock the turnstile'. Note that Unlocked+coin stays in Unlocked (a coin only releases the turnstile), and only push returns to Locked.",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S2-010",
+  "paper": "final2018s2",
+  "lecture": "L9",
+  "topic": "状态表与 D 触发器",
+  "type": "fill",
+  "difficulty": 4,
+  "stem": "仍用上题旋转闸机的状态表，用 1 个 D 触发器实现，编码 Q = 0 表示 Locked、Q = 1 表示 Unlocked；输入 coin 记为 C，push 记为 P。该 D 触发器的数据输入应接 D = ______（用 Q、C、P 表示的最简式）。",
+  "answers": [
+   "C",
+   "coin",
+   "D = C",
+   "C (coin)"
+  ],
+  "explain": "由状态表写出次态：Q=0、C=1 时 Q⁺=1；Q=0、P=1 时 Q⁺=0；Q=1、C=1 时 Q⁺=1；Q=1、P=1 时 Q⁺=0。可见 Q⁺ 只取决于输入 coin：coin=1 时 Q⁺=1，coin=0 时 Q⁺=0，与现态 Q 无关。D 触发器的特性是 Q⁺ = D，所以 D = coin = C，与 Q、P 都无关（用 1 个 D 触发器即可）。",
+  "ref": "2018S2 Q4",
+  "stem_en": "Using the turnstile state table from the previous question, implement it with one D flip-flop, encoding Q = 0 for Locked and Q = 1 for Unlocked; let the input coin be C and push be P. The data input of the D flip-flop must be D = ______ (simplest expression in Q, C and P).",
+  "answers_en": [
+   "C",
+   "coin",
+   "D = C",
+   "C (coin)"
+  ],
+  "explain_en": "From the state table the next state is: Q⁺=1 for Q=0,C=1; Q⁺=0 for Q=0,P=1; Q⁺=1 for Q=1,C=1; Q⁺=0 for Q=1,P=1. So Q⁺ depends only on coin: coin=1 gives Q⁺=1 and coin=0 gives Q⁺=0, independent of the present state Q. Since a D flip-flop has Q⁺ = D, we get D = coin = C, with no dependence on Q or P (one D flip-flop is enough).",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S2-013",
+  "paper": "final2018s2",
+  "lecture": "L9",
+  "topic": "移位寄存器",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "一个 16 位寄存器初值为 1010101001001100（最左为最高位）。对它做 3 次逻辑右移（每次最高位补 0），结果为 ______。",
+  "answers": [
+   "0001010101001001",
+   "0001 0101 0100 1001"
+  ],
+  "explain": "逻辑右移每次把全部位右移一位、最高位补 0、最低位丢弃：1010101001001100 → 0101010100100110 → 0010101010010011 → 0001010101001001。也可以一次移 3 位：最高 3 位补 000，再接原数的高 13 位 1010101001001，得到 0001010101001001。",
+  "ref": "2018S2 Q6(a)",
+  "stem_en": "A 16-bit register initially holds 1010101001001100 (leftmost bit is the most significant). After three logical right shifts (a 0 is shifted in at the left each time) its content is ______.",
+  "answers_en": [
+   "0001010101001001",
+   "0001 0101 0100 1001"
+  ],
+  "explain_en": "Each logical right shift moves every bit one place right, shifts in a 0 at the left and drops the least significant bit: 1010101001001100 → 0101010100100110 → 0010101010010011 → 0001010101001001. Equivalently, shift three places at once: 000 followed by the top 13 bits 1010101001001 gives 0001010101001001.",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S2-014",
+  "paper": "final2018s2",
+  "lecture": "L9",
+  "topic": "移位寄存器",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "承接上题结果 0001010101001001，再对它做 5 次逻辑左移（每次最低位补 0），结果为 ______。",
+  "answers": [
+   "1010100100100000",
+   "1010 1001 0010 0000"
+  ],
+  "explain": "左移 5 次等于丢弃最高 5 位（00010）、在最低位补 5 个 0：0001010101001001 剩下的低 11 位是 10101001001，后面接 00000，得到 1010100100100000。",
+  "ref": "2018S2 Q6(b)",
+  "stem_en": "Starting from the result of the previous question, 0001010101001001, apply five logical left shifts (a 0 is shifted in at the right each time). The result is ______.",
+  "answers_en": [
+   "1010100100100000",
+   "1010 1001 0010 0000"
+  ],
+  "explain_en": "Five left shifts discard the top five bits (00010) and append five 0s at the right: the remaining low 11 bits of 0001010101001001 are 10101001001, and appending 00000 gives 1010100100100000.",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S2-015",
+  "paper": "final2018s2",
+  "lecture": "L9",
+  "topic": "SR 锁存器",
+  "type": "fill",
+  "difficulty": 4,
+  "stem": "一个用两个按键（Set、Reset）经上拉电阻驱动 S、R 端的高电平有效 SR 锁存器，上电时 Q 为低电平。时间轴上依次出现 6 个事件：①较长 Set 脉冲；②Reset 脉冲；③较短 Set 脉冲；④Reset 脉冲；⑤Reset 脉冲；⑥Set 脉冲。按顺序写出这 6 个事件结束后 Q 的值（用 1/0 表示，逗号分隔）：______。",
+  "answers": [
+   "1,0,1,0,0,1",
+   "1, 0, 1, 0, 0, 1",
+   "101001"
+  ],
+  "explain": "高电平有效的 SR 锁存器：S=1 置位、R=1 复位、S=R=0 保持。依次为 ①Set→1、②Reset→0、③Set→1、④Reset→0、⑤Reset→0（保持 0）、⑥Set→1，结果为 1,0,1,0,0,1。",
+  "ref": "2018S2 Q7",
+  "stem_en": "An active-high SR latch is driven by two push buttons (Set and Reset) through pull-up resistors; Q is low at power-up. Six events occur in order: (1) a long Set pulse; (2) a Reset pulse; (3) a short Set pulse; (4) a Reset pulse; (5) another Reset pulse; (6) a Set pulse. Give Q after each of these six events in order (1/0 separated by commas): ______.",
+  "answers_en": [
+   "1,0,1,0,0,1",
+   "1, 0, 1, 0, 0, 1"
+  ],
+  "explain_en": "Active-high SR latch: S=1 sets, R=1 resets, S=R=0 holds. The sequence gives 1, 0, 1, 0, 0 (hold at 0), 1 → 1,0,1,0,0,1.",
+  "examOnly": true
+ },
+ {
+  "id": "Y18S2-016",
+  "paper": "final2018s2",
+  "lecture": "L9",
+  "topic": "SR 锁存器",
+  "type": "tf",
+  "difficulty": 2,
+  "stem": "SR 锁存器被置位后，只要松开 Set 按键（S = 0），Q 就立刻回到 0。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": 1,
+  "explain": "S=0、R=0 是保持（hold）状态，锁存器靠交叉耦合的反馈记住刚才的置位结果，Q 仍保持 1，直到 Reset 有效（S=0、R=1）才变回 0。所以“松开 Set 就回到 0”是错的，这正是“锁存”与组合电路的区别。",
+  "ref": "2018S2 Q7",
+  "stem_en": "Once an SR latch has been set, releasing the Set button (S = 0) immediately drives Q back to 0.",
+  "options_en": [
+   "True",
+   "False"
+  ],
+  "explain_en": "S=0, R=0 is the hold state: cross-coupled feedback remembers the previous set, so Q stays at 1 until Reset is asserted (S=0, R=1). The claim that releasing Set returns Q to 0 is therefore false; this memory behaviour is exactly what distinguishes a latch from combinational logic.",
+  "examOnly": true
+ },
+ {
+  "id": "Y19S2-013",
+  "paper": "final2019s2",
+  "lecture": "L9",
+  "topic": "触发器电路",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "某同步时序电路含一个 D 触发器（输出 q1）和一个 JK 触发器（输出 q2），两者都是负沿触发，无 clear 输入。输入 x 同时接到 D 触发器的 D 端和或门的一个输入，q1 接到或门的另一个输入，或门的输出接到 JK 触发器的 J 端。则 J = ______（用 x、q1 表示）。",
+  "answers": [
+   "x+q1",
+   "x + q1",
+   "q1+x",
+   "x OR q1"
+  ],
+  "explain": "或门的两个输入分别是 x 与 q1，所以 J = x + q1。也就是说只要 x = 1 或 q1 = 1 就允许 q2 置位，这在负沿到来时生效。",
+  "ref": "2019S2 Q6",
+  "stem_en": "A synchronous circuit contains a D flip-flop (output q1) and a JK flip-flop (output q2), both negative-edge triggered and with no clear input. The input x drives the D input and one input of an OR gate, q1 drives the other input of that OR gate, and the OR output drives J of the JK flip-flop. Then J = ______ (in terms of x and q1).",
+  "answers_en": [
+   "x+q1",
+   "x + q1",
+   "q1+x",
+   "x OR q1"
+  ],
+  "explain_en": "The two inputs of the OR gate are x and q1, so J = x + q1: whenever x = 1 or q1 = 1, q2 is allowed to set on the next falling edge.",
+  "examOnly": true
+ },
+ {
+  "id": "Y19S2-014",
+  "paper": "final2019s2",
+  "lecture": "L9",
+  "topic": "触发器电路",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "同上电路（D 触发器输出 q1、JK 触发器输出 q2，均为负沿触发）。D 触发器的反相输出 q1' 直接接到 JK 触发器的 K 端，则 K = ______。",
+  "answers": [
+   "q1'",
+   "q1̄",
+   "NOT q1",
+   "q1 bar"
+  ],
+  "explain": "K 端接的是 q1 的反相输出，所以 K = q1'（q1 取反）。由此 q1 = 1 时 K = 0，q2 在负沿按 J 置位或保持；q1 = 0 时 K = 1，q2 在负沿被清 0。输出端由 q1、q2 送入与门，故 z = q1·q2。",
+  "ref": "2019S2 Q6",
+  "stem_en": "In the same circuit (D flip-flop output q1, JK flip-flop output q2, both negative-edge triggered), the inverted output q1' of the D flip-flop drives K of the JK flip-flop, so K = ______.",
+  "answers_en": [
+   "q1'",
+   "q1̄",
+   "NOT q1",
+   "q1 bar"
+  ],
+  "explain_en": "K is connected to the inverted output of q1, so K = q1' (the complement of q1). Hence when q1 = 1, K = 0 and q2 sets according to J or holds on the falling edge; when q1 = 0, K = 1 and q2 is cleared on the falling edge. The output gate ANDs q1 and q2, so z = q1·q2.",
+  "examOnly": true
+ },
+ {
+  "id": "Y19S2-015",
+  "paper": "final2019s2",
+  "lecture": "L9",
+  "topic": "格雷码计数器",
+  "type": "fill",
+  "difficulty": 3,
+  "stem": "一个 3 位格雷码计数器，状态为 xyz（x 为最高位）：输入 v = 0 时按 000→001→011→010→110→111→101→100 递增，v = 1 时按相反方向递减。当 v = 0、当前状态 xyz = 010 时，次态 x*y*z* = ______。",
+  "answers": [
+   "110",
+   "110 (x*=1, y*=1, z*=0)"
+  ],
+  "explain": "递增顺序 000→001→011→010→110→111→101→100 中，010 的下一个状态是 110，只有最高位 x 发生变化，符合格雷码“每次只变 1 位”的特点。",
+  "ref": "2019S2 Q7",
+  "stem_en": "A 3-bit Gray-code counter has state xyz (x the most significant): with input v = 0 it counts upward as 000→001→011→010→110→111→101→100, and with v = 1 it counts in the reverse direction. If v = 0 and the present state is xyz = 010, the next state x*y*z* = ______.",
+  "answers_en": [
+   "110",
+   "110 (x*=1, y*=1, z*=0)"
+  ],
+  "explain_en": "In the upward sequence 000→001→011→010→110→111→101→100 the state after 010 is 110; only the most significant bit x changes, which is the defining property of Gray code (one bit changes per step).",
+  "examOnly": true
+ },
+ {
+  "id": "Y19S2-016",
+  "paper": "final2019s2",
+  "lecture": "L9",
+  "topic": "T 触发器激励",
+  "type": "fill",
+  "difficulty": 4,
+  "stem": "同上 3 位格雷码计数器（xyz，v = 0 时按 000→001→011→010→110→111→101→100 递增），用 T 触发器实现，激励方程为 T = 现态 ⊕ 次态。当 v = 0、当前状态 xyz = 000 时，三个触发器的激励输入 (Tx, Ty, Tz) = ______（用逗号分隔）。",
+  "answers": [
+   "0,0,1",
+   "0, 0, 1",
+   "001",
+   "Tx=0,Ty=0,Tz=1"
+  ],
+  "explain": "v = 0 时 000 的次态是 001，只有 z 从 0 变为 1：Tx = 0 ⊕ 0 = 0，Ty = 0 ⊕ 0 = 0，Tz = 0 ⊕ 1 = 1，所以 (Tx, Ty, Tz) = (0, 0, 1)。T 触发器在 T = 1 时翻转、T = 0 时保持，故只有 z 位需要翻转。",
+  "ref": "2019S2 Q7",
+  "stem_en": "For the same 3-bit Gray-code counter (xyz, counting upward 000→001→011→010→110→111→101→100 when v = 0) implemented with T flip-flops using the excitation equation T = present state ⊕ next state: if v = 0 and the present state is xyz = 000, the excitation inputs are (Tx, Ty, Tz) = ______ (separated by commas).",
+  "answers_en": [
+   "0,0,1",
+   "0, 0, 1",
+   "001",
+   "Tx=0,Ty=0,Tz=1"
+  ],
+  "explain_en": "With v = 0 the next state after 000 is 001, so only z changes from 0 to 1: Tx = 0 ⊕ 0 = 0, Ty = 0 ⊕ 0 = 0 and Tz = 0 ⊕ 1 = 1, giving (Tx, Ty, Tz) = (0, 0, 1). A T flip-flop toggles when T = 1 and holds when T = 0, so only the z stage must toggle.",
+  "examOnly": true
  }
 ];
