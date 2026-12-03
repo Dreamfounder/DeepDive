@@ -751,6 +751,19 @@
   function viewResult(id) {
     const rec = Store.attempts.find(a => a.id === id);
     if (!rec) { app.innerHTML = `<div class="empty">找不到这次作答记录。<a href="#/history">返回历史</a></div>`; return; }
+    if (rec.mode === 'paper') {
+      const p = PAPERS.find(x => x.id === rec.paper);
+      const pct = rec.count ? Math.round(rec.correct / rec.count * 100) : 0;
+      app.innerHTML = `<div class="card center">
+        <p class="muted small">${fmtDate(rec.ts)} · 用时 ${fmtDur(rec.durationSec)}</p>
+        <h2>${esc(p ? (lang() === 'en' ? (p.title_en || p.title) : p.title) : '试卷作答')}</h2>
+        <div style="font-size:46px;font-weight:800">${pct}%</div>
+        <p class="muted">自评 ${rec.correct} / ${rec.count} 分</p>
+        <div class="flex" style="justify-content:center"><a class="btn primary" href="#/paper/${rec.paper}">查看/重做试卷</a>
+        <a class="btn ghost" href="#/history">历史记录</a></div>
+      </div>`;
+      return;
+    }
     const pct = rec.count ? Math.round(rec.correct / rec.count * 100) : 0;
     const byLec = {};
     rec.items.forEach(it => {
@@ -930,7 +943,7 @@
           const scope = r.paper ? paperTitle(r.paper) : (r.lectures && r.lectures.length ? r.lectures.join(' / ') : '全部');
           return `<tr>
             <td>${fmtDate(r.ts)}</td>
-            <td>${r.mode === 'practice' ? '练习' : '考试'}</td>
+            <td>${r.mode === 'practice' ? '练习' : (r.mode === 'paper' ? '试卷' : '考试')}</td>
             <td class="small">${esc(scope)}</td>
             <td><b style="color:${pct >= 80 ? 'var(--ok)' : pct >= 60 ? 'var(--warn)' : 'var(--bad)'}">${r.correct}/${r.count}</b> <span class="muted small">(${pct}%)</span></td>
             <td><span class="chip ${g.g === 'F' ? 'bad' : (g.g === 'C' || g.g === 'D') ? 'warn' : 'ok'}">${g.g}</span></td>
@@ -1311,8 +1324,10 @@
       ${grid}<polyline points="${pts}" fill="none" style="stroke:var(--accent)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"></polyline>${dots}</svg>`;
   }
 
-  /* ---------- 视图：考试 ---------- */
-  const PAPERS = Array.isArray(window.EXAM_PAPERS) ? window.EXAM_PAPERS : [];
+  /* ---------- 视图：考试（结构化试卷） ---------- */
+  const PAPERS = Array.isArray(window.PAPERS) ? window.PAPERS : [];
+  let paperTimer = null;
+
   function paperTitle(id) {
     const p = PAPERS.find(x => x.id === id);
     return p ? (lang() === 'en' ? (p.title_en || p.title) : p.title) : '';
@@ -1322,34 +1337,38 @@
     if (!rs.length) return null;
     return Math.max(...rs.map(r => r.count ? Math.round(r.correct / r.count * 100) : 0));
   }
-  function startPaper(p) {
-    if (!p || !p.qids || !p.qids.length) { toast('这套卷还没有题目'); return; }
-    const s = newSession({ lectures: [], types: [], difficulty: 'mixed', count: p.qids.length, mode: 'exam', minutes: p.minutes, qids: p.qids });
-    if (!s.items.length) { toast('题目未加载'); return; }
-    s.paper = p.id;
-    session = s; saveSession();
-    location.hash = '#/quiz';
+  function paperState(id) {
+    const key = 'deepdive_paper_' + id;
+    let st = null;
+    try { st = JSON.parse(localStorage.getItem(key)); } catch (e) {}
+    const p = PAPERS.find(x => x.id === id);
+    if (!st) st = { answers: {}, marks: {}, submitted: false, startedAt: Date.now(), deadline: Date.now() + (p ? p.minutes : 120) * 60000 };
+    return st;
   }
+  function savePaperState(id, st) {
+    try { localStorage.setItem('deepdive_paper_' + id, JSON.stringify(st)); } catch (e) {}
+  }
+  function stopPaperTimer() { if (paperTimer) { clearInterval(paperTimer); paperTimer = null; } }
+
   function viewExams() {
     app.innerHTML = `
       <div class="flex" style="margin-bottom:12px"><h1 style="margin:0">考试</h1>
         <span class="chip">${PAPERS.length} 套</span><span class="spacer"></span>
         <a class="btn ghost sm" href="#/">返回首页</a></div>
-      <p class="muted small" style="margin:-4px 0 14px">真题按原卷题量与限时组卷；模拟卷按期末题型（Σm、NAND、移位、加减法器、时序、格雷码）命制。</p>
+      <p class="muted small" style="margin:-4px 0 14px">按原卷题型与分值作答（简答/计算/画图），交卷后对照标准答案自评打分。</p>
       <div class="grid g2">
         ${PAPERS.map(p => {
           const best = paperBest(p.id);
           return `<div class="card" style="margin:0">
             <div class="flex" style="margin-bottom:8px">
               <span class="chip ${p.kind === '真题' ? 'warn' : ''}">${esc(p.kind)}</span>
-              <span class="muted small">${p.qids.length} 题 · ${p.minutes} 分钟</span>
+              <span class="muted small">${p.questions.length} 大题 · ${p.total} 分 · ${p.minutes} 分钟</span>
               <span class="spacer"></span>
               ${best == null ? '' : `<span class="chip ok">最佳 ${best}%</span>`}
             </div>
             <h2 style="margin:4px 0 6px">${esc(lang() === 'en' ? (p.title_en || p.title) : p.title)}</h2>
-            <p class="muted small" style="min-height:3em">${esc(p.desc || '')}</p>
             <div class="flex" style="margin-top:10px">
-              <button class="btn primary sm" data-start="${p.id}">开始考试</button>
+              <button class="btn primary sm" data-start="${p.id}">开始作答</button>
               ${best != null ? `<a class="btn sm" href="#/history">查看记录</a>` : ''}
             </div>
           </div>`;
@@ -1357,9 +1376,99 @@
       </div>
       <div class="card" style="margin-top:16px">
         <h2>说明</h2>
-        <p class="muted small">交卷后可以逐题看解析；同一套卷可以到「历史记录 → 重做」原题重刷。考试题不会出现在随机组卷里，避免污染日常练习。</p>
+        <p class="muted small">试卷保留原卷题型：简答、计算、画图题按原样呈现，答案写在输入框里；交卷后显示标准答案与步骤，你自己勾选得分点，系统按分值累计成绩。考试题不进入随机组卷。</p>
       </div>`;
-    app.querySelectorAll('[data-start]').forEach(b => b.onclick = () => startPaper(PAPERS.find(x => x.id === b.dataset.start)));
+    app.querySelectorAll('[data-start]').forEach(b => b.onclick = () => { location.hash = '#/paper/' + b.dataset.start; });
+  }
+
+  function viewPaper(id) {
+    const p = PAPERS.find(x => x.id === id);
+    if (!p) { app.innerHTML = '<div class="empty">找不到这套卷。<a href="#/exams">返回考试</a></div>'; return; }
+    const st = paperState(id);
+    const en = lang() === 'en';
+    const tx = (zh, e) => en ? (e || zh) : zh;
+    const keyOf = (q, pt) => q.n + (pt.label || '');
+    const score = p.questions.reduce((s, q) => s + q.parts.reduce((t, pt) => t + (st.marks[keyOf(q, pt)] ? Number(pt.marks || 0) : 0), 0), 0);
+    const left = Math.max(0, Math.round((st.deadline - Date.now()) / 1000));
+
+    app.innerHTML = `
+      <div class="flex" style="margin-bottom:10px">
+        <a class="btn ghost sm" href="#/exams">← 返回</a>
+        <h1 style="margin:0;font-size:22px">${esc(lang() === 'en' ? (p.title_en || p.title) : p.title)}</h1>
+        <span class="chip">${p.total} 分</span>
+        <span class="spacer"></span>
+        ${st.submitted ? '<span class="chip ok">已交卷</span>' : `<span class="timer" id="ptimer">${fmtDur(left)}</span>`}
+      </div>
+      ${st.submitted ? `<div class="card"><b>自评得分：${score} / ${p.total}</b>　<span class="muted small">勾选每个小题的“已得分”，系统按分值累计。</span></div>` : ''}
+      ${p.questions.map(q => `<div class="card paper-q">
+        <div class="flex" style="margin-bottom:6px"><b style="font-size:16px">Q${q.n}</b><span class="chip">${q.marks} 分</span></div>
+        ${q.stem ? `<div class="qstem" style="font-size:16px">${esc(tx(q.stem, q.stem_en)).replace(/\n/g, '<br>')}</div>` : ''}
+        ${q.parts.map(pt => {
+          const k = keyOf(q, pt);
+          return `<div class="paper-part">
+            <div class="flex"><b>${pt.label ? '(' + pt.label + ')' : ''}</b><span class="muted small">${pt.marks} 分</span></div>
+            ${pt.q ? `<div class="small" style="margin:4px 0">${esc(tx(pt.q, pt.q_en)).replace(/\n/g, '<br>')}</div>` : ''}
+            ${st.submitted
+              ? `<div class="explain"><b>标准答案</b><div style="margin-top:4px">${esc(tx(pt.answer, pt.answer_en)).replace(/\n/g, '<br>')}</div></div>
+                 <button class="btn sm ${st.marks[k] ? 'primary' : ''}" data-mark="${k}" style="margin-top:8px">${st.marks[k] ? '✓ 已得分' : '标记得分'}</button>`
+              : `<textarea class="fill paper-input" data-ans="${k}" rows="3" placeholder="在这里作答…">${esc(st.answers[k] || '')}</textarea>`}
+          </div>`;
+        }).join('')}
+      </div>`).join('')}
+      ${st.submitted
+        ? `<div class="flex" style="margin-top:6px"><button class="btn primary" id="savePaperScore">保存成绩到历史</button>
+             <button class="btn" id="resetPaper">重新作答</button><span class="spacer"></span>
+             <span class="muted small">当前自评：${score} / ${p.total}</span></div>`
+        : `<div class="flex" style="margin-top:6px"><button class="btn primary" id="submitPaper">交卷并查看答案</button>
+             <span class="spacer"></span><span class="muted small">答案会自动保存，可随时离开再回来。</span></div>`}`;
+
+    app.querySelectorAll('[data-ans]').forEach(t => t.oninput = () => {
+      st.answers[t.dataset.ans] = t.value;
+      savePaperState(id, st);
+    });
+    app.querySelectorAll('[data-mark]').forEach(b => b.onclick = () => {
+      const k = b.dataset.mark;
+      st.marks[k] = !st.marks[k];
+      savePaperState(id, st);
+      viewPaper(id);
+    });
+    const submit = document.getElementById('submitPaper');
+    if (submit) submit.onclick = () => {
+      if (!confirmBox('交卷并查看标准答案？')) return;
+      st.submitted = true; savePaperState(id, st); stopPaperTimer(); viewPaper(id);
+    };
+    const saveScore = document.getElementById('savePaperScore');
+    if (saveScore) saveScore.onclick = () => {
+      const rec = {
+        id: 'p' + Date.now().toString(36), paper: id, mode: 'paper', ts: Date.now(),
+        lectures: [], types: [], count: p.total, correct: score,
+        durationSec: Math.round((Date.now() - st.startedAt) / 1000), items: []
+      };
+      Store.addAttempt(rec);
+      toast('成绩已保存');
+      location.hash = '#/history';
+    };
+    const reset = document.getElementById('resetPaper');
+    if (reset) reset.onclick = () => {
+      if (!confirmBox('清除本卷作答与自评，重新开始？')) return;
+      try { localStorage.removeItem('deepdive_paper_' + id); } catch (e) {}
+      viewPaper(id);
+    };
+
+    stopPaperTimer();
+    if (!st.submitted) {
+      paperTimer = setInterval(() => {
+        if (location.hash.indexOf('#/paper/' + id) < 0) { stopPaperTimer(); return; }
+        const remain = Math.max(0, Math.round((st.deadline - Date.now()) / 1000));
+        const el = document.getElementById('ptimer');
+        if (el) { el.textContent = fmtDur(remain); el.classList.toggle('warn', remain <= 60); }
+        if (remain <= 0) {
+          stopPaperTimer();
+          const s2 = paperState(id);
+          if (!s2.submitted) { s2.submitted = true; savePaperState(id, s2); viewPaper(id); toast('时间到，已自动交卷'); }
+        }
+      }, 500);
+    }
   }
 
   /* ---------- 视图：按章背诵 ---------- */
@@ -1670,11 +1779,12 @@
       case 'topics': viewTopics(); break;
       case 'memory': viewMemory(); break;
       case 'exams': viewExams(); break;
+      case 'paper': viewPaper(parts[1]); break;
       default: viewHome();
     }
   }
 
-  window.addEventListener('hashchange', () => { stopTimer(); document.onkeydown = null; router(); });
+  window.addEventListener('hashchange', () => { stopTimer(); stopPaperTimer(); document.onkeydown = null; router(); });
 
   const langBtn = document.getElementById('langBtn');
   function syncLangBtn() { if (langBtn) langBtn.textContent = lang() === 'en' ? '中' : 'EN'; }

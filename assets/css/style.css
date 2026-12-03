@@ -581,3 +581,14 @@ svg.spark { width: 100%; height: 130px; }
   .mem-en { font-size: 14px; }
   .mem-zh { font-size: 13px; }
 }
+
+/* ---------- paper ---------- */
+.paper-q .qstem { white-space: normal; }
+.paper-part {
+  margin: 12px 0; padding: 2px 0 2px 12px;
+  border-left: 2px solid var(--line);
+}
+.paper-input {
+  margin-top: 8px; min-height: 84px; resize: vertical;
+  font-family: inherit; line-height: 1.6;
+}
