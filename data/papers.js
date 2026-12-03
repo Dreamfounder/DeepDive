@@ -33,8 +33,8 @@ window.PAPERS = [
      {
       "label": "c",
       "marks": 5,
-      "q": "排列五步：设备发出请求、CPU 完成当前任务并保存进度、CPU 读取 IVT、CPU 处理全部请求、CPU 恢复进度。",
-      "q_en": "Order the five steps: device sends request, CPU finishes current task and saves progress, CPU reads the IVT, CPU handles all requests, CPU resumes progress.",
+      "q": "把下面五步排成正确顺序：CPU 读取 IVT、设备发出中断请求、CPU 恢复进度、CPU 完成当前任务并保存进度、CPU 处理全部请求。",
+      "q_en": "Order the five steps: CPU reads the IVT, device sends the interrupt request, CPU resumes progress, CPU finishes its current task and saves progress, CPU handles all requests.",
       "answer": "①设备发出中断请求 ②CPU 完成当前任务并保存进度 ③CPU 读中断向量表 ④CPU 处理全部中断请求 ⑤CPU 恢复进度（1-2-3-4-5）。",
       "answer_en": "1 device request → 2 finish current task and save progress → 3 read IVT → 4 handle all requests → 5 resume (1-2-3-4-5)."
      }
@@ -121,8 +121,8 @@ window.PAPERS = [
      {
       "label": "b",
       "marks": 14,
-      "q": "7 组输入对应的输出。",
-      "q_en": "Output for the seven input combinations.",
+      "q": "对 000、001、010、011、100、101、111 这 7 组输入，求输出 = NOT((X OR Y) AND Z)。",
+      "q_en": "For the seven inputs 000, 001, 010, 011, 100, 101 and 111, find Output = NOT((X OR Y) AND Z).",
       "answer": "①000→1 ②001→1 ③010→1 ④100→1 ⑤011→0 ⑥101→0 ⑦111→0。",
       "answer_en": "(1) 000→1 (2) 001→1 (3) 010→1 (4) 100→1 (5) 011→0 (6) 101→0 (7) 111→0."
      }
@@ -172,7 +172,7 @@ window.PAPERS = [
       "label": "a",
       "marks": 2,
       "q": "F(A,B,C) = A + BC",
-      "q_en": "F(A,B,C) = A + BC",
+      "q_en": "Find the minterm (Σm) expression for each of the following equations.",
       "answer": "A = 1 时覆盖 m4(100)、m5(101)、m6(110)、m7(111)；BC = 1 时覆盖 m3(011)、m7(111)（m7 重复）。故 F = Σm(3,4,5,6,7)。",
       "answer_en": "A = 1 gives m4 (100), m5 (101), m6 (110), m7 (111); BC = 1 gives m3 (011) and m7 (111) (m7 counted twice). Hence F = Σm(3,4,5,6,7)."
      },
@@ -196,7 +196,7 @@ window.PAPERS = [
       "label": "a",
       "marks": 3,
       "q": "F(A,B,C) = B + AC",
-      "q_en": "F(A,B,C) = B + AC",
+      "q_en": "Draw the following logic circuits using NAND gates only.",
       "answer": "F = B + AC = [(B')·(AC)']'，用 3 个 NAND 门即可：① N1 = NAND(A,C) = (AC)'；② N2 = NAND(B,B) = B'；③ N3 = NAND(N2,N1) = (B'·(AC)')' = B + AC = F。画图：A、C 接 N1 的两个输入；B 同时接 N2 的两个输入；N1、N2 的输出接 N3 的两个输入，N3 的输出即 F。",
       "answer_en": "F = B + AC = [(B')·(AC)']', which needs only 3 NAND gates: (1) N1 = NAND(A,C) = (AC)'; (2) N2 = NAND(B,B) = B'; (3) N3 = NAND(N2,N1) = (B'·(AC)')' = B + AC = F. Drawing: A and C into the two inputs of N1; B into both inputs of N2; outputs of N1 and N2 into N3, whose output is F."
      },
@@ -205,8 +205,8 @@ window.PAPERS = [
       "marks": 5,
       "q": "把图中电路（输入 A、B、C）改用 NAND 门重画。",
       "q_en": "Redraw the circuit shown in the figure (inputs A, B, C) using NAND gates only.",
-      "answer": "原电路逐级为：G1 = A + B'（OR 门，B 端带反相圆圈），G2 = A·C（AND 门），G3 = (G1·G2)'（NAND 门），输出级 G4 为 C 与 G3 相或，即 F = [(A+B')(AC)]' + C。\n只用 NAND 的等效电路（8 个 NAND 门）：\nN1 = NAND(A,A) = A'；N2 = NAND(N1,B) = A + B'（代替 G1）\nN3 = NAND(A,C) = (AC)'；N4 = NAND(N3,N3) = A·C（代替 G2）\nN5 = NAND(N2,N4) = [(A+B')(AC)]' = G3（原来的 NAND 门保留）\nN6 = NAND(N5,N5) = G3\nN7 = NAND(C,C) = C'\nN8 = NAND(N6,N7) = G3 + C = F（代替输出 OR 门）\n连线：A 接 N1 的两个输入及 N3 的一个输入；B 接 N2 的另一输入；C 接 N3 的另一输入和 N7 的两个输入；N5 的输出接 N6 的两个输入；N6、N7 的输出接 N8；N8 输出为 F。",
-      "answer_en": "The given circuit, stage by stage, is: G1 = A + B' (OR gate with an inverted input bubble on B), G2 = A·C (AND gate), G3 = (G1·G2)' (NAND gate), and the output stage ORs G3 with C, i.e. F = [(A+B')(AC)]' + C.\nNAND-only equivalent (8 NAND gates):\nN1 = NAND(A,A) = A'; N2 = NAND(N1,B) = A + B' (replaces G1)\nN3 = NAND(A,C) = (AC)'; N4 = NAND(N3,N3) = A·C (replaces G2)\nN5 = NAND(N2,N4) = [(A+B')(AC)]' = G3 (the original NAND stays)\nN6 = NAND(N5,N5) = G3\nN7 = NAND(C,C) = C'\nN8 = NAND(N6,N7) = G3 + C = F (replaces the output OR)\nWiring: A to both inputs of N1 and to one input of N3; B to the other input of N2; C to the other input of N3, to both inputs of N7; N5 output to both inputs of N6; N6 and N7 outputs to N8; N8 output is F."
+      "answer": "原电路逐级为：G1 = A + B'（OR 门，B 端带反相圆圈），G2 = A·C（AND 门），G3 = (G1·G2)'（NAND 门），输出级 G4 为 C 与 G3 相或，即 F = [(A+B')(AC)]' + C。\n只用 NAND 的等效电路（8 个 NAND 门）：\nN1 = NAND(A,A) = A'；N2 = NAND(N1,B) = A + B'（代替 G1）\nN3 = NAND(A,C) = (AC)'；N4 = NAND(N3,N3) = A·C（代替 G2）\nN5 = NAND(N2,N4) = [(A+B')(AC)]' = G3（原来的 NAND 门保留）\nN6 = NAND(N5,N5) = G3'（两输入并接作反相器）\nN7 = NAND(C,C) = C'\nN8 = NAND(N6,N7) = G3' + C = G3 + C = F（代替输出 OR 门）\n连线：A 接 N1 的两个输入及 N3 的一个输入；B 接 N2 的另一输入；C 接 N3 的另一输入和 N7 的两个输入；N5 的输出接 N6 的两个输入；N6、N7 的输出接 N8；N8 输出为 F。\n注意：按转录的连线 G3=(AC)'，F=(AC)'+C≡1；原卷图 1 的连线可能与此不同，做题时以原图为准。",
+      "answer_en": "The given circuit, stage by stage, is: G1 = A + B' (OR gate with an inverted input bubble on B), G2 = A·C (AND gate), G3 = (G1·G2)' (NAND gate), and the output stage ORs G3 with C, i.e. F = [(A+B')(AC)]' + C.\nNAND-only equivalent (8 NAND gates):\nN1 = NAND(A,A) = A'; N2 = NAND(N1,B) = A + B' (replaces G1)\nN3 = NAND(A,C) = (AC)'; N4 = NAND(N3,N3) = A·C (replaces G2)\nN5 = NAND(N2,N4) = [(A+B')(AC)]' = G3 (the original NAND stays)\nN6 = NAND(N5,N5) = G3' (both inputs tied: inverter)\nN7 = NAND(C,C) = C'\nN8 = NAND(N6,N7) = G3' + C = G3 + C = F (replaces the output OR)\nWiring: A to both inputs of N1 and to one input of N3; B to the other input of N2; C to the other input of N3, to both inputs of N7; N5 output to both inputs of N6; N6 and N7 outputs to N8; N8 output is F.\nNote: with the transcribed wiring G3=(AC)' and F=(AC)'+C≡1; the original Figure 1 may differ, so check the figure."
      }
     ]
    },
@@ -309,8 +309,8 @@ window.PAPERS = [
    {
     "n": 6,
     "marks": 12,
-    "stem": "根据图 3（3 位 Gray 码加/减计数器的状态图），完成状态表（表 2），并在不用激励表的情况下，用卡诺图求出每个 JK 触发器（Ja Ka、Jb Kb、Jc Kc）的 SOP，以构成满足下列条件的 3 位（xyz，即 a b c）Gray 码计数器：当输入 y = 1 时按 Gray 码向上计数；当输入 y = 0 时按 Gray 码向下计数。表 2 的列为：最小项编号 / 输入 y / 现态 a b c / 次态 a* b* c*，其中最小项编号 = 8y+4a+2b+c。",
-    "stem_en": "Based on Figure 3, fill up the state table (Table 2) and without excitation table get the SOP (sum of product) for each JK flip flop (Ja Ka, Jb Kb and Jc Kc) using K-Map to develop a 3-bit (xyz) Gray code counter with the following characteristics: when input y = 1, machine counts upward in Gray code; when input y = 0, machine counts downward in Gray code. Table 2 has columns: minterm number / input y / current state a b c / next state a* b* c*, where the minterm number = 8y + 4a + 2b + c.",
+    "stem": "根据图 3（3 位 Gray 码加/减计数器的状态图），完成状态表（表 2），并在不用激励表的情况下，用卡诺图求出每个 JK 触发器（Ja Ka、Jb Kb、Jc Kc）的 SOP，以构成一个 3 位 Gray 码计数器（状态位 a、b、c，控制输入 y）：当输入 y = 1 时按 Gray 码向上计数；当输入 y = 0 时按 Gray 码向下计数。表 2 的列为：最小项编号 / 输入 y / 现态 a b c / 次态 a* b* c*，其中最小项编号 = 8y+4a+2b+c。",
+    "stem_en": "Based on Figure 3, fill up the state table (Table 2) and without excitation table get the SOP (sum of product) for each JK flip flop (Ja Ka, Jb Kb and Jc Kc) using K-Map to develop a 3-bit Gray code counter (state bits a, b, c; control input y) with the following characteristics: when input y = 1, the machine counts upward in Gray code; when input y = 0, the machine counts downward in Gray code. Table 2 has columns: minterm number / input y / current state a b c / next state a* b* c*, where the minterm number = 8y + 4a + 2b + c.",
     "parts": [
      {
       "label": "",
@@ -327,7 +327,7 @@ window.PAPERS = [
  {
   "id": "final2016s1",
   "title": "2016 S1 期末",
-  "title_en": "2016 S1 期末",
+  "title_en": "2016 Semester I Final Examination",
   "kind": "真题",
   "minutes": 120,
   "total": 50,
@@ -403,7 +403,7 @@ window.PAPERS = [
       "label": "a",
       "marks": 5,
       "q": "写出该电路的输出表达式。",
-      "q_en": "Write the output expression for the circuit.",
+      "q_en": "Refer to the logic circuit in Diagram 1.",
       "answer": "设 G1 = (A' + B)'，G2 = (BC)'，G3 = (G1·G2)'，G4 = (G3 + D)'，Z = G4'。\n则 Z = [((A' + B)'·(BC)')' + D]。\n（未化简的最终输出表达式。）",
       "answer_en": "Let G1 = (A' + B)', G2 = (BC)', G3 = (G1·G2)', G4 = (G3 + D)', and Z = G4'.\nThen Z = [((A' + B)'·(BC)')' + D].\n(This is the unsimplified final output expression.)"
      },
@@ -427,9 +427,9 @@ window.PAPERS = [
       "label": "",
       "marks": 10,
       "q": "求表中四组输入对应的 Σ1、Σ2、Σ3、Σ4、Σ5。",
-      "q_en": "Determine Σ1, Σ2, Σ3, Σ4 and Σ5 for the four rows of the table.",
-      "answer": "按 X4X3X2X1 + Y4Y3Y2Y1 作 4 位加法，结果为 5 位 Σ5Σ4Σ3Σ2Σ1：\n1) 1001 + 1000 = 10001 → Σ1=1, Σ2=0, Σ3=0, Σ4=0, Σ5=1。\n2) 0101 + 1011 = 10000 → Σ1=0, Σ2=0, Σ3=0, Σ4=0, Σ5=1。\n3) 0100 + 1100 = 10000 → Σ1=0, Σ2=0, Σ3=0, Σ4=0, Σ5=1。\n4) 1101 + 1110 = 11011 → Σ1=1, Σ2=1, Σ3=0, Σ4=1, Σ5=1。\n所以表中 Σ1~Σ5 四行依次为：1,0,0,0,1；0,0,0,0,1；0,0,0,0,1；1,1,0,1,1。",
-      "answer_en": "Add X4X3X2X1 and Y4Y3Y2Y1 as 4-bit numbers; the 5-bit result is Σ5Σ4Σ3Σ2Σ1:\n1) 1001 + 1000 = 10001 → Σ1=1, Σ2=0, Σ3=0, Σ4=0, Σ5=1.\n2) 0101 + 1011 = 10000 → Σ1=0, Σ2=0, Σ3=0, Σ4=0, Σ5=1.\n3) 0100 + 1100 = 10000 → Σ1=0, Σ2=0, Σ3=0, Σ4=0, Σ5=1.\n4) 1101 + 1110 = 11011 → Σ1=1, Σ2=1, Σ3=0, Σ4=1, Σ5=1.\nHence the four rows of Σ1~Σ5 are: 1,0,0,0,1; 0,0,0,0,1; 0,0,0,0,1; 1,1,0,1,1."
+      "q_en": "Using a 4-bit parallel adder as shown in Diagram 2, determine the output Σ for the given inputs in the following table.",
+      "answer": "按 X4X3X2X1 + Y4Y3Y2Y1 作 4 位加法（Y1 是最低位，故 Y4Y3Y2Y1 要把表中 Y1–Y4 倒过来读），5 位结果为 Σ5Σ4Σ3Σ2Σ1：\n1) 1001 + 0001 = 01010 → Σ1=0, Σ2=1, Σ3=0, Σ4=1, Σ5=0。\n2) 1010 + 1101 = 10111 → Σ1=1, Σ2=1, Σ3=1, Σ4=0, Σ5=1。\n3) 0010 + 0011 = 00101 → Σ1=1, Σ2=0, Σ3=1, Σ4=0, Σ5=0。\n4) 1011 + 0111 = 10010 → Σ1=0, Σ2=1, Σ3=0, Σ4=0, Σ5=1。\n四行 Σ1~Σ5 依次为：0,1,0,1,0；1,1,1,0,1；1,0,1,0,0；0,1,0,0,1。",
+      "answer_en": "Add X4X3X2X1 and Y4Y3Y2Y1 as 4-bit numbers (Y1 is the LSB, so Y4Y3Y2Y1 reverses the table's Y1–Y4); the 5-bit result is Σ5Σ4Σ3Σ2Σ1:\n1) 1001 + 0001 = 01010 → Σ1=0, Σ2=1, Σ3=0, Σ4=1, Σ5=0.\n2) 1010 + 1101 = 10111 → Σ1=1, Σ2=1, Σ3=1, Σ4=0, Σ5=1.\n3) 0010 + 0011 = 00101 → Σ1=1, Σ2=0, Σ3=1, Σ4=0, Σ5=0.\n4) 1011 + 0111 = 10010 → Σ1=0, Σ2=1, Σ3=0, Σ4=0, Σ5=1."
      }
     ]
    },
@@ -443,7 +443,7 @@ window.PAPERS = [
       "label": "",
       "marks": 10,
       "q": "画出 Q 的时序波形（初始 Q=0）。",
-      "q_en": "Draw the timing waveform of Q (initially Q=0).",
+      "q_en": "Refer to Diagram 3 and complete the timing diagram in Diagram 4, showing the Q output (which is initially LOW).",
       "answer": "J = J1J2J3，K = K1K2K3。按上升沿触发、并在每个上升沿前读取 J、K（建立时间约定）：\n\n| 时钟上升沿 | J1J2J3 | J | K1K2K3 | K | Q（该沿之后） |\n|---|---|---|---|---|---|\n| 1 | 101 | 0 | 001 | 0 | 0（保持） |\n| 2 | 001 | 0 | 010 | 0 | 0（保持） |\n| 3 | 011 | 0 | 111 | 1 | 0（清零） |\n| 4 | 011 | 0 | 111 | 1 | 0（清零） |\n| 5 | 111 | 1 | 111 | 1 | 1（翻转） |\n| 6 | 010 | 0 | 001 | 0 | 1（保持） |\n\n因此 Q 初始为 0；第 1、2 个时钟沿保持 0，第 3、4 个时钟沿被清零为 0，第 5 个时钟沿因 J=K=1 翻转为 1，第 6 个时钟沿因 J=K=0 保持 1。时序图：Q 在前 4 个时钟周期为低，在第 5 个时钟上升沿由低变高，之后保持高；SET、CLR 始终为高（无效）。",
       "answer_en": "J = J1J2J3 and K = K1K2K3. Assuming positive-edge triggering and sampling J, K just before each rising edge (setup-time convention):\n\n| Clock rising edge | J1J2J3 | J | K1K2K3 | K | Q (after edge) |\n|---|---|---|---|---|---|\n| 1 | 101 | 0 | 001 | 0 | 0 (hold) |\n| 2 | 001 | 0 | 010 | 0 | 0 (hold) |\n| 3 | 011 | 0 | 111 | 1 | 0 (reset) |\n| 4 | 011 | 0 | 111 | 1 | 0 (reset) |\n| 5 | 111 | 1 | 111 | 1 | 1 (toggle) |\n| 6 | 010 | 0 | 001 | 0 | 1 (hold) |\n\nThus Q starts at 0, holds 0 at edges 1-2, is reset to 0 at edges 3-4, toggles to 1 at edge 5 because J=K=1, and holds 1 at edge 6 because J=K=0. Timing waveform: Q is LOW for the first four clock periods, goes HIGH at the fifth rising edge, and remains HIGH afterwards; SET and CLR stay HIGH (inactive)."
      }
@@ -606,8 +606,8 @@ window.PAPERS = [
       "marks": 6,
       "q": "画出 JK 触发器的卡诺图，并求出 JK 触发器方程（JA、KA、JB、KB、JC、KC）。",
       "q_en": "Show the maps for JK flip flops and get the JK flip-flop equation. (JA, KA, JB, KB, JC and KC)",
-      "answer": "利用 JK 激励表（0→0：J=0,K=x；0→1：J=1,K=x；1→0：J=x,K=1；1→1：J=x,K=0），把 000、011、100 三个未用状态作为无关项，卡诺图化简得：\nJA = A'\nKA = B' + C'\nJB = C\nKB = A\nJC = A·C'\nKC = A·B'\n\n对应卡诺图分组：JA 取 A'（覆盖 001、010，另含无关项 000、011）；KA 取 B'（000、001、100、101）与 C'（010、011、100、110）；JB 取 C（001、011、101、111）；KB 取 A（100、101、110、111）；JC 取 A·C'（100、110）；KC 取 A·B'（100、101）。",
-      "answer_en": "Using the JK excitation table (0→0: J=0,K=x; 0→1: J=1,K=x; 1→0: J=x,K=1; 1→1: J=x,K=0) and treating the unused states 000, 011 and 100 as don't-cares, the K-maps give:\nJA = A'\nKA = B' + C'\nJB = C\nKB = A\nJC = A·C'\nKC = A·B'\n\nCorresponding K-map groups: JA = A' (covers 001, 010 plus don't-cares 000, 011); KA = B' (000, 001, 100, 101) + C' (010, 011, 100, 110); JB = C (001, 011, 101, 111); KB = A (100, 101, 110, 111); JC = A·C' (100, 110); KC = A·B' (100, 101)."
+      "answer": "利用 JK 激励表（0→0：J=0,K=x；0→1：J=1,K=x；1→0：J=x,K=1；1→1：J=x,K=0），把 000、011、100 三个未用状态作为无关项，卡诺图化简得：\nJA = A'\nKA = B' + C'\nJB = C\nKB = A\nJC = A·C'\nKC = A·B'\n\n对应卡诺图分组：JA 取 A'（覆盖 001、010，另含无关项 000、011）；KA 取 B'（000、001、100、101）与 C'（000、010、100、110）；JB 取 C（001、011、101、111）；KB 取 A（100、101、110、111）；JC 取 A·C'（100、110）；KC 取 A·B'（100、101）。",
+      "answer_en": "Using the JK excitation table (0→0: J=0,K=x; 0→1: J=1,K=x; 1→0: J=x,K=1; 1→1: J=x,K=0) and treating the unused states 000, 011 and 100 as don't-cares, the K-maps give:\nJA = A'\nKA = B' + C'\nJB = C\nKB = A\nJC = A·C'\nKC = A·B'\n\nCorresponding K-map groups: JA = A' (covers 001, 010 plus don't-cares 000, 011); KA = B' (000, 001, 100, 101) + C' (000, 010, 100, 110); JB = C (001, 011, 101, 111); KB = A (100, 101, 110, 111); JC = A·C' (100, 110); KC = A·B' (100, 101)."
      },
      {
       "label": "b",
@@ -743,7 +743,7 @@ window.PAPERS = [
       "label": "c",
       "marks": 3,
       "q": "在只提供三种逻辑门（或门 OR、非门 NOT、异或门 XOR）的情况下，构建段 L1、L2 和 L3 的组合逻辑电路。",
-      "q_en": "Given only THREE types of logic gates which are OR gate, NOT gate and Exlcusive-OR gate, build the combinational logic circuit for segment L1, L2 and L3.",
+      "q_en": "Given only THREE types of logic gates which are OR gate, NOT gate and Exclusive-OR gate, build the combinational logic circuit for segment L1, L2 and L3.",
       "answer": "利用恒等式 BD + B'D' = (B ⊕ D)' 与 CD + C'D' = (C ⊕ D)'：\nL1 = A + C + (B ⊕ D)'  →  B、D 接一个 XOR，其输出经 NOT 后与 A、C 一起送入 3 输入 OR。\nL2 = B' + (C ⊕ D)'  →  C、D 接一个 XOR，其输出经 NOT 后与 B'（B 经 NOT）送入 OR。\nL3 = B + C' + D  →  B、C'（C 经 NOT）、D 送入 3 输入 OR。\n全部只用 OR、NOT、XOR 三种门实现。",
       "answer_en": "Using BD + B'D' = (B ⊕ D)' and CD + C'D' = (C ⊕ D)':\nL1 = A + C + (B ⊕ D)'  → feed B, D to one XOR, invert its output with a NOT, then OR it with A and C.\nL2 = B' + (C ⊕ D)'  → feed C, D to one XOR, invert it with a NOT, then OR it with B' (B through a NOT).\nL3 = B + C' + D  → OR together B, C' (C through a NOT) and D.\nOnly OR, NOT and XOR gates are used."
      }
@@ -760,8 +760,8 @@ window.PAPERS = [
       "marks": 5,
       "q": "",
       "q_en": "",
-      "answer": "以 X1、Y1 为最低位，数值等于 X4X3X2X1（同理 Y4Y3Y2Y1）所表示的二进制数：\n第 1 行：X4X3X2X1 = 1001₂ = 9，Y = 1000₂ = 1，和 = 10 = 01010₂ → Σ5Σ4Σ3Σ2Σ1 = 01010，即 Σ1=0, Σ2=1, Σ3=0, Σ4=1, Σ5=0\n第 2 行：X = 1010₂ = 10，Y = 1101₂ = 13，和 = 23 = 10111₂ → Σ1=1, Σ2=1, Σ3=1, Σ4=0, Σ5=1\n第 3 行：X = 0010₂ = 2，Y = 0011₂ = 3，和 = 5 = 00101₂ → Σ1=1, Σ2=0, Σ3=1, Σ4=0, Σ5=0\n第 4 行：X = 1011₂ = 11，Y = 0111₂ = 7，和 = 18 = 10010₂ → Σ1=0, Σ2=1, Σ3=0, Σ4=0, Σ5=1\n（四行 Σ5Σ4Σ3Σ2Σ1 依次为 01010、10111、00101、10010）",
-      "answer_en": "With X1, Y1 as the least-significant bits, the value is the binary number X4X3X2X1 (and Y4Y3Y2Y1):\nRow 1: X = 1001₂ = 9, Y = 1000₂ = 1, sum = 10 = 01010₂ → Σ1=0, Σ2=1, Σ3=0, Σ4=1, Σ5=0\nRow 2: X = 1010₂ = 10, Y = 1101₂ = 13, sum = 23 = 10111₂ → Σ1=1, Σ2=1, Σ3=1, Σ4=0, Σ5=1\nRow 3: X = 0010₂ = 2, Y = 0011₂ = 3, sum = 5 = 00101₂ → Σ1=1, Σ2=0, Σ3=1, Σ4=0, Σ5=0\nRow 4: X = 1011₂ = 11, Y = 0111₂ = 7, sum = 18 = 10010₂ → Σ1=0, Σ2=1, Σ3=0, Σ4=0, Σ5=1\n(The four Σ5Σ4Σ3Σ2Σ1 words are 01010, 10111, 00101, 10010.)"
+      "answer": "以 X1、Y1 为最低位，数值等于 X4X3X2X1（同理 Y4Y3Y2Y1）所表示的二进制数：\n第 1 行：X4X3X2X1 = 1001₂ = 9，Y4Y3Y2Y1 = 0001₂ = 1，和 = 10 = 01010₂ → Σ5Σ4Σ3Σ2Σ1 = 01010，即 Σ1=0, Σ2=1, Σ3=0, Σ4=1, Σ5=0\n第 2 行：X = 1010₂ = 10，Y = 1101₂ = 13，和 = 23 = 10111₂ → Σ1=1, Σ2=1, Σ3=1, Σ4=0, Σ5=1\n第 3 行：X = 0010₂ = 2，Y = 0011₂ = 3，和 = 5 = 00101₂ → Σ1=1, Σ2=0, Σ3=1, Σ4=0, Σ5=0\n第 4 行：X = 1011₂ = 11，Y = 0111₂ = 7，和 = 18 = 10010₂ → Σ1=0, Σ2=1, Σ3=0, Σ4=0, Σ5=1\n（四行 Σ5Σ4Σ3Σ2Σ1 依次为 01010、10111、00101、10010）",
+      "answer_en": "With X1, Y1 as the least-significant bits, the value is the binary number X4X3X2X1 (and Y4Y3Y2Y1):\nRow 1: X = 1001₂ = 9, Y4Y3Y2Y1 = 0001₂ = 1, sum = 10 = 01010₂ → Σ1=0, Σ2=1, Σ3=0, Σ4=1, Σ5=0\nRow 2: X = 1010₂ = 10, Y = 1101₂ = 13, sum = 23 = 10111₂ → Σ1=1, Σ2=1, Σ3=1, Σ4=0, Σ5=1\nRow 3: X = 0010₂ = 2, Y = 0011₂ = 3, sum = 5 = 00101₂ → Σ1=1, Σ2=0, Σ3=1, Σ4=0, Σ5=0\nRow 4: X = 1011₂ = 11, Y = 0111₂ = 7, sum = 18 = 10010₂ → Σ1=0, Σ2=1, Σ3=0, Σ4=0, Σ5=1\n(The four Σ5Σ4Σ3Σ2Σ1 words are 01010, 10111, 00101, 10010.)"
      }
     ]
    },
@@ -783,7 +783,7 @@ window.PAPERS = [
       "label": "b",
       "marks": 4,
       "q": "根据 6a 求得的 JK 触发器方程，求出不在循环中的状态（即 000、011、100）的次态，并完成下表（列出各触发器的 J、K 输入与次态）。",
-      "q_en": "Based on the JK flip-flop equation from question 6a, get the next state for the states that are not in the cycle (i.e. 000; 011; 100).",
+      "q_en": "Based on the JK flip-flop equation from question 6a, get the next state for the states that are not in the cycle (i.e. 000; 011; 100). Then complete the table below, listing each flip-flop's J and K inputs and its next state.",
       "answer": "A B C | JA KA JB KB JC KC | A* B* C*\n0 0 0 | 1  0  1  0  0  0  | 1  1  0\n0 1 1 | 1  0  0  0  0  0  | 1  1  1\n1 0 0 | 0  1  1  1  0  1  | 0  1  0\n即 000 → 110，011 → 111，100 → 010，三个未用状态都能在一个时钟内进入主循环。",
       "answer_en": "A B C | JA KA JB KB JC KC | A* B* C*\n0 0 0 | 1  0  1  0  0  0  | 1  1  0\n0 1 1 | 1  0  0  0  0  0  | 1  1  1\n1 0 0 | 0  1  1  1  0  1  | 0  1  0\ni.e. 000 → 110, 011 → 111, 100 → 010; every unused state re-enters the main cycle within one clock."
      },
@@ -807,7 +807,7 @@ window.PAPERS = [
       "label": "a",
       "marks": 2,
       "q": "右旋（Rotate-Right）2 个时钟脉冲？",
-      "q_en": "Rotate-Right with 2 clock pulse?",
+      "q_en": "If a register starts in state 101001111000, what is its state after each of the following operations?",
       "answer": "右旋 1 位：010100111100；右旋 2 位：001010011110。（即把最低 2 位 00 移到最高位，其余右移）",
       "answer_en": "Rotate right once: 010100111100; rotate right twice: 001010011110 (the two least-significant bits 00 move to the front)."
      },
@@ -1020,8 +1020,8 @@ window.PAPERS = [
       "marks": 4,
       "q": "用卡诺图求下列表达式的最简 POS：F = (Ā + B̄ + C + D̄)(Ā + B + C̄ + D)(Ā + B̄ + C̄ + D̄)",
       "q_en": "Use a Karnaugh map to find the minimum POS for the following expression: F = (Ā + B̄ + C + D̄)(Ā + B + C̄ + D)(Ā + B̄ + C̄ + D̄)",
-      "answer": "步骤：\n① 每个和项是一个最大项（该组合使括号为 0）：\n· (A + B̄ + C + D̄) → A=0,B=1,C=0,D=1 → M5；\n· (Ā + B + C̄ + D) → A=1,B=0,C=1,D=0 → M10；\n· (A + B̄ + C̄ + D̄) → A=0,B=1,C=1,D=1 → M7。\n即 F = ΠM(5,7,10)。\n② 画 4 变量卡诺图（行 AB = 00,01,11,10；列 CD = 00,01,11,10），在三格处填 0。\n③ M5 与 M7 相邻，合并消去 C → (A + B̄ + D̄)；M10 四周无其他 0 可合并 → (Ā + B + C̄ + D)。\n最终答案：F = (A + B̄ + D̄)(Ā + B + C̄ + D)。",
-      "answer_en": "Steps:\n① Each sum term is a maxterm (the combination that makes it 0): (A+B̄+C+D̄) -> M5, (Ā+B+C̄+D) -> M10, (A+B̄+C̄+D̄) -> M7, i.e. F = ΠM(5,7,10).\n② Plot the three 0s on a 4-variable K-map (rows AB = 00,01,11,10; columns CD = 00,01,11,10).\n③ M5 and M7 are adjacent: combine and drop C -> (A + B̄ + D̄); M10 has no adjacent 0 -> (Ā + B + C̄ + D).\nFinal answer: F = (A + B̄ + D̄)(Ā + B + C̄ + D)."
+      "answer": "每个和项是一个最大项（使括号为 0 的输入组合）：\n· (Ā+B̄+C+D̄)：A=1,B=1,C=0,D=1 → M13；\n· (Ā+B+C̄+D)：A=1,B=0,C=1,D=0 → M10；\n· (Ā+B̄+C̄+D̄)：A=1,B=1,C=1,D=1 → M15。\n即 F = ΠM(10,13,15)。卡诺图上 M13 与 M15 只差 C，可合并消去 C → (Ā+B̄+D̄)；M10 孤立 → (Ā+B+C̄+D)。\n最终答案：F = (Ā+B̄+D̄)(Ā+B+C̄+D)。",
+      "answer_en": "Each sum term is a maxterm (the input combination that makes it 0):\n(Ā+B̄+C+D̄) → A=1,B=1,C=0,D=1 → M13; (Ā+B+C̄+D) → A=1,B=0,C=1,D=0 → M10; (Ā+B̄+C̄+D̄) → A=1,B=1,C=1,D=1 → M15.\nSo F = ΠM(10,13,15). On the K-map M13 and M15 differ only in C, so they combine to (Ā+B̄+D̄); M10 is isolated → (Ā+B+C̄+D).\nFinal answer: F = (Ā+B̄+D̄)(Ā+B+C̄+D)."
      }
     ]
    },
@@ -1098,8 +1098,8 @@ window.PAPERS = [
      {
       "label": "a",
       "marks": 3,
-      "q": "右移（Shift-Right）3 个时钟脉冲？",
-      "q_en": "Shift-Right with 3 clock pulse?",
+      "q": "逻辑右移（Logical Shift-Right，高位补 0）3 个时钟脉冲？",
+      "q_en": "logical shift-right (zeros shifted in at the MSB) with 3 clock pulse?",
       "answer": "步骤：\n① 原值：1010 1010 0100 1100。\n② 逻辑右移：每次最高位补 0，其余右移一位。\n· 右移 1 次：0101 0101 0010 0110\n· 右移 2 次：0010 1010 1001 0011\n· 右移 3 次：0001 0101 0100 1001\n最终答案：0001010101001001。",
       "answer_en": "Steps:\n① Initial value: 1010 1010 0100 1100.\n② Logical shift right (0 filled at the MSB, one position per pulse):\n· after 1: 0101 0101 0010 0110\n· after 2: 0010 1010 1001 0011\n· after 3: 0001 0101 0100 1001\nFinal answer: 0001010101001001."
      },
@@ -1263,7 +1263,7 @@ window.PAPERS = [
     "n": 7,
     "marks": 9,
     "stem": "根据表 3，用 T 触发器求出一个 3 位（xyz）Gray 码计数器的状态表与激励表，其特性如下：\n· 当输入 v = 0 时，机器按 Gray 码递增计数；\n· 当输入 v = 1 时，机器按 Gray 码递减计数。\n原卷表 3 已列出 16 行的当前状态 v,x,y,z，要求填出次态 x*、y*、z* 与 T 触发器输入 Tx、Ty、Tz。",
-    "stem_en": "Based on Table 3, get a state and excitation table that using T flip flop to develop a 3-bit (xyz) gray code counter with the following characteristics: When input given w = 0, machine count upward in Gray code; When input given w = 1, machine count downward in Gray code. (Table 3 lists current state v,x,y,z for 16 rows; fill in the next state x*,y*,z* and the flip-flop inputs Tx,Ty,Tz.)",
+    "stem_en": "Based on Table 3, get a state and excitation table that using T flip flop to develop a 3-bit (xyz) gray code counter with the following characteristics: When the input v = 0, machine count upward in Gray code; When the input v = 1, machine count downward in Gray code. (Table 3 lists current state v,x,y,z for 16 rows; fill in the next state x*,y*,z* and the flip-flop inputs Tx,Ty,Tz.)",
     "parts": [
      {
       "label": "",
@@ -1304,8 +1304,8 @@ window.PAPERS = [
       "marks": 3,
       "q": "F(A,B,C,D) = Σm(1,3,7,11,15) + d(0,2,5)。用卡诺图求最简与或式，并指出利用了哪些无关项。",
       "q_en": "F(A,B,C,D) = Σm(1,3,7,11,15) + d(0,2,5). Use a Karnaugh map to find the minimal SOP and state which don't-care terms are used.",
-      "answer": "卡诺图分组：m1,m3,d5,m7 → A'D；m3,m7,m11,m15 → CD。\n所以 F = A'D + CD = D(A' + C)。\n利用的无关项：d5 与 m1,m3,m7 组成 4 格组，得到 A'D。",
-      "answer_en": "K-map groups: m1,m3,d5,m7 → A'D; m3,m7,m11,m15 → CD.\nThus F = A'D + CD = D(A' + C).\nThe don't-care term used is d5, grouped with m1,m3,m7 to give A'D."
+      "answer": "卡诺图分组：m1,m3,d5,m7 → A'D；m3,m7,m11,m15 → CD。\n所以 F = A'D + CD = D(A' + C)。\n利用的无关项：d5 与 m1,m3,m7 组成 4 格组，得到 A'D。\n另解（同样 2 项 4 文字，也应给分）：F = A'B' + CD（A'B' 利用 d0、d2）。",
+      "answer_en": "K-map groups: m1,m3,d5,m7 → A'D; m3,m7,m11,m15 → CD.\nThus F = A'D + CD = D(A' + C).\nThe don't-care term used is d5, grouped with m1,m3,m7 to give A'D.\nAlternative equally minimal solution (also acceptable): F = A'B' + CD (A'B' uses d0 and d2)."
      }
     ]
    },
@@ -1950,8 +1950,8 @@ window.PAPERS = [
       "marks": 4,
       "q": "BCD 加法器：用两片 4 位二进制加法器实现一位 BCD 加法。写出校正条件与校正信号 C_out 的表达式，并用 7+8 说明两片加法器的工作过程。",
       "q_en": "BCD adder: implement one-digit BCD addition with two 4-bit binary adders. Give the correction condition and the expression for the correction signal C_out, and use 7+8 to explain how the two adders work.",
-      "answer": "第一片加法器计算 P = A + B，产生进位 C4。\n校正条件：C4=1 或 P > 1001（即 P3=1 且 P2 或 P1 为 1）。\n校正信号：C_out = C4 + P3P2 + P3P1。\n第二片加法器：C_out=0 时加 0000，C_out=1 时加 0110；其进位输出即十进制进位。\n7+8：0111 + 1000 = 0 1111，C4=0，P3P2=1、P3P1=1，故 C_out=1，\n1111 + 0110 = 1 0101，结果为 BCD 的 0001 0101，即 15（十位 1、个位 5）。",
-      "answer_en": "Adder 1 computes P = A + B and produces carry C4.\nCorrection condition: C4=1 or P > 1001 (i.e. P3=1 and (P2 or P1)=1).\nCorrection signal: C_out = C4 + P3P2 + P3P1.\nAdder 2 adds 0000 when C_out=0 and 0110 when C_out=1; its carry-out is the decimal carry.\n7+8: 0111 + 1000 = 0 1111, C4=0, P3P2=1 and P3P1=1, so C_out=1;\n1111 + 0110 = 1 0101, giving BCD 0001 0101 = 15 (tens 1, units 5)."
+      "answer": "第一片加法器计算 P = A + B，产生进位 C4。\n校正条件：C4=1 或 P > 1001（即 P3=1 且 P2 或 P1 为 1）。\n校正信号：C_out = C4 + P3P2 + P3P1。\n第二片加法器：C_out=0 时加 0000，C_out=1 时加 0110；十进制进位由校正信号 C_out 给出（不是第二片的进位输出）。\n7+8：0111 + 1000 = 0 1111，C4=0，P3P2=1、P3P1=1，故 C_out=1，\n1111 + 0110 = 1 0101，结果为 BCD 的 0001 0101，即 15（十位 1、个位 5）。",
+      "answer_en": "Adder 1 computes P = A + B and produces carry C4.\nCorrection condition: C4=1 or P > 1001 (i.e. P3=1 and (P2 or P1)=1).\nCorrection signal: C_out = C4 + P3P2 + P3P1.\nAdder 2 adds 0000 when C_out=0 and 0110 when C_out=1; the decimal carry is the correction signal C_out (not adder 2's carry-out).\n7+8: 0111 + 1000 = 0 1111, C4=0, P3P2=1 and P3P1=1, so C_out=1;\n1111 + 0110 = 1 0101, giving BCD 0001 0101 = 15 (tens 1, units 5)."
      }
     ]
    },
@@ -2072,8 +2072,8 @@ window.PAPERS = [
       "marks": 5,
       "q": "仅用二输入 NOR 门实现 F(A,B,C,D) = (A+B)(C+D)。用文字描述接线，写出各中间信号，并统计门数。",
       "q_en": "Implement F(A,B,C,D) = (A+B)(C+D) using only two-input NOR gates. Describe the wiring, write each intermediate signal, and count the gates.",
-      "answer": "N1 = NOR(A,A) = A'\nN2 = NOR(B,B) = B'\nN3 = NOR(C,C) = C'\nN4 = NOR(D,D) = D'\nN5 = NOR(N1,N2) = (A+B)'\nN6 = NOR(N3,N4) = (C+D)'\nF = NOR(N5,N6) = (A+B)(C+D)\n接线：A 接 N1 两输入；B 接 N2；C 接 N3；D 接 N4；N1、N2 接 N5；N3、N4 接 N6；N5、N6 接最后的 NOR，输出 F。\n共 7 个二输入 NOR 门。",
-      "answer_en": "N1 = NOR(A,A) = A'\nN2 = NOR(B,B) = B'\nN3 = NOR(C,C) = C'\nN4 = NOR(D,D) = D'\nN5 = NOR(N1,N2) = (A+B)'\nN6 = NOR(N3,N4) = (C+D)'\nF = NOR(N5,N6) = (A+B)(C+D)\nWiring: A to both inputs of N1; B to N2; C to N3; D to N4; N1,N2 to N5; N3,N4 to N6; N5,N6 to the final NOR, output F.\nTotal: 7 two-input NOR gates."
+      "answer": "N1 = NOR(A,B) = (A+B)'\nN2 = NOR(C,D) = (C+D)'\nF = NOR(N1,N2) = ((A+B)' + (C+D)')' = (A+B)(C+D)\n接线：A、B 接 N1 的两个输入；C、D 接 N2；N1、N2 接第三个 NOR，输出 F。\n共 3 个二输入 NOR 门。",
+      "answer_en": "N1 = NOR(A,B) = (A+B)'\nN2 = NOR(C,D) = (C+D)'\nF = NOR(N1,N2) = ((A+B)' + (C+D)')' = (A+B)(C+D)\nWiring: A and B to N1; C and D to N2; N1 and N2 to a third NOR whose output is F.\nTotal: 3 two-input NOR gates."
      }
     ]
    },
@@ -2322,8 +2322,8 @@ window.PAPERS = [
       "marks": 4,
       "q": "用两片 4 位二进制加法器实现一位 BCD 加法器。写出校正条件与校正信号表达式，并用 9+9 演示计算过程。",
       "q_en": "Implement a one-digit BCD adder with two 4-bit binary adders. Give the correction condition and the correction signal expression, and use 9+9 to demonstrate the calculation.",
-      "answer": "第一片加法器：9+9 = 1001 + 1001 = 1 0010，C4=1，低 4 位 P=0010。\n校正条件：C4=1 或 P > 1001，即 C_out = C4 + P3P2 + P3P1。\nC_out=1，第二片加法器把 0110 加到低 4 位：\n0010 + 0110 = 1000，进位 1\n最终结果：1 1000，即 BCD 的 0001 1000 = 18。",
-      "answer_en": "Adder 1: 9+9 = 1001 + 1001 = 1 0010, so C4=1 and the low nibble is P=0010.\nCorrection condition: C4=1 or P > 1001, i.e. C_out = C4 + P3P2 + P3P1.\nC_out=1, so adder 2 adds 0110 to the low nibble:\n0010 + 0110 = 1000 with carry-out 1\nFinal result: 1 1000, i.e. BCD 0001 1000 = 18."
+      "answer": "第一片加法器：9+9 = 1001 + 1001 = 1 0010，C4=1，低 4 位 P=0010。\n校正条件：C4=1 或 P > 1001，即 C_out = C4 + P3P2 + P3P1。\nC_out=1，第二片加法器把 0110 加到低 4 位：\n0010 + 0110 = 1000（无进位；最终高位的 1 来自 C_out）\n最终结果：1 1000，即 BCD 的 0001 1000 = 18。",
+      "answer_en": "Adder 1: 9+9 = 1001 + 1001 = 1 0010, so C4=1 and the low nibble is P=0010.\nCorrection condition: C4=1 or P > 1001, i.e. C_out = C4 + P3P2 + P3P1.\nC_out=1, so adder 2 adds 0110 to the low nibble:\n0010 + 0110 = 1000 (no carry-out; the final high bit comes from C_out)\nFinal result: 1 1000, i.e. BCD 0001 1000 = 18."
      }
     ]
    },
