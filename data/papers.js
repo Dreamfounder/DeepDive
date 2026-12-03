@@ -1281,7 +1281,7 @@ window.PAPERS = [
   "id": "mock1",
   "title": "期末模拟卷一（Final Mock Paper 1）",
   "title_en": "期末模拟卷一（Final Mock Paper 1）",
-  "kind": "真题",
+  "kind": "模拟",
   "minutes": 120,
   "total": 50,
   "questions": [
@@ -1467,7 +1467,7 @@ window.PAPERS = [
   "id": "mock2",
   "title": "期末模拟卷二（Final Mock Paper 2）",
   "title_en": "期末模拟卷二（Final Mock Paper 2）",
-  "kind": "真题",
+  "kind": "模拟",
   "minutes": 120,
   "total": 50,
   "questions": [
@@ -1653,7 +1653,7 @@ window.PAPERS = [
   "id": "mock3",
   "title": "期末模拟卷三（Final Mock Paper 3）",
   "title_en": "期末模拟卷三（Final Mock Paper 3）",
-  "kind": "真题",
+  "kind": "模拟",
   "minutes": 120,
   "total": 50,
   "questions": [
@@ -1839,7 +1839,7 @@ window.PAPERS = [
   "id": "mock4",
   "title": "期末模拟卷四（Final Mock Paper 4）",
   "title_en": "期末模拟卷四（Final Mock Paper 4）",
-  "kind": "真题",
+  "kind": "模拟",
   "minutes": 120,
   "total": 50,
   "questions": [
@@ -2025,7 +2025,7 @@ window.PAPERS = [
   "id": "mock5",
   "title": "期末模拟卷五（Final Mock Paper 5）",
   "title_en": "期末模拟卷五（Final Mock Paper 5）",
-  "kind": "真题",
+  "kind": "模拟",
   "minutes": 120,
   "total": 50,
   "questions": [
@@ -2211,7 +2211,7 @@ window.PAPERS = [
   "id": "mock6",
   "title": "期末模拟卷六（Final Mock Paper 6）",
   "title_en": "期末模拟卷六（Final Mock Paper 6）",
-  "kind": "真题",
+  "kind": "模拟",
   "minutes": 120,
   "total": 50,
   "questions": [

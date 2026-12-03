@@ -1351,32 +1351,37 @@
   function stopPaperTimer() { if (paperTimer) { clearInterval(paperTimer); paperTimer = null; } }
 
   function viewExams() {
+    const real = PAPERS.filter(p => p.kind === '真题');
+    const mock = PAPERS.filter(p => p.kind !== '真题');
+    const card = p => {
+      const best = paperBest(p.id);
+      return `<div class="card paper-card" style="margin:0">
+        <div class="flex" style="margin-bottom:8px">
+          <span class="muted small">${p.questions.length} 大题 · ${p.total} 分 · ${p.minutes} 分钟</span>
+          <span class="spacer"></span>
+          ${best == null ? '' : `<span class="chip ok">最佳 ${best}%</span>`}
+        </div>
+        <h2 style="margin:4px 0 6px">${esc(lang() === 'en' ? (p.title_en || p.title) : p.title)}</h2>
+        <div class="flex" style="margin-top:10px">
+          <button class="btn primary sm" data-start="${p.id}">开始作答</button>
+          ${best != null ? `<a class="btn sm" href="#/history">查看记录</a>` : ''}
+        </div>
+      </div>`;
+    };
     app.innerHTML = `
       <div class="flex" style="margin-bottom:12px"><h1 style="margin:0">考试</h1>
         <span class="chip">${PAPERS.length} 套</span><span class="spacer"></span>
         <a class="btn ghost sm" href="#/">返回首页</a></div>
-      <p class="muted small" style="margin:-4px 0 14px">按原卷题型与分值作答（简答/计算/画图），交卷后对照标准答案自评打分。</p>
-      <div class="grid g2">
-        ${PAPERS.map(p => {
-          const best = paperBest(p.id);
-          return `<div class="card" style="margin:0">
-            <div class="flex" style="margin-bottom:8px">
-              <span class="chip ${p.kind === '真题' ? 'warn' : ''}">${esc(p.kind)}</span>
-              <span class="muted small">${p.questions.length} 大题 · ${p.total} 分 · ${p.minutes} 分钟</span>
-              <span class="spacer"></span>
-              ${best == null ? '' : `<span class="chip ok">最佳 ${best}%</span>`}
-            </div>
-            <h2 style="margin:4px 0 6px">${esc(lang() === 'en' ? (p.title_en || p.title) : p.title)}</h2>
-            <div class="flex" style="margin-top:10px">
-              <button class="btn primary sm" data-start="${p.id}">开始作答</button>
-              ${best != null ? `<a class="btn sm" href="#/history">查看记录</a>` : ''}
-            </div>
-          </div>`;
-        }).join('')}
-      </div>
-      <div class="card" style="margin-top:16px">
+
+      <h2 class="section-title">真题 <span class="muted small">${real.length} 套</span></h2>
+      <div class="grid g2">${real.map(card).join('')}</div>
+
+      <h2 class="section-title" style="margin-top:22px">模拟卷 <span class="muted small">${mock.length} 套</span></h2>
+      <div class="grid g2">${mock.map(card).join('')}</div>
+
+      <div class="card" style="margin-top:18px">
         <h2>说明</h2>
-        <p class="muted small">试卷保留原卷题型：简答、计算、画图题按原样呈现，答案写在输入框里；交卷后显示标准答案与步骤，你自己勾选得分点，系统按分值累计成绩。考试题不进入随机组卷。</p>
+        <p class="muted small">按原卷题型与分值作答（简答/计算/画图），交卷后对照标准答案自评打分；考试题不进入随机组卷。</p>
       </div>`;
     app.querySelectorAll('[data-start]').forEach(b => b.onclick = () => { location.hash = '#/paper/' + b.dataset.start; });
   }
