@@ -163,7 +163,7 @@
   function newSession(opts) {
     const { lectures, types, difficulty, count, mode, minutes, qids, balanced, avoidRecent } = opts;
     const lecs = lectures || [], typs = types || [];
-    let pool = BANK.filter(q =>
+    let pool = BANK.filter(q => !q.examOnly &&
       (lecs.length === 0 || lecs.includes(q.lecture)) &&
       (typs.length === 0 || typs.includes(q.type)) &&
       (!difficulty || difficulty === 'mixed' || Number(q.difficulty) === Number(difficulty))
@@ -199,7 +199,7 @@
       id: 's' + Date.now().toString(36),
       mode: mode === 'practice' ? 'practice' : 'exam',
       lectures: lectures || [], types: types || [],
-      items, answers: {}, marks: {}, revealed: {}, orders: {}, recorded: {},
+      items, answers: {}, marks: {}, revealed: {}, orders: {}, recorded: {}, paper: opts.paper || '',
       i: 0, startedAt: Date.now(), paused: false, pauseRemain: 0,
       limitSec: minutes > 0 ? Math.round(minutes * 60) : 0,
       deadline: minutes > 0 ? Date.now() + Math.round(minutes * 60) * 1000 : 0,
@@ -255,7 +255,7 @@
     const g = gradeSession(session);
     const rec = {
       id: session.id, ts: Date.now(), mode: session.mode,
-      lectures: session.lectures, types: session.types,
+      lectures: session.lectures, types: session.types, paper: session.paper || '',
       count: g.total, correct: g.correct, limitSec: session.limitSec || 0,
       durationSec: Math.round((Date.now() - session.startedAt) / 1000),
       auto: !!auto, items: g.items
@@ -376,6 +376,10 @@
         <div class="mode" data-go="#/stats">
           <div class="ico">📈</div><h3>统计与趋势</h3>
           <p class="muted small">看每讲正确率、题型正确率与最近 10 次成绩走势。</p>
+        </div>
+        <div class="mode" data-go="#/exams">
+          <div class="ico">📝</div><h3>考试</h3>
+          <p class="muted small">期中真题、往年期末真题与期末模拟卷，按原卷限时作答。</p>
         </div>
         <div class="mode" data-go="#/memory">
           <div class="ico">📖</div><h3>按章背诵</h3>
@@ -783,7 +787,7 @@
             <div class="num">${pct}<small>%</small></div>
           </div>
           <div style="flex:1;min-width:230px">
-            <p class="muted small">${rec.mode === 'practice' ? '练习' : '考试'} · ${fmtDate(rec.ts)} · 用时 ${fmtDur(rec.durationSec)}</p>
+            <p class="muted small">${rec.mode === 'practice' ? '练习' : '考试'} · ${fmtDate(rec.ts)} · 用时 ${fmtDur(rec.durationSec)}${rec.paper ? ' · ' + esc(paperTitle(rec.paper)) : ''}</p>
             <div class="flex" style="margin:8px 0 2px">
               <span class="chip ${gr.g === 'F' ? 'bad' : (gr.g === 'C' || gr.g === 'D') ? 'warn' : 'ok'}">${lang() === 'en' ? 'Grade' : '等级'} ${gr.g} · ${gr.label}</span>
               <span class="chip">正确率 ${pct}%</span>
@@ -923,7 +927,7 @@
         <tbody>${list.map(r => {
           const pct = r.count ? Math.round(r.correct / r.count * 100) : 0;
           const g = GRADE(pct);
-          const scope = r.lectures && r.lectures.length ? r.lectures.join(' / ') : '全部';
+          const scope = r.paper ? paperTitle(r.paper) : (r.lectures && r.lectures.length ? r.lectures.join(' / ') : '全部');
           return `<tr>
             <td>${fmtDate(r.ts)}</td>
             <td>${r.mode === 'practice' ? '练习' : '考试'}</td>
@@ -1307,6 +1311,57 @@
       ${grid}<polyline points="${pts}" fill="none" style="stroke:var(--accent)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"></polyline>${dots}</svg>`;
   }
 
+  /* ---------- 视图：考试 ---------- */
+  const PAPERS = Array.isArray(window.EXAM_PAPERS) ? window.EXAM_PAPERS : [];
+  function paperTitle(id) {
+    const p = PAPERS.find(x => x.id === id);
+    return p ? (lang() === 'en' ? (p.title_en || p.title) : p.title) : '';
+  }
+  function paperBest(id) {
+    const rs = Store.attempts.filter(r => r.paper === id);
+    if (!rs.length) return null;
+    return Math.max(...rs.map(r => r.count ? Math.round(r.correct / r.count * 100) : 0));
+  }
+  function startPaper(p) {
+    if (!p || !p.qids || !p.qids.length) { toast('这套卷还没有题目'); return; }
+    const s = newSession({ lectures: [], types: [], difficulty: 'mixed', count: p.qids.length, mode: 'exam', minutes: p.minutes, qids: p.qids });
+    if (!s.items.length) { toast('题目未加载'); return; }
+    s.paper = p.id;
+    session = s; saveSession();
+    location.hash = '#/quiz';
+  }
+  function viewExams() {
+    app.innerHTML = `
+      <div class="flex" style="margin-bottom:12px"><h1 style="margin:0">考试</h1>
+        <span class="chip">${PAPERS.length} 套</span><span class="spacer"></span>
+        <a class="btn ghost sm" href="#/">返回首页</a></div>
+      <p class="muted small" style="margin:-4px 0 14px">真题按原卷题量与限时组卷；模拟卷按期末题型（Σm、NAND、移位、加减法器、时序、格雷码）命制。</p>
+      <div class="grid g2">
+        ${PAPERS.map(p => {
+          const best = paperBest(p.id);
+          return `<div class="card" style="margin:0">
+            <div class="flex" style="margin-bottom:8px">
+              <span class="chip ${p.kind === '真题' ? 'warn' : ''}">${esc(p.kind)}</span>
+              <span class="muted small">${p.qids.length} 题 · ${p.minutes} 分钟</span>
+              <span class="spacer"></span>
+              ${best == null ? '' : `<span class="chip ok">最佳 ${best}%</span>`}
+            </div>
+            <h2 style="margin:4px 0 6px">${esc(lang() === 'en' ? (p.title_en || p.title) : p.title)}</h2>
+            <p class="muted small" style="min-height:3em">${esc(p.desc || '')}</p>
+            <div class="flex" style="margin-top:10px">
+              <button class="btn primary sm" data-start="${p.id}">开始考试</button>
+              ${best != null ? `<a class="btn sm" href="#/history">查看记录</a>` : ''}
+            </div>
+          </div>`;
+        }).join('')}
+      </div>
+      <div class="card" style="margin-top:16px">
+        <h2>说明</h2>
+        <p class="muted small">交卷后可以逐题看解析；同一套卷可以到「历史记录 → 重做」原题重刷。考试题不会出现在随机组卷里，避免污染日常练习。</p>
+      </div>`;
+    app.querySelectorAll('[data-start]').forEach(b => b.onclick = () => startPaper(PAPERS.find(x => x.id === b.dataset.start)));
+  }
+
   /* ---------- 视图：按章背诵 ---------- */
   const MEM = Array.isArray(window.MEMORY) ? window.MEMORY : [];
   const memState = { session: -1, mode: 'both' };
@@ -1614,6 +1669,7 @@
       case 'cards': viewCards(); break;
       case 'topics': viewTopics(); break;
       case 'memory': viewMemory(); break;
+      case 'exams': viewExams(); break;
       default: viewHome();
     }
   }
